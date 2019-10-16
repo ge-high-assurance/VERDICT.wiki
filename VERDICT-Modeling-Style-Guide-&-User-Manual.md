@@ -24,7 +24,7 @@
 3. Explore the Results
 * Cyber Resiliency Metric (Likelihood of Successful Attack)
 * Attack-Defense Tree
-* Identified Cyber Threats (CAPEC's)
+* Identified Cyber Threats ([CAPEC's](https://capec.mitre.org/))
 * Recommended Cyber Defense Patterns (NIST 800 - 53) 
 
  
