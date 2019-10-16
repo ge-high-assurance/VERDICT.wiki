@@ -19,6 +19,12 @@
 3. Content
 4. Wizard
 ## Running the Model Based Architecture Analysis & Synthesis (MBAAS)
-###  
+1. Select the Model
+2. VERDICT Pull Down Menu
+3. Explore the Results
+* Cyber Resiliency Metric (Likelihood of Successful Attack)
+* Attack-Defense Tree
+* Identified Cyber Threats (CAPEC's)
+* Recommended Cyber Defense Patterns (NIST 800 - 53) 
 
  
