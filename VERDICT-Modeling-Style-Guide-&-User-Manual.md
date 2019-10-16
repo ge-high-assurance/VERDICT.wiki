@@ -25,6 +25,6 @@
 * Cyber Resiliency Metric (Likelihood of Successful Attack)
 * Attack-Defense Tree
 * Identified Cyber Threats ([CAPEC's](https://capec.mitre.org/))
-* Recommended Cyber Defense Patterns (NIST 800 - 53) 
+* Recommended Cyber Defense Patterns ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
 
  
