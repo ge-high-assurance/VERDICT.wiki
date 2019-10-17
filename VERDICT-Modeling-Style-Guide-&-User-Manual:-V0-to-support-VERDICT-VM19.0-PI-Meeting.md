@@ -16,6 +16,7 @@ The second major function in the GE TA 2 Design for Resiliency project is the Cy
 ## Cyber Resiliency Verifier (CRV)
 
 # Model Based Architecture Analysis & Synthesis
+This section of the document introduces the critical content required in the AADL model in order to use the VERDICT MBAS analysis capability. See[OpenAADL](http://www.openaadl.org/) for general modeling in AADL guidelines.
 ## Required elements and their placement
 ### Properties
 1. Component & Connection
