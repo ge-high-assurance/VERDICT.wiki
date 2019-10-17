@@ -24,7 +24,7 @@ VERDICT uses Properties associated with architectural components and connections
 General Component & Connection Properties are used to describe important aspects of a  
 **All Properties MUST be declared in the VERDICT_Properties.aadl file before they are used.** 
 As shown in the figure below, VERDICT Properties are applied in the component implementation section of the AADL model.
- 
+![Property Implementations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Propeerty_Implementations.PNG)
 
 
 ### Mission Requirements
