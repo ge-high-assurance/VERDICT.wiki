@@ -10,15 +10,10 @@ The program has seven Technical Areas (TA). TA 6 are the System Providers. They 
 
 ![MBAS Inputs and Outputs](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VERDICT%20MBAS.png)
 
-The GE team is working on TA 2, Design for Resiliency. The GE VERDICT tool has two major functions. The first is the Model Based Architecture Synthesis (MBAS). The MBAS tool, takes in architecture models, mission and cyber-resiliency requirements, then generates attack-defense trees with resiliency metrics. The MBAS tool uses the attack-defense tree information along with cybersecurity requirements and constraints as inputs to a synthesis function that in Phase 2 of the program will generate an architecture that meets predefined resiliency design constraints. The MBAS tool is built as an extension to a Fault Tree modeling and synthesis tool named  that was developed previously for NASA. The MBAS tool enables the system engineer to model components, then synthesize architectures that meet both safety (based on fault tree analysis) and security (based on attack-defense tree analysis) design goals.   
+The GE team is working on TA 2, Design for Resiliency. The GE VERDICT tool has two major functions. The first is the Model Based Architecture Synthesis (MBAS). The MBAS tool, takes in architecture models, mission and cyber-resiliency requirements, then generates attack-defense trees with resiliency metrics. The MBAS tool uses the attack-defense tree information along with cybersecurity requirements and constraints as inputs to a synthesis function that in Phase 2 of the program will generate an architecture that meets predefined resiliency design constraints. The MBAS tool is built as an extension to a Fault Tree modeling and synthesis tool named [SOTERIA](https://github.com/ge-high-assurance/SOTERIA) that was developed previously for NASA. The MBAS tool enables the system engineer to model components, then synthesize architectures that meet both safety (based on fault tree analysis) and security (based on attack-defense tree analysis) design goals.   
  
-Figure 2 Model Based Architecture Synthesis
-The second tool in the GE TA 2 Design for Resiliency project is the Cyber-Resiliency Verifier (CRV) shown in Figure 3. The CRV takes in cyber-resiliency properties/requirements, architecture, design and code models - performs a formal analysis using an improved version of the Kind2 model checker developed at the University of Iowa, then returns design proof evidence, localized design errors, suggested run time monitors, and test cases. 
+The second tool in the GE TA 2 Design for Resiliency project is the Cyber-Resiliency Verifier (CRV). The CRV takes in cyber-resiliency properties/requirements, architecture, design and code models - performs a formal analysis using an improved version of the Kind2 model checker developed at the University of Iowa, then returns design proof evidence, localized design errors, suggested run time monitors, and test cases. 
  
-Figure 3 Cyber-Resiliency Verifier
-The document includes a Technical Goals & Approach section that provides a detailed technical description of the functionality of both the MBAS and CRV functions of the VERDICT Tool. It also includes an illustrative example of the tool working on an unmanned air system (UAS) along with mission and cyber requirements. 
-
-
 ## Model Based Architecture Analysis & Synthesis (MBAAS)
 ## Cyber Resiliency Verifier (CRV)
 
