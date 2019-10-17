@@ -19,10 +19,12 @@ The second major function in the GE TA 2 Design for Resiliency project is the Cy
 This section of the document introduces the critical content required in the AADL model in order to use the VERDICT MBAS analysis capability. See [OpenAADL](http://www.openaadl.org/) for general modeling in AADL guidelines. The VERDICT analysis engine requires: 1) Properties, 2) Mission Requirements, and 3) Cyber Relations to be defined in the AADL model.
 ## Required elements and their placement
 ### Properties
-Properties are used by VERDICT to describe attributes associated with architectural components, cyber attacks and defenses. They are declared in the   
-1. Component & Connection
+Properties are used by VERDICT to describe attributes associated with architectural components, cyber attacks and defenses. They are declared in the VERDICT_Properties.aadl file and placed in the 
+1. General Component & Connection
 2. Cyber Attack
 3. Cyber Defense
+4. Declaration
+5. Placement
 ### Mission Requirements
 1. Purpose
 2. Placement
