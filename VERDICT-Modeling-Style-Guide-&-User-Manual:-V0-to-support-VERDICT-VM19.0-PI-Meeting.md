@@ -65,7 +65,8 @@ The Delivery Drone Model is available to download in a VM <link>
 
 2. Explore the Results
 * Cyber Resiliency Metric (Likelihood of Successful Attack)
-The Acceptable and Calculated Likelihood of Successful Attack (Failure Likelihood) are shown in the figure below.The acceptable metric is based on the Mission Requirement "severity" parameter. VERDICT calculate the Calculated number. When the calculated number is equal to or below the acceptable number the design passes and the tool shows a green check mark. When the calculated value is higher than the acceptable number, the tool shows a red "X". If the user right clicks on the red "X", the tool shows the specific CAPEC's and NIST 800-53 suggested defenses.
+
+The Acceptable and Calculated Likelihood of Successful Attack (Failure Likelihood) are shown in the figures below.The acceptable metric is based on the Mission Requirement "severity" parameter defined in the AADL model. VERDICT calculates the Calculated number. When the calculated number is equal to or below the acceptable number the design passes and the tool shows a green check mark. When the calculated value is higher than the acceptable number, the tool shows a red "X". If the user right clicks on the red "X", the tool shows the specific CAPEC's and NIST 800-53 suggested defenses.
   
 * Identified Cyber Threats ([CAPEC's](https://capec.mitre.org/))
 * Recommended Cyber Defense Patterns ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
