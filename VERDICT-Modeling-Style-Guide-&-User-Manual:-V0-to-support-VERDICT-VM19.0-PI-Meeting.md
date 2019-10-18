@@ -47,6 +47,8 @@ The comm_out integrity is impacted by the plan_in integrity, etc. VERDICT has a 
 
 Connections at the outer edges of the AADL need to be "terminated". The following figure shows how to capture Cyber Relations for connections at the outer edges of an AADL model to support VERDICT analysis.
 
+![Cyber Relations at Boundary](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cybr%20Relations%20at%20Boundary%20.PNG)
+
 ## AADL Language Elements Currently Supported by VERDICT
 At the time of the 2019 PI Meeting VERDICT 19.0 Release, the VERDICT tool supported a subset of the AADL language which is shown in the following list.
 
