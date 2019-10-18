@@ -43,9 +43,9 @@ Connections at the outer edges of the AADL need to be "terminated". The followin
 ## AADL Language Elements Currently Supported by VERDICT
 At the time of the 2019 PI Meeting VERDICT 19.0 Release, the VERDICT tool supported a subset of the AADL language which is shown in the following list.
 
-system
-in data port
-out data port 
+* system
+* in data port
+* out data port 
 
 ## Simple Delivery Drone Example
 The VERDICT team created the Delivery Drone model to demonstrate the tool functionality. The figure below shows an AADL model diagram of a delivery drone that may be used to deliver packages to residential locations.
