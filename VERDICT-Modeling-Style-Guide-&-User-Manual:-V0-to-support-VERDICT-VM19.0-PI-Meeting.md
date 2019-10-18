@@ -19,10 +19,13 @@ This section of the document introduces the critical content required in the AAD
 ## Required elements and their placement
 ### Properties
 VERDICT uses Properties associated with architectural components and connections to identify cyber vulnerabilities. Properties are defined by the system engineers in the AADL models. There are 3 Property types - 1) General Component and Connections, 2) Cyber Attack and 3) Cyber Defense. The following figure shows an example of properties declared in the VERDICT_Properties.aadl file.
+
 ![VERDICT Properties Declared](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Properties.PNG)
+
 General Component & Connection Properties are used to describe important aspects of a  
 **All Properties MUST be declared in the VERDICT_Properties.aadl file before they are used.** 
 As shown in the figure below, VERDICT Properties are applied in the component implementation section of the AADL model.
+
 ![Property Implementations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Propeerty_Implementations.PNG)
 
 The figure below shows VERDICT Properties being set on connections in the AADL model.
