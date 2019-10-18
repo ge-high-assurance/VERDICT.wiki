@@ -41,9 +41,9 @@ The comm_out integrity is impacted by the plan_in integrity, etc. VERDICT has a 
 Connections at the outer edges of the AADL need to be "terminated". The following figure shows how to capture Cyber Relations for connections at the outer edges of an AADL model to support VERDICT analysis.
 
 ## Simple Delivery Drone Example
-The VERDICT team created the Delivery Drone model to demonstrate the tool functionality. The figure below shows a block diagram of a delivery drone that may be used to deliver packages to residential locations.
+The VERDICT team created the Delivery Drone model to demonstrate the tool functionality. The figure below shows an AADL model diagram of a delivery drone that may be used to deliver packages to residential locations.
 
-![Delivery Drone Block Diagram](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Delivery%20Drone%20Block%20Diagram.png)
+
 
 
 ## Running the Model Based Architecture Analysis & Synthesis (MBAAS)
