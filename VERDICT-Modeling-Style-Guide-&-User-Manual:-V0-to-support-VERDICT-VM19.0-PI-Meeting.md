@@ -33,15 +33,13 @@ As shown below, Mission Requirements are placed in the System declaration sectio
 
 ### Cyber Relations
 VERDICT requires the user to declare the Cyber Relations for each of the components in the AADL model. Cyber Relations represent the relationship of the input and output signals of a component. Cyber Relations are defined in the declaration section of the AADL model using the verdict annex. The figure below shows the the Cyber Relations for a Radio component. 
-
-
-
-1. Purpose
-2. Placement
-3. Content
-4. Wizard
+The comm_out integrity is impacted by the plan_in integrity, etc. VERDICT has a Wizard to automatically generate Cyber Relations and place them in the AADL model. 
+![Cyber Relations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Relations.PNG)
+Connections at the outer edges of the AADL need to be "terminated". The following figure shows how to capture Cyber Relations for connections at the outer edges of an AADL model to support VERDICT analysis.
 
 ## Simple Example
+
+
 
 ## Running the Model Based Architecture Analysis & Synthesis (MBAAS)
 1. Select the Model
