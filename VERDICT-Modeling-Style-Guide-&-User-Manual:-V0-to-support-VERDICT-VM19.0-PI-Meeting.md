@@ -52,9 +52,12 @@ The VERDICT team created the Delivery Drone model to demonstrate the tool functi
 
 ![Delivery Drone AADL Model Graphic](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Delivery%20Drone%20AADL.PNG)
 
+The Delivery Drone Model is available to download in a VM <link>
 
 ## Running the Model Based Architecture Analysis & Synthesis (MBAAS)
 1. Select the Model
+
+
 2. VERDICT Pull Down Menu
 3. Explore the Results
 * Cyber Resiliency Metric (Likelihood of Successful Attack)
