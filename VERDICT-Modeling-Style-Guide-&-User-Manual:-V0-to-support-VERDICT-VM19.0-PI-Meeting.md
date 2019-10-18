@@ -40,6 +40,13 @@ The comm_out integrity is impacted by the plan_in integrity, etc. VERDICT has a 
 
 Connections at the outer edges of the AADL need to be "terminated". The following figure shows how to capture Cyber Relations for connections at the outer edges of an AADL model to support VERDICT analysis.
 
+## AADL Language Elements Currently Supported by VERDICT
+At the time of the 2019 PI Meeting VERDICT 19.0 Release, the VERDICT tool supported a subset of the AADL language which is shown in the following list.
+
+system
+in data port
+out data port 
+
 ## Simple Delivery Drone Example
 The VERDICT team created the Delivery Drone model to demonstrate the tool functionality. The figure below shows an AADL model diagram of a delivery drone that may be used to deliver packages to residential locations.
 
