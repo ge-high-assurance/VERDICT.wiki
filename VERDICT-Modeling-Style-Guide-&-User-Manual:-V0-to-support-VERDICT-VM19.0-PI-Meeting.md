@@ -68,6 +68,8 @@ The Delivery Drone Model is available to download in a VM <link>
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VERDICT%20Feedback%20Details%20-%20fail.PNG)
 
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Defense%20Properties%20Impl%20Commented%20out.PNG)
+
 
 
 ## VERDICT Annex
