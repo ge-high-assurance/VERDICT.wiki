@@ -65,6 +65,7 @@ The Delivery Drone Model is available to download in a VM <link>
 
 2. Explore the Results
 * Cyber Resiliency Metric (Likelihood of Successful Attack)
+The Acceptable and Calculated Likelihood of Successful Attack are shown in the figure below. 
 * Identified Cyber Threats ([CAPEC's](https://capec.mitre.org/))
 * Recommended Cyber Defense Patterns ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
 
