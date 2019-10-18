@@ -55,15 +55,15 @@ The VERDICT team created the Delivery Drone model to demonstrate the tool functi
 The Delivery Drone Model is available to download in a VM <link>
 
 ## Running the Model Based Architecture Analysis & Synthesis (MBAAS)
-1. Select the Model
+1. Select the Model and call the MBAS function from the VERDICT menu
 
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Call%20MBAS.PNG)
 
-2. VERDICT Pull Down Menu
-3. Explore the Results
+2. Explore the Results
 * Cyber Resiliency Metric (Likelihood of Successful Attack)
-* Attack-Defense Tree
 * Identified Cyber Threats ([CAPEC's](https://capec.mitre.org/))
 * Recommended Cyber Defense Patterns ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
+
 
 
 ## VERDICT Annex
