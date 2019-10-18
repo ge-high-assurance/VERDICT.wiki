@@ -39,6 +39,9 @@ As shown below, Mission Requirements are placed in the System declaration sectio
 2. Placement
 3. Content
 4. Wizard
+
+## Simple Example
+
 ## Running the Model Based Architecture Analysis & Synthesis (MBAAS)
 1. Select the Model
 2. VERDICT Pull Down Menu
@@ -48,7 +51,6 @@ As shown below, Mission Requirements are placed in the System declaration sectio
 * Identified Cyber Threats ([CAPEC's](https://capec.mitre.org/))
 * Recommended Cyber Defense Patterns ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
 
-## Simple Example
 
 ## VERDICT Annex
 
