@@ -31,8 +31,11 @@ VERDICT generates Attack-Defense Trees and calculates Likelihood of Successful A
 As shown below, Mission Requirements are placed in the System declaration section of the AADL model. VERDICT created an AADL annex to capture Mission Requirements. The system engineer modeler includes a description of the Mission Requirement, the condition (connection impacted by CIA), and the severity. The figure below shows a Mission Requirement that impacts the Integrity of the system at a Hazardous level. The severity level is used by VERDICT as an acceptance criteria for the Likelihood of Successful Attack. 
 ![Mission Requirements](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MissionRequirements.PNG)
 
-
 ### Cyber Relations
+VERDICT requires the user to declare the Cyber Relations for each of the components in the AADL model. Cyber Relations represent the relationship of the input and output signals of a component. Cyber Relations are defined in the declaration section of the AADL model using the verdict annex. The figure below shows the the Cyber Relations for a Radio component. 
+
+
+
 1. Purpose
 2. Placement
 3. Content
