@@ -75,9 +75,15 @@ The Acceptable and Calculated Likelihood of Successful Attack (Failure Likelihoo
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VERDICT%20Feedback%20Details%20-%20fail.PNG)
 
+The following figure shows the Cyber Defense Properties commented out in the AADL model. This explains why the analysis failed.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Defense%20Properties%20Impl%20Commented%20out.PNG)
 
+The next figure shows the Cyber Defenses after they have been uncommented out.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Defense%20Properties%20Impl.PNG)
+
+The next figure shows the results passing now that the Cyber Defense Properties have been applied.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20All%20Pass.PNG)
 
