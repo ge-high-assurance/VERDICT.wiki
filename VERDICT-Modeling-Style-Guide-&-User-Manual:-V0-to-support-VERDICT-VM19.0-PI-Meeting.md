@@ -64,6 +64,8 @@ The Delivery Drone Model is available to download in a VM <link>
 * Identified Cyber Threats ([CAPEC's](https://capec.mitre.org/))
 * Recommended Cyber Defense Patterns ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
 
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VERDICT%20Feedback%20-%20fail.PNG)
+
 
 
 ## VERDICT Annex
