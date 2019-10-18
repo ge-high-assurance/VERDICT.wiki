@@ -31,6 +31,7 @@ As shown in the figure below, VERDICT Properties are applied in the component im
 VERDICT generates Attack-Defense Trees and calculates Likelihood of Successful Attack based on Mission Requirements. The Mission Requirements represent the top of the Attack-Defense Tree. The AD Tree shows all the attacks and defenses that impact the ability to successfully achieve the Mission Requirement. VERDICT calculates the Likelihood of Successful Attack that would prevent the Mission Requirement. 
 
 As shown below, Mission Requirements are placed in the System declaration section of the AADL model. VERDICT created an AADL annex to capture Mission Requirements. The system engineer modeler includes a description of the Mission Requirement, the condition (connection impacted by CIA), and the severity. The figure below shows a Mission Requirement that impacts the Integrity of the system at a Hazardous level. The severity level is used by VERDICT as an acceptance criteria for the Likelihood of Successful Attack. 
+![Mission Requirements](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MissionRequirements.PNG)
 
 
 ### Cyber Relations
