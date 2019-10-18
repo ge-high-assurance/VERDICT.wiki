@@ -25,6 +25,10 @@ General Component & Connection Properties are used to describe important aspects
 As shown in the figure below, VERDICT Properties are applied in the component implementation section of the AADL model.
 ![Property Implementations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Propeerty_Implementations.PNG)
 
+The figure below shows VERDICT Properties being set on connections in the AADL model.
+
+![Connection Properties](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Connection%20Properties.PNG)
+
 ### Mission Requirements
 VERDICT generates Attack-Defense Trees and calculates Likelihood of Successful Attack based on Mission Requirements. The Mission Requirements represent the top of the Attack-Defense Tree. The AD Tree shows all the attacks and defenses that impact the ability to successfully achieve the Mission Requirement. VERDICT calculates the Likelihood of Successful Attack that would prevent the Mission Requirement. 
 
