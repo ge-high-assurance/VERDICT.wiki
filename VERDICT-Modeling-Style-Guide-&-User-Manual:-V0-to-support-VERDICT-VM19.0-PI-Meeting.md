@@ -43,7 +43,7 @@ Connections at the outer edges of the AADL need to be "terminated". The followin
 ## Simple Delivery Drone Example
 The VERDICT team created the Delivery Drone model to demonstrate the tool functionality. The figure below shows an AADL model diagram of a delivery drone that may be used to deliver packages to residential locations.
 
-
+![Delivery Drone AADL Model Graphic](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Delivery%20Drone%20AADL.PNG)
 
 
 ## Running the Model Based Architecture Analysis & Synthesis (MBAAS)
