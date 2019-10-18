@@ -75,5 +75,190 @@ The Delivery Drone Model is available to download in a VM <link>
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20All%20Pass.PNG)
 
 ## VERDICT Annex
+Cyber requirements and relations are written in verdict annexes within an AADL model. Requirements are placed only in the top-level system and relations only in subcomponents. Verdict annexes outside of components are not supported.
+The Eclipse extension automatically validates Verdict annexes. On top of validating the grammar (as described in the "Formal Grammar" section below), the validator checks that cyber requirements and relations are only placed in valid locations, that ids are non-empty and unique, and that all input/output ports are valid for the given system.
+The Verdict annex supports content assist, i.e. the Eclipse auto-completion feature activated by pressing Ctrl+Space. Invoking this command will supply a list of possible completions that can be selected for ease of input. The Verdict annex supplies completions for keywords (e.g. CyberRel, id, and Hazardous) and available ports.
+The Verdict annex also supports template insertion. When invoked at the root of an annex clause (i.e. outside of a CyberReq or CyberRel), content assist (Ctrl+Space) provides options for inserting CyberReq and CyberRel templates. Eclipse provides sensible default values for each field and allows tabbing through the fields with arrow keys used to select possible values. Using templates is the most efficient way to input cyber properties.
+Finally, the Verdict annex supports auto-formatting by pressing Ctrl+Shift+F, although be warned that OSATE does not appear to support formatting, so doing so on the entire file may cause OSATE to crash. Instead, select only the Verdict annex clause before invoking the formatter.
+Syntax and Semantics
+The most fundamental concept in VERDICT is a port security concern. For example, to say "output_a has an availability concern", we write output_a:A.  The three available security concerns are Confidentiality (C), Integrity (I), and Availability (A), collectively known as CIA.
+Expressions are composed of ports as described above and the logical connectives and, or, and not, with parentheses used for grouping.
+Here is the same AADL example from above, but using the Verdict annex instead of AGREE:
+________________________________________
+-- this is a subsystem
+system MySubsystem
+    features
+        input_a: in data port MyDataType;
+        output_b: out data port MyDataType;
+
+    annex verdict {**
+        -- Cyber relation: "output_b has an integrity concern if
+        --   input_a has an integrity concern or input_a has an
+        --   availability concern."
+
+        -- Option #1:
+        CyberRel {
+            id = "my_cyber_relation"
+            inputs = input_a:I or input_a:A
+            output = output_b:I
+        }
+
+        -- Option #2:
+        CyberRel "my_cyber_relation" =
+            input_a:I or input_a:A => output_b:I
+    **}
+end MySubsystem;
+
+-- this is the top-level system
+system MyTopLevelSystem
+    features
+        output_a: out data port MyDataType;
+
+    annex verdict {**
+        -- Cyber requirement: "There is a hazardous integrity concern
+        --   if output_a has an integrity concern or output_a has an
+        --   availability concern."
+        CyberReq {
+            id = "my_cyber_requirement"
+            condition = output_a:I or output_a:A
+            cia = I
+            severity = Hazardous
+        }
+    **}
+end MyTopLevelSystem;
+________________________________________
+First, it was decided to rename "cyber formulas" as "cyber relations" (hence the CyberRel keyword) because we found the concept to be better-described as a relationship between inputs and outputs than as a "formula".
+A cyber requirement is declared with the keyword CyberReq and contains a list of fields inside curly brackets. Cyber relations are defined similarly with the CyberRel keyword. The ordering of the fields has no semantic value. Each field is written as the field keyword (e.g. id) followed by = and the value.
+CyberReq fields are:
+•	id (in quotes), a unique identifier
+•	condition, an expression describing the condition under which the cyber requirement is active
+•	cia, the security concern (C, I, or A)
+•	severity, the severity level (Catastrophic, Hazardous, Major, Minor, or None)
+•	comment (optional, in quotes), an additional note with no semantic value
+CyberRel fields are:
+•	id (in quotes), a unique identifier
+•	output, a single port security concern that becomes active under the input condition
+•	inputs (optional), an expression describing the condition under which the relation is active; if absent, signifies that the output condition is always active
+•	comment (optional, in quotes), an additional note with no semantic value
+There is also a condensed syntax for cyber relations (option #2 in the AADL example) that is intended for ease of input and concision. The syntax is as follows:
+CyberRel "[id]" = [input condition] => [output port]
+
+If there is no input condition, i.e. the output is always active, then the input condition may be omitted as follows:
+CyberRel "[id]" => [output port]
+
+Note that there is no condensed syntax for cyber requirements.
+
+Formal Grammar
+The following is a simplified and annotated version of the Xtext grammar. Note that there are many instances of redundancy for added flexibility beyond what is described above; for example, && may be used instead of and.
+Notation details:
+•	The Kleene star (*) denotes zero or more of the preceding element
+•	? denotes zero or one of the preceding element
+•	! denotes any token other than the following element
+•	& separates elements in an unordered group, i.e. each element must be included once and only once, except for those elements followed by ?, which may be included zero or one times
+•	<A>..<Z> represents the range of values between A and Z
+________________________________________
+Verdict: Statement*
+
+// Every statement is optionally followed by a semicolon
+Statement: (CyberReq | CyberRel) ';'?
+
+CyberReq: 'CyberReq' CyberReqBlock
+
+// Every field is optionally followed by a semicolon
+CyberReqBlock:
+    '{'
+    (
+        ( 'id' '=' STRING ';'? ) &
+        ( 'cia' '=' CIA ';'? ) &
+        ( 'severity' '=' Severity ';'? ) &
+        ( 'condition' '=' LExpr ';'? ) &
+        ( 'comment' '=' STRING ';'? )?
+    )
+    '}'
+
+// There are two ways to write a cyber relation
+CyberRel: 'CyberRel' (CyberRelBlock | CyberRelShort)
+
+// Every field is optionally followed by a semicolon
+CyberRelBlock:
+    '{'
+    (
+        ( 'id' '=' STRING ';'? ) &
+        ( 'output' '=' LPort ';'? ) &
+        ( 'inputs' '=' LExpr ';'? )? &
+        ( 'comment' '=' STRING ';'? )?
+    )
+    '}'
+
+// "=>" and "->" are semantically equivalent
+CyberRelShort:
+    STRING ('=' LExpr)? ('=>' | '->') LPort
+
+// Expression grammar is left-factored
+LExpr: LOr
+
+// Parentheses, curly brackets, and square brackets are all
+// semantically equivalent (only in expressions)
+LExprTerm:
+    | LPort
+    | LNot
+    | '(' LExpr ')'
+    | '{' LExpr '}'
+    | '[' LExpr ']'
+
+LPort: ID ':' CIA
+
+LOr: LAnd (OR LAnd)*
+
+LAnd: LExprTerm (AND LExprTerm)*
+
+LNot: NOT LExprTerm
+
+// All semantically equivalent to "or"
+OR:
+    | 'or'
+    | '|'
+    | '||'
+    | '\/'
+
+// All semantically equivalent to "and"
+AND:
+    | 'and'
+    | '&'
+    | '&&'
+    | '/\'
+
+// Both semantically equivalent to "not"
+NOT:
+    | 'not'
+    | '!'
+
+// "Confidentiality" is semantically equivalent to "C", etc.
+CIA:
+    | 'C'
+    | 'I'
+    | 'A'
+    | 'Confidentiality'
+    | 'Integrity'
+    | 'Availability'
+
+Severity:
+    | 'None'
+    | 'Minor'
+    | 'Major'
+    | 'Hazardous'
+    | 'Catastrophic'
+
+// Provided by AADL
+ID: ( 'a'..'z' | 'A'..'Z' )
+    ( '_'? ( 'a'..'z' | 'A'..'Z' | '0'..'9' ))*
+
+// Provided by AADL
+STRING:
+    | '"' ( STRING_ESC | !( '\' | '"' ) )* '"'
+    | "'" ( STRING_ESC | !( '\' | "'" ) )* "'"
+
+// Provided by AADL
+STRING_ESC: '\' ( 'b'|'t'|'n'|'f'|'r'|'u'|'"'|"'"|'\' )
 
  
