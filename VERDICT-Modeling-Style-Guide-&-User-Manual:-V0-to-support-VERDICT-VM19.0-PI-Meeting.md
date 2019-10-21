@@ -54,6 +54,7 @@ At the time of the 2019 PI Meeting VERDICT 19.0 Release, the VERDICT tool suppor
 * system
 * in data port
 * out data port 
+* No support for hierarchical models
 
 ## Simple Delivery Drone Example
 The VERDICT team created the Delivery Drone model to demonstrate the tool functionality. The figure below shows an AADL model diagram of a delivery drone that may be used to deliver packages to residential locations.
