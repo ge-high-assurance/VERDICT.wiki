@@ -55,8 +55,7 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 ### 4.2.3) Reviewing the Architectural Analysis Results
 
 ## 4.3) Behavioral Analysis
-### 4.3.1) Extending the Architectural Model with Behavior Model 
-Behavioral Analysis
+### 4.3.1) Extending the Architectural Model with Behavior 
 ### 4.3.2) Performing Behavioral Analysis
 ### 4.3.3) Reviewing the Behavioral Analysis Results 
 ## 4.4) Summary of Delivery Drone Example
