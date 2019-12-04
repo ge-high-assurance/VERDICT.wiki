@@ -31,6 +31,7 @@ The second major function in the GE TA 2 Design for Resiliency project is the Cy
 ## 5.1) Components & Connections
 ## 5.2) VERDICT AADL Annex
 ## 5.3) Declaring Data Types and VERDICT Properties
+## 5.4) Cyber, Safety and Mission Requirements
 # 6) Annotating an AADL Model for Architectural Analysis
 # 7) Annotating an AADL Model for Behavioral Analysis
 # 8) Working Example of the Delivery Drone Model
