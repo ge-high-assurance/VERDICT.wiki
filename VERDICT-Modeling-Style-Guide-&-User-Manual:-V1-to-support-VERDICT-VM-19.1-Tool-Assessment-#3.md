@@ -25,7 +25,7 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 1. Support for additional AADL language
 2. Integrated translator with the UTRC TA 4 team
  
-# 2) Architectural Models for VERDICT Analysis
+# 2) VERDICT Analysis for Architectural Models
 ## 2.1) Creating Architectural Models
 ## 2.2) Declaring VERDICT Properties and Data Types
 ### 2.2.1) Cyber Attack Properties from TA 1
@@ -45,10 +45,14 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 ### 2.6.5) Fault Tree 
 ## 2.7) User entered Cyber Defense Properties
 
-# 3) Behavioral Model Analysis
+# 3) VERDICT Analysis for Behavioral Model Analysis
+## 3.1) Creating Behavioral Models
+## 3.2) Defining Formal Properties
+## 3.3) Options for Analysis
+## 3.4) Analysis Feedback
 
 # 4) Delivery Drone Example
-## 4.1) The Architectural Model 
+## 4.1) The Architectural Model
 ## 4.2) Architectural Analysis 
 ### 4.2.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
 ### 4.2.2) Performing Architectural Analysis
