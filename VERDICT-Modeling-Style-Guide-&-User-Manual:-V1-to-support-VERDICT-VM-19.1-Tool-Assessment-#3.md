@@ -36,8 +36,8 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 ## 2.4) Cyber and Safety Relations
 ## 2.5) VERDICT AADL Annex
 ## 2.6) VERDICT User Feedback
-### 2.6.1) CAPEC Threats
-### 2.6.2) Recommended Mitigations
+### 2.6.1) ([CAPEC's](https://capec.mitre.org/)) Threats
+### 2.6.2) Recommended Cyber Defense Mitigations ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
 ### 2.6.3) Attack-Defense Tree
 ### 2.6.4) Reliability Cut Set Feedback
 ### 2.6.5) Fault Tree 
