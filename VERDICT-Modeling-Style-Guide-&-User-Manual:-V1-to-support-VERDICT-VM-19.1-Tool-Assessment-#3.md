@@ -49,7 +49,7 @@ To create an AADL model
 ### 2.6.5) Fault Tree 
 ## 2.7) User entered Cyber Defense Properties
 
-# 3) VERDICT Analysis for Behavioral Model Analysis
+# 3) VERDICT Analysis for Behavioral Model Analysis (Iowa)
 ## 3.1) Creating Behavioral Models
 ## 3.2) Defining Formal Properties
 ## 3.3) Options for Analysis
@@ -62,7 +62,7 @@ To create an AADL model
 ### 4.2.2) Performing Architectural Analysis
 ### 4.2.3) Reviewing the Architectural Analysis Results
 
-## 4.3) Behavioral Analysis
+## 4.3) Behavioral Analysis (Iowa)
 ### 4.3.1) Extending the Architectural Model with Behavior 
 ### 4.3.2) Performing Behavioral Analysis
 ### 4.3.3) Reviewing the Behavioral Analysis Results 
