@@ -48,11 +48,18 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 # 3) Behavioral Model Analysis
 
 # 4) Delivery Drone Example
-## 4.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
-## 4.2) Annotating the Delivery Drone AADL Model for Behavioral Analysis
-## 4.3) Delivery Drone Architectural Analysis
-## 4.4) Delivery Drone Behavioral Analysis
-## 4.5) Delivery Drone Analysis Results
+## 4.1) The Architectural Model 
+## 4.2) Architectural Analysis 
+### 4.2.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
+### 4.2.2) Performing Architectural Analysis
+### 4.2.3) Reviewing the Architectural Analysis Results
+
+## 4.3) Behavioral Analysis
+### 4.3.1) Extending the Architectural Model with Behavior Model 
+Behavioral Analysis
+### 4.3.2) Performing Behavioral Analysis
+### 4.3.3) Reviewing the Behavioral Analysis Results 
+## 4.4) Summary of Delivery Drone Example
 
 # 5) Working with the Virtual Machine(VM)
 ## 5.1) Introduction
