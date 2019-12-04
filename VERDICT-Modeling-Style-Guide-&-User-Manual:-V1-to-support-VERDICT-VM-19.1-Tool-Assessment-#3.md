@@ -1,5 +1,5 @@
 # 1) Tool Introduction
-This Wiki provides a technical description of the Verification Evidence and Resilient Design in Anticipation of Cybersecurity Threats (VERDICT) project which is part of the DARPA Cyber Assured Systems Engineering ([CASE](https://www.darpa.mil/program/cyber-assured-systems-engineering)) program. The VERDICT team is composed of researchers and engineers from General Electric Research (GRC), General Electric Aviation Systems (GEAS), and the University of Iowa (UI). The team is creating the VERDICT tool to generate Fault and Attack-Defense trees with quantified reliability and likelihood of successful attack metrics, prove behavioral models meet formal cyber properties, identify the need for and suggest placement of run time monitors, and generate cyber test cases. This Wiki is intended to help end users of the tool understand how to create models and run the tool. For more information on VERDICT Modeling see [VERDICT Modeling Tutorial 1](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial) and [VERDICT Modeling Tutorial 2](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial-II).
+This Wiki provides a technical description of the Verification Evidence and Resilient Design in Anticipation of Cybersecurity Threats (VERDICT) project which is part of the DARPA Cyber Assured Systems Engineering ([CASE](https://www.darpa.mil/program/cyber-assured-systems-engineering)) program. The VERDICT team is composed of researchers and engineers from General Electric Research (GRC), General Electric Aviation Systems (GEAS), and the University of Iowa (UI). The team is creating the VERDICT tool to generate Fault and Attack-Defense trees with quantified reliability and likelihood of successful attack metrics, prove behavioral models meet formal cyber properties, identify the need for and suggest placement of run time monitors, and generate cyber test cases. This Wiki is intended to help end users of the tool understand how to create models and run the tool. 
 
 ## 1.1) Overview
 The Overall DARPA CASE Toolchain shown below is designed to enable System Engineers to analyze security along with other desired properties (e.g., safety, performance, cost, weight) at design time. 
@@ -26,7 +26,11 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 2. Integrated translator with the UTRC TA 4 team
  
 # 2) VERDICT Analysis for Architectural Models
+The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The Tool Assessment #3 version of VERDICT is delivered with OSATE 2.6.0. This document provides an introduction to creating an AADL model for analysis with VERDICT. For more information on VERDICT Modeling see [VERDICT Modeling Tutorial 1](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial) and [VERDICT Modeling Tutorial 2](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial-II).
+
 ## 2.1) Creating Architectural Models
+To create an AADL model 
+
 ## 2.2) Declaring VERDICT Properties and Data Types
 ### 2.2.1) Cyber Attack Properties from TA 1
 ### 2.2.2) Component and Connection Properties
