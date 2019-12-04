@@ -34,4 +34,8 @@ The second major function in the GE TA 2 Design for Resiliency project is the Cy
 # 6) Annotating an AADL Model for Architectural Analysis
 # 7) Annotating an AADL Model for Behavioral Analysis
 # 8) Working Example of the Delivery Drone Model
-# 9) Summary and Conclusions
+# 9) Working with the Virtual Machine(VM)
+## 9.1) Introduction
+## 9.2) Download instructions
+## 9.3) Moving models to and from the VM
+# 10) Summary and Conclusions
