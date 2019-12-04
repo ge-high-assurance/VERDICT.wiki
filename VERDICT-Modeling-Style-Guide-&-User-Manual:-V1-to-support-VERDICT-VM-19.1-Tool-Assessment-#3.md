@@ -18,12 +18,13 @@ The second major function in the GE TA 2 Design for Resiliency project is the Cy
 ## 1.5) New Capabilities since the PI Meeting in August
 ## 1.6) New Capability targeted for February PI Meeting
 # 2) Architectural Model Analysis Introduction
-## 2.1) Properties
-### 2.1.1) Cyber Attack Properties from TA 1
-### 2.1.2) Component and Connection Properties
-### 2.1.3) Cyber Defense Properties
-## 2.2) CAPEC Threat Models
-## 2.3) Mitigations
+## 2.1) Architectural Models
+## 2.2) Properties
+### 2.2.1) Cyber Attack Properties from TA 1
+### 2.2.2) Component and Connection Properties
+### 2.2.3) Cyber Defense Properties
+## 2.3) CAPEC Threat Models
+## 2.4) Mitigations
 # 3) Behavioral Model Analysis Introduction
 # 4) Delivery Drone Example Introduction
 # 5) Capturing the AADL Model for VERDICT
