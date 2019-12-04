@@ -25,27 +25,36 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 1. Support for additional AADL language
 2. Integrated translator with the UTRC TA 4 team
  
-# 2) Architectural Model Analysis Introduction
-## 2.1) Architectural Models
-## 2.2) Properties
+# 2) Architectural Models for VERDICT Analysis
+## 2.1) Creating Architectural Models
+## 2.2) Declaring VERDICT Properties and Data Types
 ### 2.2.1) Cyber Attack Properties from TA 1
 ### 2.2.2) Component and Connection Properties
 ### 2.2.3) Cyber Defense Properties
-## 2.3) CAPEC Threat Models
-## 2.4) Mitigations
-# 3) Behavioral Model Analysis Introduction
-# 4) Delivery Drone Example Introduction
-# 5) Capturing the AADL Model for VERDICT
-## 5.1) Components & Connections
-## 5.2) VERDICT AADL Annex
-## 5.3) Declaring Data Types and VERDICT Properties
-## 5.4) Cyber, Safety and Mission Requirements
-## 5.5) Cyber and Safety Relations
-# 6) Annotating an AADL Model for Architectural Analysis
-# 7) Annotating an AADL Model for Behavioral Analysis
-# 8) Working Example of the Delivery Drone Model
-# 9) Working with the Virtual Machine(VM)
-## 9.1) Introduction
-## 9.2) Download instructions
-## 9.3) Moving models to and from the VM
-# 10) Summary and Conclusions
+### 2.2.4) Data Types
+## 2.3) Cyber, Safety and Mission Requirements
+## 2.4) Cyber and Safety Relations
+## 2.5) VERDICT AADL Annex
+## 2.6) VERDICT User Feedback
+### 2.6.1) CAPEC Threat Models
+### 2.6.2) Recommended Mitigations
+### 2.6.3) Attack-Defense Tree
+### 2.6.4) Reliability Cut Set Feedback
+### 2.6.5) Fault Tree 
+## 2.7) User entered Cyber Defense Properties
+
+# 3) Behavioral Model Analysis
+
+# 4) Delivery Drone Example
+## 4.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
+## 4.2) Annotating the Delivery Drone AADL Model for Behavioral Analysis
+## 4.3) Delivery Drone Architectural Analysis
+## 4.4) Delivery Drone Behavioral Analysis
+## 4.5) Delivery Drone Analysis Results
+
+# 5) Working with the Virtual Machine(VM)
+## 5.1) Introduction
+## 5.2) Download instructions
+## 5.3) Moving models to and from the VM
+
+# 6) Summary and Conclusions
