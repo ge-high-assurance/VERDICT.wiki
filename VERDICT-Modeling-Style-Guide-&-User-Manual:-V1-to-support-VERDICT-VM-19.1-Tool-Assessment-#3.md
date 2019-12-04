@@ -77,6 +77,7 @@ To create an AADL model
 2. Click the right mouse button on the folder icon, then click on the Shared Folder Settings when it pops up.
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM2.png)
 3. Click on the green folder+ icon to add a new shared folder.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM3.png)
 4. Enter the new folder’s location in the Folder Path.  Click the OK button.
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM4.png)
