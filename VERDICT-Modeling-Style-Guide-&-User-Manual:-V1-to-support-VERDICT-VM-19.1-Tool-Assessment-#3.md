@@ -73,21 +73,35 @@ To create an AADL model
 ## 5.2) Download instructions
 ## 5.3) Moving models to and from the VM
 1. Move the mouse to the folder icon in your VirtualBox window’s tray.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM1.png)
+
 2. Click the right mouse button on the folder icon, then click on the Shared Folder Settings when it pops up.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM2.png)
+
 3. Click on the green folder+ icon to add a new shared folder.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM3.png)
+
 4. Enter the new folder’s location in the Folder Path.  Click the OK button.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM4.png)
+
 5. Click the OK button to save the new Shared Folder setting.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM5.png)
+
 6. Now the folder icon in the VirtualBox window’s tray will have a blue color and if you mouse over it, it will pop up the name of the shared folder that is available to the VM.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM6.png)
+
 7. You still need to do one more step before the VM can use the shared folder.  Open a terminal window and run the following command: sudo mount -t vboxsf VMShare /mnt. 
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM7.png)
+
 8. Now you can copy files between /mnt and /home/ubuntu as necessary.  If you need to remove or change the shared folder later, run the following command: sudo umount /mnt.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM8.png)
 
 # 6) Summary and Conclusions
