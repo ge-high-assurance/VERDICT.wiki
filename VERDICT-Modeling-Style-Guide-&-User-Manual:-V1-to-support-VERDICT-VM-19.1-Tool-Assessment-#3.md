@@ -16,7 +16,7 @@ The second major function in the GE TA 2 Design for Resiliency project is the Cy
 
 ## 1.4) New Capabilities since the PI Meeting in August
 The VERDICT 19.1 release includes the following new capabilities:
-1. Support for additional component, connector, Cyber Attack and Cyber Defense Properties
+1. Support for additional Component, Connector, Cyber Attack and Cyber Defense Properties
 2. Support for additional CAPEC threats and NIST-800-53 mitigations
 3. Support for hierarchical AADL models
  
