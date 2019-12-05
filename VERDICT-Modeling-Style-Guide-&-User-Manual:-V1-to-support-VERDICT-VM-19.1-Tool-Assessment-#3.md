@@ -168,9 +168,11 @@ Cyber Defense and Design Assurance Level (DAL) properties are declared in the VE
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Defense%20Properties.png)
 
-### 2.2.5) Setting VERDICT Properties int eh model.
+### 2.2.5) Setting VERDICT Properties in the AADL model
 
-![](This section of the document provides more information on the various property types and how to use them.)
+The following figure shows VERDICT properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model.  
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Properties%20in%20model.png)
 
 ## 2.3) Cyber & Safety Requirements and Relations
 ### 2.3.1) VERDICT AADL Annex
