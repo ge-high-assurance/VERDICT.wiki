@@ -170,7 +170,7 @@ Cyber Defense and Design Assurance Level (DAL) properties are declared in the VE
 
 ### 2.2.5) Setting VERDICT Properties in the AADL model
 
-The following figure shows VERDICT Component,Cyber Defense and DAL properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model. The Port, Connection and Component Properties should become part of design practice and included as common attributes of reused components. We intend to develop a library of common component aadl models that include VERDICT properties. The system engineer will review and perhaps update VERDICT properties during design, then perform VERDICT analysis and recommend additional safety and\or security mitigation.    
+The following figure shows VERDICT Component,Cyber Defense and DAL properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model. The Port, Connection, Component, Cyber Defense and DAL Properties should become part of design practice and included as common attributes for reused components. We intend to develop a library of common component aadl models that include VERDICT properties. The system engineer will review and perhaps update VERDICT properties during design, then perform VERDICT analysis and , based on the feedback, recommend additional safety and\or security mitigation.    
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties.png)
 
