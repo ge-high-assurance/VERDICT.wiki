@@ -44,6 +44,8 @@ Component and connection properties are declared in the VERCICT_Properties.aadl 
 
 ### 2.2.3) Cyber Defense Properties
 
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Defense%20Properties.png)
+
 ## 2.3) Cyber & Safety Requirements and Relations
 ### 2.3.1) VERDICT AADL Annex
 ### 2.3.2) Security Requirements & Relations 
