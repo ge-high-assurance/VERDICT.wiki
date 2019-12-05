@@ -162,7 +162,9 @@ Component properties are declared in the VERCICT_Properties.aadl file shown in t
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties.png)
 
-### 2.2.3) Cyber Defense Properties
+### 2.2.4) Cyber Defense and Design Assurance Level Properties
+
+Cyber Defense and Design Assurance Level (DAL) properties are declared in the VERCICT_Properties.aadl file shown in the following figure. 
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Defense%20Properties.png)
 
