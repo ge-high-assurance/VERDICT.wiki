@@ -194,8 +194,19 @@ The following figure shows VERDICT Component,Cyber Defense and DAL properties be
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Requirement.png)
 
 ## 2.4) VERDICT User Feedback
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Feedback.png)
+
 ### 2.4.1) [CAPEC](https://capec.mitre.org/) Threats
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20CAPEC.png)
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20CAPEC%20Map.png)
+
 ### 2.4.2) Recommended Cyber Defense Mitigations ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20NIST.png)
+
 ### 2.4.3) Attack-Defense Tree
 ### 2.4.4) Reliability Cut Set Feedback
 ### 2.4.5) Fault Tree 
