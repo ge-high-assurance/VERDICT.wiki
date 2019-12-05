@@ -29,23 +29,25 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The Tool Assessment #3 version of VERDICT is delivered with OSATE 2.6.0. This document provides an introduction to creating an AADL model for analysis with VERDICT. For more information on VERDICT Modeling see [VERDICT Modeling Tutorial 1](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial) and [VERDICT Modeling Tutorial 2](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial-II).
 
 ## 2.1) Creating Architectural Models
-To create an AADL model 
+To create an AADL model ... 
 
-## 2.2) Declaring VERDICT Properties and Data Types
+## 2.2) Declaring VERDICT Properties
 ### 2.2.1) Cyber Attack Properties from TA 1
 ### 2.2.2) Component and Connection Properties
 ### 2.2.3) Cyber Defense Properties
-### 2.2.4) Data Types
+
 ## 2.3) Cyber & Safety Requirements and Relations
 ### 2.3.1) VERDICT AADL Annex
 ### 2.3.2) Security Requirements & Relations 
 ### 2.3.3) Safety Requirements & Relations
+
 ## 2.4) VERDICT User Feedback
 ### 2.4.1) [CAPEC](https://capec.mitre.org/) Threats
 ### 2.4.2) Recommended Cyber Defense Mitigations ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
 ### 2.4.3) Attack-Defense Tree
 ### 2.4.4) Reliability Cut Set Feedback
 ### 2.4.5) Fault Tree 
+
 ## 2.5) User entered Cyber Defense Properties
 
 # 3) VERDICT Analysis for Behavioral Model Analysis (Iowa)
@@ -64,7 +66,8 @@ To create an AADL model
 ## 4.3) Behavioral Analysis (Iowa)
 ### 4.3.1) Extending the Architectural Model with Behavior 
 ### 4.3.2) Performing Behavioral Analysis
-### 4.3.3) Reviewing the Behavioral Analysis Results 
+### 4.3.3) Reviewing the Behavioral Analysis Results
+ 
 ## 4.4) Summary of Delivery Drone Example
 
 # 5) Working with the Virtual Machine(VM)
