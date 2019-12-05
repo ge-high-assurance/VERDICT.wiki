@@ -28,7 +28,7 @@ The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to i
 # 2) VERDICT Analysis for Architectural Models
 The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The Tool Assessment #3 version of VERDICT is delivered with OSATE 2.6.0. This document provides an introduction to creating an AADL model for analysis with VERDICT. For more information on VERDICT Modeling see [VERDICT Modeling Tutorial 2](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial-II).
 
-## 2.1) Creating an AADl Model
+## 2.1) Creating an AADL Model for VERDICT
 
 ## Introduction
 
