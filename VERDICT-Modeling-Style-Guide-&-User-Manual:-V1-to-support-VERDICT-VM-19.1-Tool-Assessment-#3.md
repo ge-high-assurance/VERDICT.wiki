@@ -38,6 +38,9 @@ TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Pro
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/TA1%20Cyber%20Attack%20Table.png)  
 
 ### 2.2.2) Component and Connection Properties
+Component and connection properties are declared in the VERCICT_Properties.aadl file shown in the following figure. 
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20and%20Connection%20Properties%20Table.png)
+
 ### 2.2.3) Cyber Defense Properties
 
 ## 2.3) Cyber & Safety Requirements and Relations
