@@ -33,6 +33,10 @@ To create an AADL model ...
 
 ## 2.2) Declaring VERDICT Properties
 ### 2.2.1) Cyber Attack Properties from TA 1
+TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Properties. The teams will use these properties in 2020 versions of the tool chain to communicate cyber requirements from TA 1 to TA 2. For example, the first Cyber Attack Property in the table is Configurations Attack. TA 1 will assign the Configuration Attack property to appropriate components and connections in the AADL model. If TA 1 associated the Configuration Attack property with the Mission Management application, TA 2 would interpret that as "The Mission Management application shall be resilient to Configuration Attack". 
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/TA1%20Cyber%20Attack%20Table.png)  
+
 ### 2.2.2) Component and Connection Properties
 ### 2.2.3) Cyber Defense Properties
 
