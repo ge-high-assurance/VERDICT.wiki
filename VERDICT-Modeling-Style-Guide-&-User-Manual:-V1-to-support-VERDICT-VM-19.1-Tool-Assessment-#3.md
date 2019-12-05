@@ -36,18 +36,17 @@ To create an AADL model
 ### 2.2.2) Component and Connection Properties
 ### 2.2.3) Cyber Defense Properties
 ### 2.2.4) Data Types
-## 2.3) Cyber, Safety and Mission Requirements
-## 2.4) Cyber and Safety Relations
-## 2.5) VERDICT AADL Annex
-### 2.5.1) Security
-### 2.5.2) Safety
-## 2.6) VERDICT User Feedback
-### 2.6.1) [CAPEC](https://capec.mitre.org/) Threats
-### 2.6.2) Recommended Cyber Defense Mitigations ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
-### 2.6.3) Attack-Defense Tree
-### 2.6.4) Reliability Cut Set Feedback
-### 2.6.5) Fault Tree 
-## 2.7) User entered Cyber Defense Properties
+## 2.3) Cyber & Safety Requirements and Relations
+### 2.3.1) VERDICT AADL Annex
+### 2.3.2) Security Requirements & Relations 
+### 2.3.3) Safety Requirements & Relations
+## 2.4) VERDICT User Feedback
+### 2.4.1) [CAPEC](https://capec.mitre.org/) Threats
+### 2.4.2) Recommended Cyber Defense Mitigations ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
+### 2.4.3) Attack-Defense Tree
+### 2.4.4) Reliability Cut Set Feedback
+### 2.4.5) Fault Tree 
+## 2.5) User entered Cyber Defense Properties
 
 # 3) VERDICT Analysis for Behavioral Model Analysis (Iowa)
 ## 3.1) Creating Behavioral Models
