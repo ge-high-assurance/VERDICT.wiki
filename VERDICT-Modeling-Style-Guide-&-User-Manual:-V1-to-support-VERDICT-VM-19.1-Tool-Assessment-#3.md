@@ -30,8 +30,6 @@ The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) 
 
 ## 2.1) Creating an AADl Model
 
-# VERDICT Modeling Tutorial
-
 ## Introduction
 
 This document describes how to use [AADL](http://www.openaadl.org/) to model the architecture and behavior of a simple settable thermostat. The aim of this tutorial is to introduce through an example the main concepts of top-down component-based design in AADL, and to show the specific AADL modeling constructs supported by the VERDICT tool chain.
