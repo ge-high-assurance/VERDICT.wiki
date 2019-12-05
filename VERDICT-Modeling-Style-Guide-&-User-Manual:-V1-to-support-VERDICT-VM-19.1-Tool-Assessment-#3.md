@@ -176,8 +176,22 @@ The following figure shows VERDICT Component,Cyber Defense and DAL properties be
 
 ## 2.3) Cyber & Safety Requirements and Relations
 ### 2.3.1) VERDICT AADL Annex
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Mission%20Requirements.png)
+
 ### 2.3.2) Security Requirements & Relations 
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Relation.png)
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Requirement.png)
+
 ### 2.3.3) Safety Requirements & Relations
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Error%20Event.png)
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Relation.png)
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Requirement.png)
 
 ## 2.4) VERDICT User Feedback
 ### 2.4.1) [CAPEC](https://capec.mitre.org/) Threats
