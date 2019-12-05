@@ -224,7 +224,7 @@ The following figure shows VERDICT Component,Cyber Defense and DAL properties be
 
 ## 2.5) User entered Cyber Defense Properties
 
-
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Secure.png)
 
 # 3) VERDICT Analysis for Behavioral Model Analysis (Iowa)
 ## 3.1) Creating Behavioral Models
