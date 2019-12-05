@@ -241,13 +241,26 @@ To illustrate VERDICT, we created an architectural and behavioral AADL [AADL mod
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Delivery%20Drone%20AADL%20Model.png)
 
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%200.png)
+
 ## 4.2) Architectural Analysis 
+
+
 ### 4.2.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
 
-
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step1.png)
 
 ### 4.2.2) Performing Architectural Analysis
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%202.png)
+
 ### 4.2.3) Reviewing the Architectural Analysis Results
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%204.png)
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%206.png)
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%205.png)
 
 ## 4.3) Behavioral Analysis (Iowa)
 ### 4.3.1) Extending the Architectural Model with Behavior 
