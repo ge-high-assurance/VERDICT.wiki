@@ -144,8 +144,8 @@ Additional operators, temporal or not, can be defined by the user by providing `
 The final AADL model for the Thermostat Controller is available [here](https://github.com/ge-high-assurance/VERDICT/blob/master/models/Thermostat/Thermostat.aadl). You can comment out the assumption `"Up/Down button signals are mutually exclusive"` (by prepending it with `--`) to verify the failure of the two `setpoint` properties mentioned earlier. 
 
 
-## 2.2) Declaring VERDICT Properties
-After your AADL model is created, you may add properties to it that will be used by the VERDICT tool during the analysis. There are five types for VERDICT Properties: 1) Component, 2) Connection and Port, 3) Cyber Attack, 4) Cyber Defense and 5) Design Assurance Level (DAL). The DAL properties are always used in combination with Cyber Defense properties. This section of the document provides more information on the various property types and how to use them. 
+## 2.2) Declaring and setting VERDICT Properties
+After your AADL model is created, you may add properties to it that will be used by the VERDICT tool during the analysis. There are five types for VERDICT Properties: 1) Component, 2) Connection and Port, 3) Cyber Attack, 4) Cyber Defense and 5) Design Assurance Level (DAL). The DAL properties are always used in combination with Cyber Defense properties. The VERDICT Properties are declared in the VERDICT_Properties.aadl file and then set for specific ports, connections and components in the "system implementation" section of the model.  are This section of the document provides more information on the various property types and how to use them.
 
 ### 2.2.1) Cyber Attack Properties from TA 1
 TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Properties. The teams will use these properties in 2020 versions of the tool chain to communicate cyber requirements from TA 1 to TA 2. For example, the first Cyber Attack Property in the table is Configurations Attack. TA 1 will assign the Configuration Attack property to appropriate components and connections in the AADL model. If TA 1 associated the Configuration Attack property with the Mission Management application, TA 2 would interpret that as "The Mission Management application shall be resilient to Configuration Attack". 
@@ -167,6 +167,10 @@ Component properties are declared in the VERCICT_Properties.aadl file shown in t
 Cyber Defense and Design Assurance Level (DAL) properties are declared in the VERCICT_Properties.aadl file shown in the following figure. 
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Defense%20Properties.png)
+
+### 2.2.5) Setting VERDICT Properties int eh model.
+
+![](This section of the document provides more information on the various property types and how to use them.)
 
 ## 2.3) Cyber & Safety Requirements and Relations
 ### 2.3.1) VERDICT AADL Annex
