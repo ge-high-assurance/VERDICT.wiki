@@ -160,7 +160,7 @@ Port and Connection properties are declared in the VERCICT_Properties.aadl file 
 ### 2.2.3) Component Properties
 Component properties are declared in the VERCICT_Properties.aadl file shown in the following figure. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties.png)
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties%20Declaration.png)
 
 ### 2.2.4) Cyber Defense and Design Assurance Level Properties
 
