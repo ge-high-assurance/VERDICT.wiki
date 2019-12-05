@@ -175,6 +175,9 @@ The following figure shows VERDICT Component,Cyber Defense and DAL properties be
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties.png)
 
 ## 2.3) Cyber & Safety Requirements and Relations
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Set%20Parameters.png)
+
 ### 2.3.1) VERDICT AADL Annex
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Mission%20Requirements.png)
@@ -208,10 +211,20 @@ The following figure shows VERDICT Component,Cyber Defense and DAL properties be
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20NIST.png)
 
 ### 2.4.3) Attack-Defense Tree
-### 2.4.4) Reliability Cut Set Feedback
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Attack%20Defense%20Tree.png)
+
+### 2.4.4) Safety\Reliability Feedback
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Safety.png)
+
 ### 2.4.5) Fault Tree 
 
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Fault%20Tree.png)
+
 ## 2.5) User entered Cyber Defense Properties
+
+
 
 # 3) VERDICT Analysis for Behavioral Model Analysis (Iowa)
 ## 3.1) Creating Behavioral Models
