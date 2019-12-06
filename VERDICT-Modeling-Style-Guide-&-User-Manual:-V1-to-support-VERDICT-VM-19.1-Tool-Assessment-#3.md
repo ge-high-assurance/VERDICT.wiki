@@ -292,7 +292,7 @@ The following figure shows the Radio component in the _DeliveryDrone_ model. It 
 
 ## 4.2) Architectural Analysis 
 
-Now we show an example with commented out the Cyber Defenses and DAL's, then run the VERDICT MBAS analysis. The results will highlight the vulnerabilities in the model, show the calculated Likelihood of Successful Attack, the relevant CAPEC threats, and suggested NIST 800-53 defenses.
+Now we show an example with commented out Cyber Defenses and DAL's, then run the VERDICT MBAS analysis. The results will highlight the vulnerabilities in the model, show the calculated Likelihood of Successful Attack, the relevant CAPEC threats, and suggested NIST 800-53 defenses.
 
 ### 4.2.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
 
