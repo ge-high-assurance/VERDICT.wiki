@@ -196,7 +196,7 @@ The following figure shows the template for defining Mission Requirements in the
 
 ### 2.3.2) Security Relations & Requirements
 
-The following figure shows the template for defining Cyber Relations in the VERDICT annex. Cyber Relations are used to map component vulnerability of inputs to outputs. For example, the figure below shows that the Availability of out1 is impacted by the the Availability of both in1 and in2.  
+The following figure shows the template for defining Cyber Relations in the VERDICT annex. Cyber Relations are used to map component vulnerability of inputs to outputs. For example, the figure below shows that the Availability of out1 is impacted by the the Availability of in1 or in2.  
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Relation.png)
 
