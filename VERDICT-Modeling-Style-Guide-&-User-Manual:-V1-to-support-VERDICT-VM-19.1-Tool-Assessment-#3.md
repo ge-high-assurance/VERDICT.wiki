@@ -14,14 +14,14 @@ The GE team is working on TA 2, Design for Resiliency. The GE VERDICT tool has t
 ## 1.3) Cyber Resiliency Verifier (CRV)
 The second major function in the GE TA 2 Design for Resiliency project is the Cyber-Resiliency Verifier (CRV). The CRV takes in formal cyber-resiliency properties/requirements, architecture, and behavioral models - performs a formal analysis using an improved version of the Kind2 model checker developed at the University of Iowa, then returns design proof evidence, localized design errors, suggested run time monitors, and test cases. 
 
-## 1.4) New Capabilities since the PI Meeting in August
+## 1.4) New Capabilities since the PI Meeting in August 2019
 The VERDICT 19.1 release includes the following new capabilities:
 1. Support for additional Component, Connector, Cyber Attack and Cyber Defense Properties
 2. Support for additional CAPEC threats and NIST-800-53 mitigations
 3. Support for hierarchical AADL models
  
 ## 1.5) New Capability targeted for February PI Meeting
-The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to include the following new capabilities:
+The VERDICT 20.0 release planned for the PI Meeting in February 2020 intends to include the following new capabilities:
 1. Support for additional AADL language elements
 2. Update on integration of translator with the UTRC TA 4 team
 
@@ -31,7 +31,7 @@ At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT too
 * system
 * in data port
 * out data port 
-* Support for hierarchical models
+* subcomponents
  
 # 2) VERDICT Analysis for Architectural Models
 The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The Tool Assessment #3 version of VERDICT is delivered with OSATE 2.6.0. This document provides an introduction to creating an AADL model for analysis with VERDICT. For more information on VERDICT Modeling see [VERDICT Modeling Tutorial 2](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial-II).
@@ -185,7 +185,7 @@ The following figure shows VERDICT Component,Cyber Defense and DAL properties be
 
 ## 2.3) Mission, Cyber & Safety Requirements and Relations defined in VERDICT Annex
 
-Mission, Cyber & Safety Requirements, Cyber & Safety Relations, and Error Events are written in the AADL model using the VERDICT annex. Cyber, Safety and Mission Requirements may only be declared in a verdict annex within the top-level system type, and they describe the system as a whole. Cyber & Safety Requirements can be aggregated and associated to a particular Mission Requirement. Cyber & Safety Relations may only be declared within a subcomponent system type, and they describe the vulnerability flow between the inputs and outputs of an individual component within the system. The following figure shows an AADL system model of a  _Camera_. The _Camera_ has one input port labeled camera_in and 2 output ports labeled camera_out and health_status. The VERDICT annex is used to define Cyber & Safety Relations for the camera out port, and Error Events for _loss of availability_ and _undetected erroneous data_ of the _Camera_.   
+Mission, Cyber & Safety Requirements, Cyber & Safety Relations, and Error Events are written in the AADL model using the VERDICT annex. Cyber, Safety and Mission Requirements may only be declared in a VERDICT annex within the top-level system type, and they describe the system as a whole. Cyber Requirements can be aggregated and associated to a particular Mission Requirement. (Safety Requirements cannot be associated to Mission Requirements at this time.) Cyber & Safety Relations may only be declared within a subcomponent system type, and they describe the vulnerability flow between the inputs and outputs of an individual component within the system. The following figure shows an AADL system model of a  _Camera_. The _Camera_ has one input port labeled camera_in and 2 output ports labeled camera_out and health_status. The VERDICT annex is used to define Cyber & Safety Relations for the camera out port, and Error Events for _loss of availability_ and _undetected erroneous data_ of the _Camera_.   
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Set%20Parameters.png) 
 
@@ -195,7 +195,7 @@ The following figure shows the template for defining Mission Requirements in the
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Mission%20Requirements.png)
 
-### 2.3.2) Security Requirements & Relations 
+### 2.3.2) Security Relations & Requirements
 
 The following figure shows the template for defining Cyber Relations in the VERDICT annex. Cyber Relations are used to map component inputs to outputs.  
 
@@ -206,7 +206,7 @@ The comm_out integrity is impacted by the plan_in integrity, etc.
 
 ![Cyber Relations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Relations.PNG)
 
-The following figure shows the template for defining Cyber Requirements in the VERDICT annex.
+The following figure shows the template for defining Cyber Requirements in the VERDICT annex. Cyber Requirements must only be declared at the top most system level of the AADL project.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Requirement.png)
 
@@ -220,7 +220,7 @@ The following figure shows the template for defining Safety Relations in the VER
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Relation.png)
 
-The following figure shows the template for defining Safety Requirements in the VERDICT annex.
+The following figure shows the template for defining Safety Requirements in the VERDICT annex. Safety Requirements must only be declared at the top most system level of the AADL project.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Requirement.png)
 
