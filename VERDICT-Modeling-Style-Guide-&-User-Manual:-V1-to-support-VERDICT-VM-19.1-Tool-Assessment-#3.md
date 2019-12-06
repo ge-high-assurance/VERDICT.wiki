@@ -201,6 +201,11 @@ The following figure shows the template for defining Cyber Relations in the VERD
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Relation.png)
 
+VERDICT requires the user to declare the Cyber Relations for each of the components in the AADL model. Cyber Relations represent the relationship of the input and output signals of a component. Cyber Relations are defined in the declaration section of the AADL model using the verdict annex. The figure below shows the the Cyber Relations for a Radio component. 
+The comm_out integrity is impacted by the plan_in integrity, etc.
+
+![Cyber Relations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Relations.PNG)
+
 Connections at the outer edges of the AADL need to be "terminated". The following figure shows how to capture Cyber Relations for connections at the outer edges of an AADL model to support VERDICT analysis.
 
 ![Cyber Relations at Boundary](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cybr%20Relations%20at%20Boundary%20.PNG)
