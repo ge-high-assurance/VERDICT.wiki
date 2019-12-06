@@ -24,6 +24,14 @@ The VERDICT 19.1 release includes the following new capabilities:
 The VERDICT 20.0 reease planned for the PI Meeting in February 2020 intends to include the following new capabilities:
 1. Support for additional AADL language elements
 2. Update on integration of translator with the UTRC TA 4 team
+
+## 1.6) AADL Language Elements Supported
+At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT tool supported a subset of the AADL language which is shown in the following list.
+
+* system
+* in data port
+* out data port 
+* Support for hierarchical models
  
 # 2) VERDICT Analysis for Architectural Models
 The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The Tool Assessment #3 version of VERDICT is delivered with OSATE 2.6.0. This document provides an introduction to creating an AADL model for analysis with VERDICT. For more information on VERDICT Modeling see [VERDICT Modeling Tutorial 2](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Tutorial-II).
@@ -153,24 +161,25 @@ TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Pro
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/TA1%20Cyber%20Attack%20Table.png)  
 
 ### 2.2.2) Port and Connection Properties
-Port and Connection properties are declared in the VERCICT_Properties.aadl file shown in the following figure. 
+Port and Connection properties are declared in the VERDICT_Properties.aadl file shown in the following figure. All AADL models that us VERDICT can use the same VERDICT_Properties.aadl file. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the connection is _encrypted_ or _authenticated_.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Ports%20and%20Connection%20Properties.png)
 
 ### 2.2.3) Component Properties
-Component properties are declared in the VERCICT_Properties.aadl file shown in the following figure. 
+Component properties are declared in the VERDICT_Properties.aadl file shown in the following figure. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the connection is _encrypted_ or _authenticated_.
+component is _inside the trust boundary_.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties%20Declaration.png)
 
 ### 2.2.4) Cyber Defense and Design Assurance Level Properties
 
-Cyber Defense and Design Assurance Level (DAL) properties are declared in the VERCICT_Properties.aadl file shown in the following figure. 
+Cyber Defense and Design Assurance Level (DAL) properties are declared in the VERDICT_Properties.aadl file shown in the following figure. System and Design Engineers use the properties in the implementation section of the AADL model to describe important defense attributes and level of design assurance such as whether or not the connection or component has _secure boot_ or _encrypted storage_.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Defense%20Properties.png)
 
 ### 2.2.5) Setting VERDICT Properties in the AADL model
 
-The following figure shows VERDICT Component,Cyber Defense and DAL properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model. The Port, Connection, Component, Cyber Defense and DAL Properties should become part of design practice and included as common attributes for reused components. We intend to develop a library of common component aadl models that include VERDICT properties. The system engineer will review and perhaps update VERDICT properties during design, then perform VERDICT analysis and , based on the feedback, recommend additional safety and\or security mitigation.    
+The following figure shows VERDICT Component,Cyber Defense and DAL properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model. The Port, Connection, Component, Cyber Defense and DAL Properties will become part of design practice and included as common attributes for reused components. We intend to develop a library of common component AADL models that include VERDICT properties. The System and Design Engineers will review and perhaps update VERDICT properties during design, then perform VERDICT analysis and, based on the feedback, recommend additional safety and\or security mitigation.    
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties.png)
 
