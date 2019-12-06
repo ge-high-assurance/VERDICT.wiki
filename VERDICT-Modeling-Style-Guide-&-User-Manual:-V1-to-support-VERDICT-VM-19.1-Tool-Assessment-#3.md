@@ -161,7 +161,7 @@ TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Pro
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/TA1%20Cyber%20Attack%20Table.png)  
 
 ### 2.2.2) Port and Connection Properties
-Port and Connection properties are declared in the VERDICT_Properties.aadl file shown in the following figure. All AADL models that us VERDICT can use the same VERDICT_Properties.aadl file. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the connection is _encrypted_ or _authenticated_.
+Port and Connection properties are declared in the VERDICT_Properties.aadl file shown in the following figure. All AADL models that use VERDICT can use the same VERDICT_Properties.aadl file. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the connection is _encrypted_ or _authenticated_.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Ports%20and%20Connection%20Properties.png)
 
