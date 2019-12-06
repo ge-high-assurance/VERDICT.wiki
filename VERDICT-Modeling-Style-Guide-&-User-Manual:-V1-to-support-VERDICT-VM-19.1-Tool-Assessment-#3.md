@@ -287,26 +287,41 @@ To illustrate VERDICT, we created an architectural and behavioral AADL [AADL mod
 
 ## 4.1) The Architectural Model
 
+The following figure shows the AADL _diagram_ of the Delivery Drone model. At this point all of the components are AADL _systems_ with _inports_ and _outports_. The GNC component is an example of a hierarchical model. It contains the GPS and IMU components.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Delivery%20Drone%20AADL%20Model.png)
+
+The following figure shows the Radio component in the _DeliveryDrone_ model. It shows the in ports and out ports, Cyber Relations, Error Events and Safety Relations. The complete model is available [here](https://github.com/ge-high-assurance/VERDICT/tree/dec-deliverables/models/DeliveryDrone).
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%200.png)
 
 ## 4.2) Architectural Analysis 
 
+Now we show an example where comment out the Cyber Defenses and DAL's, then run the VERDICT MBAS analysis. The results will highlight the vulnerabilities in the model, show the calculated Likelihood of Successful Attack, the relevmt CAPEC threats, and suggested NIST 800-53 defenses.
 
 ### 4.2.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
+
+The following figure shows the _Radio_ component form the Impl (implementation) section of the model. It is important to note that, based on the VERDICT Component Property definitions), the _Radio_ is inside the trusted boundary, but is receiving both data and control from untrusted sources. 
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step1.png)
 
 ### 4.2.2) Performing Architectural Analysis
 
+The following diagram shows the _DeliveryDrone_ model selected on the left pane and the Run Model Based Architecture Analysis being selected from the Verdict - Model Based Architecture Synthesis tab on the main Pull Down pane. This initiates the translation of the AADL model to an Intermediate Modeling Language (IML) and then to the VERDICT design model and finally the analysis. The user can observe the steps of the progression in the Console pane. The process can take a couple of minutes. 
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%202.png)
 
 ### 4.2.3) Reviewing the Architectural Analysis Results
 
+The results of the analysis highlight the vulnerabilities in the _Radio_. You can also see that defenses have been applied to both the _Actuation_ and _Camera_ components. The figure shows that the Radio is vulnerable to a long list of CAPEC threats including 131, 25, 26, 607, 125, ..., and recommends NIST 800-53 defenses SC-6, SA 11-1, ... . At this point the System or Design Engineer using the tool would review the CAPEC (Vulnerability), NIST 800-53 (Defense Controls) and VERDICT Properties table to select the appropriate action and design assurance level. This tool allows the user to select defense properties to make the system more resilient in the architectural model, but it is up to the designers at the next level to make sure the properties are satisfied in the implementation. Mapping the properties to an assurance case is one approach to managing the information to ensure trace-ability and follow through.    
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%204.png)
 
+The following figure shows all of the VERDICT Cyber Defense Properties and DAL's set that should resolve all of the feedback. The user may want to experiemtn with commenting out subsets of the property and DAL set to understand the relationship between CAPEC's, VERDICT Properties and NIST 800-53 Defense Controls.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%206.png)
+
+The following figure shows the MBAS Results after the resiliency design improvements were made tot the architectural model.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%205.png)
 
