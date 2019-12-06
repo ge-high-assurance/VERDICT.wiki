@@ -296,7 +296,7 @@ Now we show an example with commented out Cyber Defenses and DAL's, then run the
 
 ### 4.2.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
 
-The following figure shows the _Radio_ component from the Impl (implementation) section of the model. It is important to note that, based on the VERDICT Component Property definitions), the _Radio_ is inside the trusted boundary, but is receiving both data and control from untrusted sources. 
+The following figure shows the _Radio_ component from the Impl (implementation) section of the model. It is important to note that, based on the VERDICT Component Property definitions, the _Radio_ is inside the trusted boundary, but is receiving both data and control from untrusted sources. 
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step1.png)
 
