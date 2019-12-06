@@ -373,3 +373,10 @@ The following figure shows the desktop of the VM running in Virtual Box. The OSA
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM8.png)
 
 # 6) Summary and Conclusions
+
+The main capability improvements to VERDICT in the V19.1 release are: 
+*  Support for safety modeling, cutset and fault tree generation
+*  Support for significantly more CAPEC threats and NIST 800-53 defenses
+*  Support for hierarchical modeling of sub-components in AADL 
+
+This document provided a summary of the capability currently implemented in the VERDICT tool and demonstrated it on a delivery drone use case. The tool worked well in terms of identifying vulnerabilities in the community accepted CAPEC attack patterns, and suggested NIST 800-53 defensive design modifications to improve system resiliency. In the next major sprint, the team plans to add support for additional AADL language elements. 
