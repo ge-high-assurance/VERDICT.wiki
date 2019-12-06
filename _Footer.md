@@ -1,1 +1,1 @@
-(C) General Electric Company 2019 
+&copy; General Electric Company 2019 
