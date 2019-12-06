@@ -215,7 +215,7 @@ The following figure shows the template for defining Error Events in the VERDICT
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Error%20Event.png)
 
-The following figure shows the template for defining Safety Relations in the VERDICT annex.
+The following figure shows the template for defining Safety Relations in the VERDICT annex. Safety Relations are defined in the declaration section of the AADL model using the VERDICT annex.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Relation.png)
 
