@@ -206,10 +206,6 @@ The comm_out integrity is impacted by the plan_in integrity, etc.
 
 ![Cyber Relations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Relations.PNG)
 
-Connections at the outer edges of the AADL need to be "terminated". The following figure shows how to capture Cyber Relations for connections at the outer edges of an AADL model to support VERDICT analysis.
-
-![Cyber Relations at Boundary](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cybr%20Relations%20at%20Boundary%20.PNG)
-
 The following figure shows the template for defining Cyber Requirements in the VERDICT annex.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Requirement.png)
@@ -297,7 +293,7 @@ The following figure shows the Radio component in the _DeliveryDrone_ model. It 
 
 ## 4.2) Architectural Analysis 
 
-Now we show an example where comment out the Cyber Defenses and DAL's, then run the VERDICT MBAS analysis. The results will highlight the vulnerabilities in the model, show the calculated Likelihood of Successful Attack, the relevmt CAPEC threats, and suggested NIST 800-53 defenses.
+Now we show an example where comment out the Cyber Defenses and DAL's, then run the VERDICT MBAS analysis. The results will highlight the vulnerabilities in the model, show the calculated Likelihood of Successful Attack, the relevant CAPEC threats, and suggested NIST 800-53 defenses.
 
 ### 4.2.1) Annotating the Delivery Drone AADL Model for Architectural Analysis
 
@@ -317,7 +313,7 @@ The results of the analysis highlight the vulnerabilities in the _Radio_. You ca
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%204.png)
 
-The following figure shows all of the VERDICT Cyber Defense Properties and DAL's set that should resolve all of the feedback. The user may want to experiemtn with commenting out subsets of the property and DAL set to understand the relationship between CAPEC's, VERDICT Properties and NIST 800-53 Defense Controls.
+The following figure shows all of the VERDICT Cyber Defense Properties and DAL's set that should resolve all of the feedback. The user may want to experiment with commenting out subsets of the property and DAL set to understand the relationship between CAPEC's, VERDICT Properties and NIST 800-53 Defense Controls.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%206.png)
 
