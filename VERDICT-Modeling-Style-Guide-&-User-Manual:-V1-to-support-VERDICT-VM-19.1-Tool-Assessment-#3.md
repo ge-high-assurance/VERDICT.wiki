@@ -191,49 +191,77 @@ Mission, Cyber & Safety Requirements, Cyber & Safety Relations, and Error Events
 
 ### 2.3.1) Mission Requirements
 
+The following figure shows the template for defining Mission Requirements in the VERDICT annex.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Mission%20Requirements.png)
 
 ### 2.3.2) Security Requirements & Relations 
 
+The following figure shows the template for defining Cyber Relations in the VERDICT annex. Cyber Relations are used to map component inputs to outputs.  
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Relation.png)
+
+The following figure shows the template for defining Cyber Requirements in the VERDICT annex.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Requirement.png)
 
 ### 2.3.3) Error Events and Safety Requirements & Relations
 
+The following figure shows the template for defining Error Events in the VERDICT annex.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Error%20Event.png)
 
+The following figure shows the template for defining Safety Relations in the VERDICT annex.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Relation.png)
+
+The following figure shows the template for defining Safety Requirements in the VERDICT annex.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Requirement.png)
 
 ## 2.4) VERDICT User Feedback
 
+The following figure shows MBAS user feedback in the VERDICT tool. After the VERDICT MBAS tool is executed, user feedback is provided in the MBAS Result console tab. When the Acceptable Likelihood is not satisfied, the user can right click on the red failure icon to view the Failure Paths. This tab shows the Likelihood of successful attack for each of the attacked components, along with the CAPEC Attack Type and Suggested NIST 800-53 Defense. The System and Design Engineers using the VERDICT tool will use this information to help them understand where this system is vulnerable and to suggest options for improving resilience.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Feedback.png)
 
 ### 2.4.1) [CAPEC](https://capec.mitre.org/) Threats
 
+The following figure shows a table listing all of the CAPEC threats supported by the 19.1 version of VERDICT. For more information on CAPEC, follow the link in the section title to the Mitre web site.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20CAPEC.png)
+
+The following figure shows the mapping of CAPEC threats to NIST 800-53 mitigation controls and Cyber Defense Properties. The table is very useful when analyzing the MBAS feedback in the Failure Path tab. 
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20CAPEC%20Map.png)
 
 ### 2.4.2) Recommended Cyber Defense Mitigations ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
 
+The following table shows a list of NIST Defenses supported by the 19.1 version of VERDICT. For more information on NIST 800-53 Control defenses follow the link in the section title.
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20NIST.png)
 
 ### 2.4.3) Attack-Defense Tree
+
+The following figure shows an example portion of an Attack Defense Tree graphic. These graphics are very large and more appropriately viewed on a large scale display or poster plot. 
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Attack%20Defense%20Tree.png)
 
 ### 2.4.4) Safety\Reliability Feedback
 
+The following figure shows an example of the initial output from the fault tree analysis. Eventually, this output will be formatted to match the cyber feedback. The figure shows the Cutset probability of failure for Safety Requirement 2.  
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Safety.png)
 
 ### 2.4.5) Fault Tree 
 
+The following figure shows an example portion of a Fault Tree graphic. These graphics are very large and more appropriately viewed on a large scale display or poster plot. 
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Fault%20Tree.png)
 
 ## 2.5) User entered Cyber Defense Properties
+
+The following figure shows Cyber Defense and Design Assurance Level properties being applied to the _Radio_ AADL model component, and the MBAS Result tab showing that the model succeeded in terms of satisfying the Acceptable Likelihood of Successful Attack.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Secure.png)
 
