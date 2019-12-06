@@ -201,6 +201,10 @@ The following figure shows the template for defining Cyber Relations in the VERD
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Relation.png)
 
+Connections at the outer edges of the AADL need to be "terminated". The following figure shows how to capture Cyber Relations for connections at the outer edges of an AADL model to support VERDICT analysis.
+
+![Cyber Relations at Boundary](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cybr%20Relations%20at%20Boundary%20.PNG)
+
 The following figure shows the template for defining Cyber Requirements in the VERDICT annex.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Requirement.png)
