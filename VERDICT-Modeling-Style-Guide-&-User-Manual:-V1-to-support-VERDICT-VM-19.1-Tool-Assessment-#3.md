@@ -247,7 +247,7 @@ The following table shows a list of NIST Defenses supported by the 19.1 version 
 
 ### 2.4.3) Attack-Defense Tree
 
-The following figure shows an example portion of an Attack Defense Tree graphic. These graphics are very broad and more appropriately viewed on a large scale display or poster plot. 
+The following figure shows an example portion of an Attack Defense Tree graphic. These graphics are very broad and more appropriately viewed on a large scale display or poster plot. The Attack-Defense Tree svg files are located in the following directory - /home/ubuntu/VERDICT-0.6.0/extern/STEM/Output/Soteria_Output/
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Attack%20Defense%20Tree.png)
 
@@ -259,7 +259,7 @@ The following figure shows an example of the initial output from the fault tree 
 
 ### 2.4.5) Fault Tree 
 
-The following figure shows an example portion of a Fault Tree graphic. These graphics are very broad and more appropriately viewed on a large scale display or poster plot. 
+The following figure shows an example portion of a Fault Tree graphic. These graphics are very broad and more appropriately viewed on a large scale display or poster plot. The Fault Tree svg files are located in the following directory - /home/ubuntu/VERDICT-0.6.0/extern/STEM/Output/Soteria_Output/
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Fault%20Tree.png)
 
