@@ -330,7 +330,15 @@ The following figure shows the MBAS Results after the resiliency design improvem
 
 # 5) Working with the Virtual Machine(VM)
 
-The VERDICT team provides fully functioning version of the tool in a Virtual Machine (VM) format for ease of installation and setup for end users. For team members the VM (VERDICT.ova) file is available on the team share site. The file is large (~7.5 GB). We run the file in a Virtual Box application downloaded from [https://www.virtualbox.org/](https://www.virtualbox.org/). On a Windows system, the user should download and install the Virtual Box, then _import_ the .ova _appliance_. Once the VERDICT.ova file is in the Virtual Box, the user simply selects the _start_ arrow to run the VM. 
+The VERDICT team provides fully functioning version of the tool in a Virtual Machine (VM) format for ease of installation and setup for end users. For team members the VM (VERDICT.ova) file is available on the team share site. The file is large (~7.5 GB). We run the file in a Virtual Box application downloaded from [https://www.virtualbox.org/](https://www.virtualbox.org/). On a Windows system, the user should download and install the Virtual Box, then _import_ the .ova _appliance_. Once the VERDICT.ova file is in the Virtual Box, the user simply selects the _start_ arrow to run the VM.
+
+The following figure shows the VERDICT.ova file (appliance) loaded in the Virtual Box application. 
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM%201.png)
+
+The following figure shows the desktop of the VM running in Virtual Box. The OSATE icon is on the lower left side of the desktop. Double click the OSATE icon to open the AADL environment and start working with VERDICT.
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM%20Desktop.png)
 
 ## 5.1) Moving models to and from the VM
 1. Move the mouse to the folder icon in your VirtualBox window’s tray.
