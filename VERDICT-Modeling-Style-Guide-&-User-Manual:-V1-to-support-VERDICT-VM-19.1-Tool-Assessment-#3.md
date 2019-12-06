@@ -199,7 +199,7 @@ Mission, Cyber & Safety Requirements, Cyber & Safety Relations, and Error Events
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Requirement.png)
 
-### 2.3.3) Safety Requirements & Relations
+### 2.3.3) Error Events and Safety Requirements & Relations
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Error%20Event.png)
 
