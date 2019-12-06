@@ -266,9 +266,9 @@ The following figure shows an example portion of a Fault Tree graphic. These gra
 
 ## 2.5) User entered Cyber Defense Properties
 
-The following figure shows Cyber Defense and Design Assurance Level properties being applied to the _Radio_ AADL model component, and the MBAS Result tab showing that the model succeeded in terms of satisfying the Acceptable Likelihood of Successful Attack.
+The following figure shows Cyber Defense and Design Assurance Level properties being applied to the _Navigation_ AADL model component, and the MBAS Result tab showing that the model succeeded in terms of satisfying the Acceptable Likelihood of Successful Attack.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Secure.png)
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Navigation%20Pass.png)
 
 # 3) VERDICT Analysis for Behavioral Model Analysis (Iowa)
 ## 3.1) Creating Behavioral Models
@@ -317,7 +317,7 @@ The following figure shows all of the VERDICT Cyber Defense Properties and DAL's
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%206.png)
 
-The following figure shows the MBAS Results after the resiliency design improvements were made tot the architectural model.
+The following figure shows the MBAS Results after the resiliency design improvements were made to the architectural model.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%205.png)
 
