@@ -189,6 +189,8 @@ The following figure shows VERDICT Component,Cyber Defense and DAL properties be
 
 ### 2.3.1) VERDICT AADL Annex
 
+Mission, Cyber & Safety Requirements, and Cyber & Safety Relations are written in the AADL model using the VERDICT annex. Cyber, Safety and Mission Requirements may only be declared in a verdict annex within the top-level system type, and they describe the system as a whole. Cyber & Safety Requirements can be aggregated and associated to a particular Mission Requirement. Cyber & Safety Relations may only be declared within a subcomponent system type, and they describe the vulnerability flow between the inputs and outputs of an individual component within the system. 
+
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Mission%20Requirements.png)
 
 ### 2.3.2) Security Requirements & Relations 
