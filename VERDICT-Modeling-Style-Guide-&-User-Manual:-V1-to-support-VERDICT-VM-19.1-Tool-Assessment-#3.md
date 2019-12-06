@@ -166,8 +166,7 @@ Port and Connection properties are declared in the VERDICT_Properties.aadl file 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Ports%20and%20Connection%20Properties.png)
 
 ### 2.2.3) Component Properties
-Component properties are declared in the VERDICT_Properties.aadl file shown in the following figure. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the connection is _encrypted_ or _authenticated_.
-component is _inside the trust boundary_.
+Component properties are declared in the VERDICT_Properties.aadl file shown in the following figure. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the component is _inside the trust boundary_.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties%20Declaration.png)
 
