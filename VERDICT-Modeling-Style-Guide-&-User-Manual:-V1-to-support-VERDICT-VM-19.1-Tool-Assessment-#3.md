@@ -281,7 +281,7 @@ The design philosophy of CRV is to decouple the modelling of the system's functi
 Unlike other approaches that relies on adversarial models that capture only known cyber-threats, CRV groups possible attacks based on their _effects_ on the system and collectively
 reasons about them considering abstract threat effect models.
 
-## 3.2) Defining Formal Cyber-resiliency Properties
+## 3.1) Defining Formal Cyber-resiliency Properties
 
 The class of cyber-resiliency properties currently considered by CRV consists of system integrity properties that can be formalized as temporal safety properties using the AGREE language. Considering integrity properties for a system under design is relevant as their violation can cause the system to take unintended actions which may severely jeopardize system safety or security.
 
@@ -289,13 +289,13 @@ The following figure shows an example of cyber-resiliency property written in AG
 
 <p align="center"><img align="middle" src="./images/drone/P5.png"/></p>
 
-## 3.3) Setting VERDICT Properties
+## 3.2) Setting VERDICT Properties
 
 Like MBAS, CRV also takes into account non-functional properties of the system for its analysis. The following figure shows the list of VERDICT Properties that are considered in the behavioral analysis:
 
 <p align="center"><img align="middle" src="./images/drone/CRV_Properties.png"/></p>
 
-## 3.4) Settings for Behavioral Analysis
+## 3.3) Settings for Behavioral Analysis
 
 The behavioral analysis depends on a set of configurable options. They can be accessed from the `Cyber Resiliency Verifier (CRV)` menu in OSATE:
 
@@ -303,7 +303,7 @@ The behavioral analysis depends on a set of configurable options. They can be ac
 
 The next subsections provides more information on these options.
 
-### 3.4.1 Threat Effect Models
+### 3.3.1 Threat Effect Models
 
 The user can select zero or more threat models from the menu:
 
@@ -311,7 +311,7 @@ The user can select zero or more threat models from the menu:
 
 If no threat model is selected, CRV will check the satisfaction of the cyber-resiliency properties without considering any adversarial model. This setting is useful as a sanity check to be sure the system design satisfies the properties in a benign scenario, and should be the first check to perform before analyzing the model under any adversarial environment. When one or more threat models are selected, CRV will check whether the system satisfies the cyber-resiliency properties when considering the possible effects of the selected threat models.
 
-### 3.4.2 Blame Assignment
+### 3.3.2 Blame Assignment
 
 CRV implements a blame assignment technique to generate an explanation of property violations which details which components and links allow a violation to happen and hence are prone to attack. 
 
@@ -321,7 +321,7 @@ When the blame assignment analysis is enabled, CRV will try to identify a minima
 
 A component-level analysis will minimize the number of compromised components to carry out an attack once an execution trace that leads to a property violation has found, whereas a link-level analysis will minimize the number of compromised connections in the system.
 
-## 3.5) Analysis Feedback
+## 3.4) Analysis Feedback
 
 The following figure shows CRV user feedback in the VERDICT tool. After the VERDICT CRV tool is executed, user feedback is provided in the CRV Result console tab.
 
