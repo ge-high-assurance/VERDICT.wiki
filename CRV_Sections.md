@@ -79,6 +79,14 @@ In what follows, we will explain the steps needed for performing behavioral anal
 ### 4.3.1 Extending the Architectural Model with Behavior
 In the first step, we need to add behavior for the components in the architectural model of our Delivery Drone system. As you have seen in Section 4.1, an architectural model consists of high-level definition of each component including its interface (_i.e._, _in_ ports and _out_ ports), cyber relations, error events, and safety relations. Now what we want to add as behavior to this high-level definition of a component is the functionality of that component with the appropriate level of abstraction. 
 This functional behavior, for each component, simply expresses how _out_ ports produces their values given the _in_ ports and/or its internal states.
+Now let's revisit the **Radio** component in our Delivery Drone model. This component has the following _in_ port–_out_ port interface:
+* **comm_in**: _in_ port representing radio response communication
+* **radio_in**: _in_ port representing a command issued for radio communication to base station
+* **comm_out**: _out_ port representing radio request communication
+* **radio_out**: _out_ port representing radio response data received from the communication
+* **health_status**: _out_ port representing the health status of the radio component
+
+
 
 ### 4.3.2 Formally specifying the properties of interest
 
