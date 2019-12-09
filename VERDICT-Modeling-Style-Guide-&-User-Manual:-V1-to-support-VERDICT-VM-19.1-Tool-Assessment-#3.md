@@ -378,12 +378,78 @@ The following figure shows the MBAS Results after the resiliency design improvem
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%205.png)
 
-## 4.3) Behavioral Analysis (Iowa)
-### 4.3.1) Extending the Architectural Model with Behavior 
-### 4.3.2) Performing Behavioral Analysis
-### 4.3.3) Reviewing the Behavioral Analysis Results
- 
-## 4.4) Summary of Delivery Drone Example
+## 4.3) Behavioral Analysis
+In order to perform the behavioral analysis on our model, we need to: 
+1. extend the architectural model with the fair amount of behaviors for the components; and,
+2. specify the properties of interest that can be verified by VERDICT given the expressed behaviors. 
+
+After these two main steps, VERDICT can carry out a thorough behavioral analysis on the given model under the user-selected threat models. Particularly, VERDICT's behavioral analysis will answer the following questions:
+* _Does this behavioral model satisfy the specified properties under the target threat models?_
+* _For any property falsified, which threat it was vulnerable to? and which component can be blamed for that vulnerability?_
+
+In what follows, we will explain the steps needed for performing behavioral analysis.
+
+### 4.3.1 Extending the Architectural Model with Behavior
+In the first step, we need to add behavior for the components in the architectural model of our Delivery Drone system. As you have seen in Section 4.1, an architectural model consists of high-level definition of each component including its interface (_i.e._, _in_ ports and _out_ ports), cyber relations, error events, and safety relations. Now what we want to add as behavior to this high-level definition of a component is the functionality of that component with the appropriate level of abstraction. 
+This functional behavior, for each component, simply expresses how _out_ ports produces their values given the _in_ ports and/or its internal states.
+
+Now let's revisit the **Radio** component in our Delivery Drone model. This component has the following _in_ port–_out_ port interface:
+* `comm_in`: _in_ port representing radio response communication
+* `radio_in`: _in_ port representing a command issued for radio communication to base station
+* `comm_out`: _out_ port representing radio request communication
+* `radio_out`: _out_ port representing radio response data received from the communication
+* `health_status`: _out_ port representing the health status of the radio component
+
+Specifying the relation between _out_ ports and _in_ ports (and/or the internal states) depends on the level of abstraction we want to have for this component which eventually hinges on the properties we want to verify. However, the rule of thumb is to stay at the highest level of abstraction first and then try to verify the properties. If we need to specify more about this component to prove those properties we can come back later and do so. 
+
+That being said, for radio component we know at least the following:
+1. there are two main pieces of information in the radio communication which is important to us: _(i)_ communication data is available _(ii)_ data shows the target is confirmed for making the delivery  
+2. radio component receives data from remote communication channel (i.e., `comm_in`) and presents the response data at its `radio_out` out port.
+3. if there is no command issued for radio communication (i.e., `radio_in`), there will be no available radio data
+
+These are the minimum abstraction we expect from radio component. To realize (1), we need to define a struct using the following syntax to include those pieces of information.
+
+```
+data RadioResponse
+end RadioResponse;
+  	
+data implementation RadioResponse.impl
+    subcomponents
+        data_available: data Base_Types::Boolean;
+  	target_confirmed: data Base_Types::Boolean;
+end RadioResponse.impl;
+``` 
+
+To specify the second requirement, we need to pass `comm_in` to `radio_out` via following expression:
+
+```
+guarantee "Radio receives data from remote communication channel":
+    (comm_in.data_available = radio_out.data_available and
+     comm_in.target_confirmed = radio_out.target_confirmed);
+```
+
+And similarly for the third requirement, we will have:
+
+```
+guarantee "Without a request, no radio data is available":
+    not radio_in => not radio_out.data_available;
+```
+
+The above behavioral expressions will eventually be included inside the AGREE annex as following:
+
+```
+annex agree {**
+    guarantee "Radio receives data from remote communication channel":
+        (comm_in.data_available = radio_out.data_available and
+     	 comm_in.target_confirmed = radio_out.target_confirmed);
+    guarantee "Without a request, no radio data is available":
+	not radio_in => not radio_out.data_available;
+**};
+```
+
+As can be seen, we have only specified `radio_out` _out_ port. If you do not specify any expression for an _out_ port, the system non-deterministically generates values for it given its type. For example, in our case, we do not care about `comm_out` so we leave it unspecified and also do the same thing for `health_status` since we intentionally what to be non-determinist in our model.
+
+There are some other situations that you need to add more details in order to capture the behavior of a component. For instance, you can see such level of abstraction in the specification of `DeliveryPlanner` component [here](https://github.com/ge-high-assurance/VERDICT/blob/dec-deliverables/models/DeliveryDrone/DeliveryDrone.aadl#L165). This component uses some internal states (using `mode` notion) to specify its functionality.
 
 # 5) Working with the Virtual Machine(VM)
 
