@@ -77,7 +77,8 @@ After these two main steps, VERDICT can carry out a thorough behavioral analysis
 In what follows, we will explain the steps needed for performing behavioral analysis.
 
 ### 4.3.1 Extending the Architectural Model with Behavior
-In the first step, we need to add behavior for the components in the architectural model of our Delivery Drone system. 
+In the first step, we need to add behavior for the components in the architectural model of our Delivery Drone system. As you have seen in Section 4.1, an architectural model consists of high-level definition of each component including its interface (_i.e._, _in_ ports and _out_ ports), cyber relations, error events, and safety relations. Now what we want to add as behavior to this high-level definition of a component is the functionality of that component with the appropriate level of abstraction. 
+This functional behavior, for each component, simply expresses how _out_ ports produces their values given the _in_ ports and/or its internal states.
 
 ### 4.3.2 Formally specifying the properties of interest
 
