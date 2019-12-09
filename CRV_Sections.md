@@ -77,6 +77,7 @@ After these two main steps, VERDICT can carry out a thorough behavioral analysis
 In what follows, we will explain the steps needed for performing behavioral analysis.
 
 ### 4.3.1 Extending the Architectural Model with Behavior
+In the first step, we need to add behavior for the components in the architectural model of our Delivery Drone system. 
 
 ### 4.3.2 Formally specifying the properties of interest
 
