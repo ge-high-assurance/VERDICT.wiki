@@ -136,6 +136,8 @@ annex agree {**
 
 As can be seen, we have only specified `radio_out` _out_ port. If you do not specify any expression for an _out_ port, the system non-deterministically generates values for it given its type. For example, in our case, we do not care about `comm_out` so we leave it unspecified and also do the same thing for `health_status` since we intentionally what to be non-determinist in our model.
 
+There are some other situations that you need to add more details in order to capture the behavior of a component. For instance, you can see such level of abstraction in the specification of `DeliveryPlanner` component [here](https://github.com/ge-high-assurance/VERDICT/blob/dec-deliverables/models/DeliveryDrone/DeliveryDrone.aadl#L165). This component uses some internal states (using `mode` notion) to specify its functionality.
+
 ### 4.3.2 Formally specifying the properties of interest
 
 ### 4.3.3 Performing Behavioral Analysis
