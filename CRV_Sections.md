@@ -78,6 +78,8 @@ In what follows, we will explain the steps needed for performing behavioral anal
 
 ### 4.3.1 Extending the Architectural Model with Behavior
 
-### 4.3.2 Performing Behavioral Analysis
+### 4.3.2 Formally specifying the properties of interest
 
-### 4.3.3 Reviewing the Behavioral Analysis Results
+### 4.3.3 Performing Behavioral Analysis
+
+### 4.3.4 Reviewing the Behavioral Analysis Results
