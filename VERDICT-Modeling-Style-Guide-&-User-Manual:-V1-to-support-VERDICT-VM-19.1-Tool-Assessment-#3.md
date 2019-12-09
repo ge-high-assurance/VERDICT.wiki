@@ -284,7 +284,7 @@ To illustrate VERDICT, we created an architectural and behavioral [AADL model of
 
 The following figure shows the AADL _diagram_ of the Delivery Drone model. At this point all of the components are AADL _systems_ with _inports_ and _outports_. The GNC component is an example of a hierarchical model. It contains the GPS and IMU components.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Delivery%20Drone%20AADL%20Model.png)
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/DeliveryDroneAADLModel.png)
 
 The following figure shows the Radio component in the _DeliveryDrone_ model. It shows the in ports and out ports, Cyber Relations, Error Events and Safety Relations. The complete model is available [here](https://github.com/ge-high-assurance/VERDICT/tree/dec-deliverables/models/DeliveryDrone).
 
