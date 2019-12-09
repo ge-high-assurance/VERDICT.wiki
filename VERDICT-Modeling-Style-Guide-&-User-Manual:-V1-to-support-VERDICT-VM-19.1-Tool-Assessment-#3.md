@@ -269,11 +269,69 @@ The following figure shows Cyber Defense and Design Assurance Level properties b
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Navigation%20Pass.png)
 
-# 3) VERDICT Analysis for Behavioral Model Analysis (Iowa)
-## 3.1) Creating Behavioral Models
-## 3.2) Defining Formal Properties
-## 3.3) Options for Analysis
-## 3.4) Analysis Feedback
+# 3) VERDICT Analysis for Behavioral Models
+
+After the architecture has been revised to be secure, we then consider cyber-resiliency properties of the system design. To achieve this, CRV considers the system architecture (defined using AADL) together with a component-level specification of the system behavior using the AGREE language. For details on how to create a behavioral model using AGREE, please refer to our [AADL/AGREE Modeling Tutorial](VERDICT-Modeling-Tutorial.md).
+
+Capturing the component-level behavior allows CRV to take advantage of automated formal
+reasoning techniques such as model checking to analyze the satisfaction of formal cyber-resiliency properties while considering an adversarial environment.
+
+The design philosophy of CRV is to decouple the modelling of the system's functionality from the possible security attacks it must withstand when deployed. The user is responsible for providing a system design model, a set of cyber-resiliency properties to analyze, and values for applicable VERDICT Properties. Then, the user only has to choose one or more appropriate threat models from a predefined list of such models under which to carry out the necessary formal resiliency analysis.
+
+Unlike other approaches that relies on adversarial models that capture only known cyber-threats, CRV groups possible attacks based on their _effects_ on the system and collectively
+reasons about them considering abstract threat effect models.
+
+## 3.2) Defining Formal Cyber-resiliency Properties
+
+The class of cyber-resiliency properties currently considered by CRV consists of system integrity properties that can be formalized as temporal safety properties using the AGREE language. Considering integrity properties for a system under design is relevant as their violation can cause the system to take unintended actions which may severely jeopardize system safety or security.
+
+The following figure shows an example of cyber-resiliency property written in AGREE for a Delivery Drone system:
+
+<p align="center"><img align="middle" src="./images/drone/P5.png"/></p>
+
+## 3.3) Setting VERDICT Properties
+
+Like MBAS, CRV also takes into account non-functional properties of the system for its analysis. The following figure shows the list of VERDICT Properties that are considered in the behavioral analysis:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Properties.png"/></p>
+
+## 3.4) Settings for Behavioral Analysis
+
+The behavioral analysis depends on a set of configurable options. They can be accessed from the `Cyber Resiliency Verifier (CRV)` menu in OSATE:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Settings_Menu.png"/></p>
+
+The next subsections provides more information on these options.
+
+### 3.4.1 Threat Effect Models
+
+The user can select zero or more threat models from the menu:
+
+<p align="center"><img align="middle" src="./images/drone/Threat_Effect_Models_Menu.png"/></p>
+
+If no threat model is selected, CRV will check the satisfaction of the cyber-resiliency properties without considering any adversarial model. This setting is useful as a sanity check to be sure the system design satisfies the properties in a benign scenario, and should be the first check to perform before analyzing the model under any adversarial environment. When one or more threat models are selected, CRV will check whether the system satisfies the cyber-resiliency properties when considering the possible effects of the selected threat models.
+
+### 3.4.2 Blame Assignment
+
+CRV implements a blame assignment technique to generate an explanation of property violations which details which components and links allow a violation to happen and hence are prone to attack. 
+
+<p align="center"><img align="middle" src="./images/drone/Blame_Assignment_Menu.png"/></p>
+
+When the blame assignment analysis is enabled, CRV will try to identify a minimal number of responsible components or links to assist the System Designer in pinpointing the vulnerable parts of the system.
+
+A component-level analysis will minimize the number of compromised components to carry out an attack once an execution trace that leads to a property violation has found, whereas a link-level analysis will minimize the number of compromised connections in the system.
+
+## 3.5) Analysis Feedback
+
+The following figure shows CRV user feedback in the VERDICT tool. After the VERDICT CRV tool is executed, user feedback is provided in the CRV Result console tab.
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Feedback_Properties.png"/></p>
+
+This tab shows the verification result for each system-level cyber-resiliency property, along with explanatory information when a property violation is detected (red failure icon) and blame assignment was enabled. In the last case, the identified attack type is reported together with a minimal set of compromised ports involved in the attack. The user can right click on the red failure icon and select `View Counter-example` to view an execution trace that leads the system to a state where the property in question is violated as it is shown in the following figure:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Feedback_Cex.png"/></p>
+
+For each component port, the trace shows the list of values at each step of the execution.
 
 # 4) Delivery Drone Example
 To illustrate VERDICT, we created an architectural and behavioral [AADL model of the delivery drone system](https://github.com/ge-high-assurance/VERDICT/tree/dec-deliverables/models/DeliveryDrone). The package delivery operation consists of a van with packages to be delivered and one or more delivery drones. After the van arrives at a location that is close to multiple delivery sites, the delivery drones are initialized with their current position, delivery location, and the package to be delivered is loaded up. After a delivery drone is launched, it uses the inputs from the GPS and IMU to navigate to the delivery location. When the drone reaches the delivery location, it uses its Camera to capture an image of the receiving site to confirm that it is free of obstacles and it is safe for the package to be dropped off. For a high-value package, the Delivery Planner will use the Radio to get confirmation from the operator in the van. If there are no obstacles on the receiving site and confirmation (if needed) is received from the operator, then the Delivery Planner will activate the Delivery Item Mechanism to drop off the package. 
