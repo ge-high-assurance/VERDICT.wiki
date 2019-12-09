@@ -66,9 +66,13 @@ For each component port, the trace shows the list of values at each step of the 
 # 4) Delivery Drone Example - Cont.
 
 ## 4.3) Behavioral Analysis
-In order to perform the behavioral analysis on our model, we need to _(i)_ extend the architectural model with the fair amount of behaviors for the components and _(ii)_ specify the properties of interest that can be verified by VERDICT given the expressed behaviors. After these two main steps, VERDICT can carry out a thorough behavioral analysis on the given model under the user-selected threat models. Particularly, VERDICT's behavioral analysis will answer the following questions:
-* **Does this behavioral model satisfy the specified properties under the target threat models?**
-* **For any property falsified, which threat it was vulnerable to? and which component can be blamed for that vulnerability?**
+In order to perform the behavioral analysis on our model, we need to: 
+1. extend the architectural model with the fair amount of behaviors for the components; and,
+2. specify the properties of interest that can be verified by VERDICT given the expressed behaviors. 
+
+After these two main steps, VERDICT can carry out a thorough behavioral analysis on the given model under the user-selected threat models. Particularly, VERDICT's behavioral analysis will answer the following questions:
+* _Does this behavioral model satisfy the specified properties under the target threat models?_
+* _For any property falsified, which threat it was vulnerable to? and which component can be blamed for that vulnerability?_
 
 In what follows, we will explain the steps needed for performing behavioral analysis.
 
