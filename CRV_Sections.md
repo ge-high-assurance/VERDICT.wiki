@@ -87,7 +87,7 @@ Now let's revisit the **Radio** component in our Delivery Drone model. This comp
 * `radio_out`: _out_ port representing radio response data received from the communication
 * `health_status`: _out_ port representing the health status of the radio component
 
-Specify the relation between _out_ ports and _in_ ports (and/or the internal states) depends on the level of abstraction we want to have for this component which eventually hinges on the properties we want to verify. However, the rule of thumb is to stay at the highest level of abstraction first and then try to verify the properties. If we need to specify more about this component to prove those properties we can come back later and do so. 
+Specifying the relation between _out_ ports and _in_ ports (and/or the internal states) depends on the level of abstraction we want to have for this component which eventually hinges on the properties we want to verify. However, the rule of thumb is to stay at the highest level of abstraction first and then try to verify the properties. If we need to specify more about this component to prove those properties we can come back later and do so. 
 
 That being said, for radio component we know at least the following:
 1. there are two main pieces of information in the radio communication which is important to us: _(i)_ communication data is available _(ii)_ data shows the target is confirmed for making the delivery  
