@@ -344,6 +344,10 @@ The following figure shows the AADL _diagram_ of the Delivery Drone model. At th
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/DeliveryDroneAADLModel.png)
 
+The following figure shows VERDICT annex being used to define the Delivery Drone System Cyber and Safety Requirements and then their assignment to the Mission Requirement.
+
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Mission%20Requirement.png)
+
 The following figure shows the Radio component in the _DeliveryDrone_ model. It shows the in ports and out ports, Cyber Relations, Error Events and Safety Relations. The complete model is available [here](https://github.com/ge-high-assurance/VERDICT/tree/dec-deliverables/models/DeliveryDrone).
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%200.png)
