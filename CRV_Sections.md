@@ -91,7 +91,7 @@ Specifying the relation between _out_ ports and _in_ ports (and/or the internal 
 
 That being said, for radio component we know at least the following:
 1. there are two main pieces of information in the radio communication which is important to us: _(i)_ communication data is available _(ii)_ data shows the target is confirmed for making the delivery  
-2. radio component receives data from remote communication channel (i.e., `comm_in`) and presents the response data at its `radio_out` out port.
+2. radio component receives data from remote communication channel (i.e., `comm_in`) and presents the response data at its `radio_out` out port if a command was issued for radio communication
 3. if there is no command issued for radio communication (i.e., `radio_in`), there will be no available radio data
 
 These are the minimum abstraction we expect from radio component. To realize (1), we need to define a struct using the following syntax to include those pieces of information.
@@ -107,12 +107,13 @@ data implementation RadioResponse.impl
 end RadioResponse.impl;
 ``` 
 
-To specify the second requirement, we need to pass `comm_in` to `radio_out` via following expression:
+To specify the second requirement, we need to pass `comm_in` to `radio_out` via following expression when `radio_in` is true:
 
 ```
-guarantee "Radio receives data from remote communication channel":
-    (comm_in.data_available = radio_out.data_available and
-     comm_in.target_confirmed = radio_out.target_confirmed);
+guarantee "Radio receives data from remote communication channel
+           if there is a request":
+  radio_in => (radio_out.data_available = comm_in.data_available and
+     	 	   comm_in.target_confirmed = radio_out.target_confirmed);
 ```
 
 And similarly for the third requirement, we will have:
@@ -126,9 +127,10 @@ The above behavioral expressions will eventually be included inside the AGREE an
 
 ```
 annex agree {**
-    guarantee "Radio receives data from remote communication channel":
-        (comm_in.data_available = radio_out.data_available and
-     	 comm_in.target_confirmed = radio_out.target_confirmed);
+    guarantee "Radio receives data from remote communication channel
+               if there is a request":
+    radio_in => (radio_out.data_available = comm_in.data_available and
+     	 	     comm_in.target_confirmed = radio_out.target_confirmed);
     guarantee "Without a request, no radio data is available":
 	not radio_in => not radio_out.data_available;
 **};
@@ -140,6 +142,101 @@ There are some other situations that you need to add more details in order to ca
 
 ### 4.3.2 Formally specifying the properties of interest
 
-### 4.3.3 Performing Behavioral Analysis
+The next step is to review the list of safety functional requirements for the system that may affect its integrity, and formalize them as formal cyber-resiliency properties in the AGREE language.
 
-### 4.3.4 Reviewing the Behavioral Analysis Results
+For instance, let's consider the following cyber-requirement for `DeliveryDroneSystem` that talks about the drone operation and the radio communication:
+
+`A command to release a valuable package is issued only if drone has received confirmation from base`
+
+To formalize this cyber-requirement we have to identify first the components and ports of the system that are relevant for the description of the property. In our example, the `Radio` is the component that receives the confirmation through the input port `comm1`, and the `DeliveryPlanner` is the component that issues the command to release a package by setting the output port `delivery_cmd` to `RELEASE_PACKAGE_CMD`. Moreover, to know whether a package is valuable or not, we need to check the item value of the most recent order, which is transmitted through the input port `bus1`.
+
+Notioce that some event conditions in our property only depends on the value of a port in the current step, for example, when a command to release a package is issued. However, other conditions depends on past values of one or more signals, like the item value of the _most recent_ order, or the fact that a confirmation from base has been received. In the later case we will use temporal operators, like `pre` or `HasHappened`, to express conditions about past values. Furthermore, we will introduce local variables to simplify the definition of conditions and values.
+
+For instance, we can declare a local variable called `most_recent_order` that will act as a register. It will store the most recent value of the field `order` of the input port `bus1` when the drone is in the initialization mode, and it will keep the last registered value otherwise. If no such previous value exists, it will use an arbitrary order value.
+
+```
+eq arbitrary_value: Data_Types::DeliveryOrder.impl = ...
+
+eq most_recent_order: Data_Types::DeliveryOrder.impl =
+  if init_mode then
+    bus1.order
+  else
+    arbitrary_value -> pre(most_recent_order);
+```
+
+There is one problem with the previous definition. The variable `init_mode` is a local variable of `DeliveryPlanner`'s contract that is not accessible from the `DeliveryDroneSystem` interface. For these cases, the interface of `DeliveryPlanner` and `DeliveryDroneSystem` can be extended with a probe signal which is not part of the actual architecture of the system, but it will be used only for specification and verification purposes. In order to identity the new port as a probe, the user can set the VERDICT property `probe` to true for the new port:
+
+```
+probe_init_mode: out data port Base_Types::Boolean
+{ VERDICT_Properties::probe => true; }; 
+```
+
+Here is again the definition of `most_recent_order` using the new probe port `probe_init_mode`. For simplicity's shake, the revised definition uses the initial value of `bus1.order` as the arbitrary value for `most_recent_order` in case of no initialization:
+
+```
+eq most_recent_order: Data_Types::DeliveryOrder.impl =
+  if probe_init_mode then
+    bus1.order
+  else
+    bus1.order -> pre(most_recent_order);
+```
+
+Once `most_recent_order` has been defined, we can express easily that a package is valuable if the item value of the most recent order is greater or equal to a threshold value:
+
+```
+eq valuable_package: bool =
+  most_recent_order.item_value >=
+  Agree_Constants.ITEM_VALUE_THRESHOLD;
+```
+
+We said above that a command to release a package is issued if `delivery_cmd` is set to `RELEASE_PACKAGE_CMD`. We can capture this condition with the following local definition:
+
+```
+eq release_cmd: bool =
+  probe_delivery_cmd = Agree_Constants.RELEASE_PACKAGE_CMD;
+```
+
+where `probe_delivery_cmd` is a probe signal for `delivery_cmd`.
+
+The last definition we need before we can express our cyber-resiliency property is for the confirmation event. We would say a confirmation from base has been received if at any point in the past a confirmation was requested by setting `radio_cmd` to true, and an acknowledge was received through input port `comm1`. The first condition can be defined as follows:
+
+```
+eq confirmation_requested: bool =
+  Agree_Nodes.HasHappened(radio_cmd);
+```
+
+where the unary temporal operator `HasHappened(X)` is true at any point if and only if `X` has been true from the beginning until that point.
+
+The second condition is true when radio data is available and the confirmation is positive:
+
+```
+eq acknowledge_received: bool =
+  comm1.data_available and
+  comm1.target_confirmed;
+```
+
+Using the definition for the first and second condition, now we can define `target_confirmed` as follows:
+
+```
+eq target_confirmed: bool =
+ Agree_Nodes.HasHappened(
+   confirmation_requested and
+   acknowledge_received
+ );
+```
+
+Finally, we express the definition of the cyber-resiliency property as a guarantee for `DeliveryDroneSystem` using the previous defined auxiliary variables:
+
+```
+guarantee "P4: a command to release a valuable package is issued only
+           if drone has received confirmation from base":
+  release_cmd and valuable_package => target_confirmed;
+```
+
+### 4.3.3 Performing Behavioral Analysis in a Benign Scenario
+
+Once we have specified formally the properties of interest, the first thing we have to check is that our system design model satisfies all the properties in a benign scenario, that is, without considering the effects of any threat model. 
+
+  
+
+### 4.3.4 Performing Behavioral Analysis in a Adversarial Environment
