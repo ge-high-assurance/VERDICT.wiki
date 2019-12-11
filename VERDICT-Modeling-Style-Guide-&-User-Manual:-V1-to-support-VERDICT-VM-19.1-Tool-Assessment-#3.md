@@ -5,7 +5,9 @@
 ## Style Guide & User Manual V1
 
 Contract # N6600118C4006
+
 General Electric Research
+
 December 11, 2019 
 
 
