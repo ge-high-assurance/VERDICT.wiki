@@ -4,7 +4,7 @@ This Wiki provides a technical description of the Verification Evidence and Resi
 ## 1.1) Overview
 The Overall DARPA CASE Toolchain shown below is designed to enable System Engineers to analyze security along with other desired properties (e.g., safety, performance, cost, weight) at design time. 
 
-![Figure 1: DARPA CASE Program](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/CASE-Program-Diagram.png)
+![Figure 1: DARPA CASE Program](./images/drone/CASE-Program-Diagram.png)
  
 The program has seven Technical Areas (TA). TA 6 are the System Providers. They provide the systems to analyze including requirements, models, and code. TA 5 are the System Integrators. They facilitate integration of all the tools into a tool-chain. TA 4 is focused on Explainable Formal Methods. They are developing technology and tools that enables system engineers to benefit from formal methods technology without being formal methods experts.  TA 3 supports Legacy Components such as binary and source code. TA 3 is working on tools that will extract models and properties from legacy code, so that it may be understood more clearly and reused. TA 2 is Design for Resiliency. The TA 2 performers are developing design tools to model, analyze and verify improvements in cyber-resiliency properties. The TA 1 performers are generating cyber-resiliency properties from the content provided to them by the TA 6 system providers.
 
@@ -158,116 +158,116 @@ After your AADL model is created, you may add properties to it that will be used
 ### 2.2.1) Cyber Attack Properties from TA 1
 TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Properties. The teams will use these properties in 2020 versions of the tool chain to communicate cyber requirements from TA 1 to TA 2. For example, the first Cyber Attack Property in the table is _Configuration Attack_. TA 1 will assign the _Configuration Attack_ property to the appropriate components and connections in the AADL model. If TA 1 assigns the _Configuration Attack_ property to the _Mission Management_ application in the AADL model, TA 2 would interpret that as "The _Mission Management_ application shall be resilient to _Configuration Attack_". 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/TA1%20Cyber%20Attack%20Table.png)  
+![](./images/drone/TA1%20Cyber%20Attack%20Table.png)  
 
 ### 2.2.2) Port and Connection Properties
 Port and Connection properties are declared in the VERDICT_Properties.aadl file shown in the following figure. All AADL models that use VERDICT can use the same VERDICT_Properties.aadl file. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the connection is _encrypted_ or _authenticated_.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Ports%20and%20Connection%20Properties.png)
+![](./images/drone/Ports%20and%20Connection%20Properties.png)
 
 ### 2.2.3) Component Properties
 Component properties are declared in the VERDICT_Properties.aadl file shown in the following figure. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the component is _inside the trust boundary_.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties%20Declaration.png)
+![](./images/Component%20Properties%20Declaration.png)
 
 ### 2.2.4) Cyber Defense and Design Assurance Level Properties
 
 Cyber Defense and Design Assurance Level (DAL) properties are declared in the VERDICT_Properties.aadl file shown in the following figure. System and Design Engineers use the properties in the implementation section of the AADL model to describe important defense attributes and level of design assurance such as whether or not the connection or component has _secure boot_ or _encrypted storage_.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Defense%20Properties.png)
+![](./images/drone/Cyber%20Defense%20Properties.png)
 
 ### 2.2.5) Setting VERDICT Properties in the AADL model
 
 The following figure shows VERDICT Component,Cyber Defense and DAL properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model. The Port, Connection, Component, Cyber Defense and DAL Properties will become part of design practice and included as common attributes for reused components. We intend to develop a library of common component AADL models that include VERDICT properties. The System and Design Engineers will review and perhaps update VERDICT properties during design, then perform VERDICT analysis and, based on the feedback, recommend additional safety and\or security mitigation.    
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Component%20Properties.png)
+![](./images/drone/Component%20Properties.png)
 
 ## 2.3) Mission, Cyber & Safety Requirements and Relations defined in VERDICT Annex
 
 Mission, Cyber & Safety Requirements, Cyber & Safety Relations, and Error Events are written in the AADL model using the VERDICT annex. Cyber, Safety and Mission Requirements may only be declared in a VERDICT annex within the top-level system type. Cyber Requirements can be aggregated and associated to a particular Mission Requirement. Cyber & Safety Relations may only be declared within a subcomponent system type, and they describe the vulnerability flow between the inputs and outputs of an individual component within the system. The following figure shows an AADL system model of a  _Camera_. The _Camera_ has one input port labeled camera_in and 2 output ports labeled camera_out and health_status. The VERDICT annex is used to define Cyber & Safety Relations for the camera out port, and Error Events for _loss of availability_ and _undetected erroneous data_ of the _Camera_.   
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Set%20Parameters.png) 
+![](./images/drone/Annex%20Set%20Parameters.png) 
 
 ### 2.3.1) Mission Requirements
 
 The following figure shows the template for defining Mission Requirements in the VERDICT annex.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Mission%20Requirements.png)
+![](./images/drone/Annex%20Mission%20Requirements.png)
 
 ### 2.3.2) Security Relations & Requirements
 
 The following figure shows the template for defining Cyber Relations in the VERDICT annex. Cyber Relations are used to map component vulnerability of inputs to outputs. For example, the figure below shows that the Availability of out1 is impacted by the the Availability of in1 or in2.  
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Relation.png)
+![](./images/drone/Annex%20Cyber%20Relation.png)
 
 VERDICT requires the user to declare the Cyber Relations for each of the components in the AADL model. Cyber Relations represent the relationship of the input and output signals of a component. Cyber Relations are defined in the declaration section of the AADL model using the verdict annex. The figure below shows the the Cyber Relations for a Radio component. 
 The comm_out integrity is impacted by the plan_in integrity, etc.
 
-![Cyber Relations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Cyber%20Relations.PNG)
+![Cyber Relations](./images/drone/Cyber%20Relations.PNG)
 
 The following figure shows the template for defining Cyber Requirements in the VERDICT annex. Cyber Requirements must only be declared at the top most system level of the AADL project.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Cyber%20Requirement.png)
+![](./images/drone/Annex%20Cyber%20Requirement.png)
 
 ### 2.3.3) Error Events and Safety Requirements & Relations
 
 The following figure shows the template for defining Error Events in the VERDICT annex. Error events are defined in the declaration section of the AADL model using the VERDICT annex.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Error%20Event.png)
+![](./images/drone/Annex%20Error%20Event.png)
 
 The following figure shows the template for defining Safety Relations in the VERDICT annex. Safety Relations are defined in the declaration section of the AADL model using the VERDICT annex.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Relation.png)
+![](./images/drone/Annex%20Safety%20Relation.png)
 
 The following figure shows the template for defining Safety Requirements in the VERDICT annex. Safety Requirements must only be declared at the top most system level of the AADL project.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Annex%20Safety%20Requirement.png)
+![](./images/drone/Annex%20Safety%20Requirement.png)
 
 ## 2.4) VERDICT User Feedback
 
 The following figure shows MBAS user feedback in the VERDICT tool. After the VERDICT MBAS tool is executed, user feedback is provided in the MBAS Result console tab. When the Acceptable Likelihood is not satisfied, the user can right click on the red failure icon to view the Failure Paths. This tab shows the Likelihood of successful attack for each of the attacked components, along with the CAPEC Attack Type and Suggested NIST 800-53 Defense. The System and Design Engineers using the VERDICT tool will use this information to help them understand where this system is vulnerable and to suggest options for improving resilience.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Feedback.png)
+![](./images/drone/MBAS%20Feedback.png)
 
 ### 2.4.1) [CAPEC](https://capec.mitre.org/) Threats
 
 The following figure shows a table listing all of the CAPEC threats supported by the 19.1 version of VERDICT. For more information on CAPEC, follow the link in the section title to the Mitre web site.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20CAPEC.png)
+![](./images/drone/MBAS%20STEM%20CAPEC.png)
 
 The following figure shows the mapping of CAPEC threats to NIST 800-53 mitigation controls and Cyber Defense Properties. The table is very useful when analyzing the MBAS feedback in the Failure Path tab. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20CAPEC%20Map.png)
+![](./images/drone/MBAS%20STEM%20CAPEC%20Map.png)
 
 ### 2.4.2) Recommended Cyber Defense Mitigations ([NIST 800 - 53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)) 
 
 The following table shows a list of NIST Defenses supported by the 19.1 version of VERDICT. For more information on NIST 800-53 Control defenses follow the link in the section title.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20STEM%20NIST.png)
+![](./images/drone/MBAS%20STEM%20NIST.png)
 
 ### 2.4.3) Attack-Defense Tree
 
 The following figure shows an example portion of an Attack Defense Tree graphic. These graphics are very broad and more appropriately viewed on a large scale display or poster plot. The Attack-Defense Tree svg files are located in the following directory - /home/ubuntu/VERDICT-0.6.0/extern/STEM/Output/Soteria_Output/
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Attack%20Defense%20Tree.png)
+![](./images/drone/MBAS%20Attack%20Defense%20Tree.png)
 
 ### 2.4.4) Safety\Reliability Feedback
 
 The following figure shows an example of the initial output from the fault tree analysis. Eventually, this output will be formatted to match the cyber feedback. The figure shows the Cutset probability of failure for Safety Requirement 2.  
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Safety.png)
+![](./images/drone/MBAS%20Safety.png)
 
 ### 2.4.5) Fault Tree 
 
 The following figure shows an example portion of a Fault Tree graphic. These graphics are very broad and more appropriately viewed on a large scale display or poster plot. The Fault Tree svg files are located in the following directory - /home/ubuntu/VERDICT-0.6.0/extern/STEM/Output/Soteria_Output/
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Fault%20Tree.png)
+![](./images/drone/MBAS%20Fault%20Tree.png)
 
 ## 2.5) User entered Cyber Defense Properties
 
 The following figure shows Cyber Defense and Design Assurance Level properties being applied to the _Navigation_ AADL model component, and the MBAS Result tab which shows that the model succeeded in terms of satisfying the Acceptable Likelihood of Successful Attack.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS%20Navigation%20Pass.png)
+![](./images/drone/MBAS%20Navigation%20Pass.png)
 
 # 3) VERDICT Analysis for Behavioral Models
 
@@ -336,21 +336,21 @@ For each component port, the trace shows the list of values at each step of the 
 # 4) Delivery Drone Example
 To illustrate VERDICT, we created an architectural and behavioral [AADL model of the delivery drone system](https://github.com/ge-high-assurance/VERDICT/tree/dec-deliverables/models/DeliveryDrone). The package delivery operation consists of a van with packages to be delivered and one or more delivery drones. After the van arrives at a location that is close to multiple delivery sites, the delivery drones are initialized with their current position, delivery location, and the package to be delivered is loaded up. After a delivery drone is launched, it uses the inputs from the GPS and IMU to navigate to the delivery location. When the drone reaches the delivery location, it uses its Camera to capture an image of the receiving site to confirm that it is free of obstacles and it is safe for the package to be dropped off. For a high-value package, the Delivery Planner will use the Radio to get confirmation from the operator in the van. If there are no obstacles on the receiving site and confirmation (if needed) is received from the operator, then the Delivery Planner will activate the Delivery Item Mechanism to drop off the package. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Delivery%20Drone%20Block%20Diagram.png)
+![](./images/drone/Delivery%20Drone%20Block%20Diagram.png)
 
 ## 4.1) The Architectural Model
 
 The following figure shows the AADL _diagram_ of the Delivery Drone model. At this point all of the components are AADL _systems_ with _inports_ and _outports_. The GNC component is an example of a hierarchical model. It contains the GPS and IMU components.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/DeliveryDroneAADLModel.png)
+![](./images/drone/DeliveryDroneAADLModel.png)
 
 The following figure shows VERDICT annex being used to define the Delivery Drone System Cyber and Safety Requirements and then their assignment to the Mission Requirement.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Mission%20Requirement.png)
+![](./images/drone/Mission%20Requirement.png)
 
 The following figure shows the Radio component in the _DeliveryDrone_ model. It shows the in ports and out ports, Cyber Relations, Error Events and Safety Relations. The complete model is available [here](https://github.com/ge-high-assurance/VERDICT/tree/dec-deliverables/models/DeliveryDrone).
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%200.png)
+![](./images/drone/MBAS_Step%200.png)
 
 ## 4.2) Architectural Analysis 
 
@@ -360,27 +360,27 @@ Now we show an example with commented out Cyber Defenses and DAL's, then run the
 
 The following figure shows the _Radio_ component from the Impl (implementation) section of the model. It is important to note that, based on the VERDICT Component Property definitions, the _Radio_ is inside the trusted boundary, but is receiving both data and control from untrusted sources. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step1.png)
+![](./images/drone/MBAS_Step1.png)
 
 ### 4.2.2) Performing Architectural Analysis
 
 The following diagram shows the _DeliveryDrone_ model selected on the left pane and the Run Model Based Architecture Analysis being selected from the Verdict - Model Based Architecture Synthesis tab on the main Pull Down pane. This initiates the translation of the AADL model to an Intermediate Modeling Language (IML) and then to the VERDICT design model and finally the analysis. The user can observe the steps of the progression in the Console pane. The process can take a couple of minutes. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%202.png)
+![](./images/drone/MBAS_Step%202.png)
 
 ### 4.2.3) Reviewing the Architectural Analysis Results
 
 The results of the analysis highlight the vulnerabilities in the _Radio_. You can also see that defenses have been applied to both the _Actuation_ and _Camera_ components. The figure shows that the Radio is vulnerable to a long list of CAPEC threats including 131, 25, 26, 607, 125, ..., and recommends NIST 800-53 defenses SC-6, SA 11-1, ... . At this point the System or Design Engineer using the tool would review the CAPEC (Vulnerability), NIST 800-53 (Defense Controls) and VERDICT Properties table to select the appropriate action and design assurance level. This tool allows the user to select defense properties to make the system more resilient in the architectural model, but it is up to the designers at the next level to make sure the properties are satisfied in the implementation. Mapping the properties to an assurance case is one approach to managing the information to ensure traceability and follow through.    
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%204.png)
+![](./images/drone/MBAS_Step%204.png)
 
 The following figure shows all of the VERDICT Cyber Defense Properties and DAL's set that should resolve all of the feedback. The user may want to experiment with commenting out subsets of the property and DAL set to understand the relationship between CAPEC's, VERDICT Properties and NIST 800-53 Defense Controls.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%206.png)
+![](./images/drone/MBAS_Step%206.png)
 
 The following figure shows the MBAS Results after the resiliency design improvements were made to the architectural model.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Step%205.png)
+![](./images/drone/MBAS_Step%205.png)
 
 ## 4.3) Behavioral Analysis
 In order to perform the behavioral analysis on our model, we need to: 
@@ -461,44 +461,44 @@ The VERDICT team provides a fully functioning version of the tool in a Virtual M
 
 The following figure shows the VERDICT.ova file (appliance) loaded in the Virtual Box application. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM%201.png)
+![](./images/drone/VM%201.png)
 
 The following figure shows the desktop of the VM running in Virtual Box. The OSATE icon is on the lower left side of the desktop. Double click the OSATE icon to open the AADL environment and start working with VERDICT.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM%20Desktop.png)
+![](./images/drone/VM%20Desktop.png)
 
 ## 5.1) Moving models to and from the VM
 1. Move the mouse to the folder icon in your VirtualBox window’s tray.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM1.png)
+![](./images/drone/VM1.png)
 
 2. Click the right mouse button on the folder icon, then click on the Shared Folder Settings when it pops up.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM2.png)
+![](./images/drone/VM2.png)
 
 3. Click on the green folder+ icon to add a new shared folder.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM3.png)
+![](./images/drone/VM3.png)
 
 4. Enter the new folder’s location in the Folder Path.  Click the OK button.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM4.png)
+![](./images/drone/VM4.png)
 
 5. Click the OK button to save the new Shared Folder setting.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM5.png)
+![](./images/drone/VM5.png)
 
 6. Now the folder icon in the VirtualBox window’s tray will have a blue color and if you mouse over it, it will pop up the name of the shared folder that is available to the VM.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM6.png)
+![](./images/drone/VM6.png)
 
 7. You still need to do one more step before the VM can use the shared folder.  Open a terminal window and run the following command: sudo mount -t vboxsf VMShare /mnt. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM7.png)
+![](./images/drone/VM7.png)
 
 8. Now you can copy files between /mnt and /home/ubuntu as necessary.  If you need to remove or change the shared folder later, run the following command: sudo umount /mnt.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VM8.png)
+![](./images/drone/VM8.png)
 
 # 6) Summary and Conclusions
 
