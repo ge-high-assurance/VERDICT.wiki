@@ -233,10 +233,47 @@ guarantee "P4: a command to release a valuable package is issued only
   release_cmd and valuable_package => target_confirmed;
 ```
 
-### 4.3.3 Performing Behavioral Analysis in a Benign Scenario
+### 4.3.3 Behavioral Analysis in the Benign Scenario
 
-Once we have specified formally the properties of interest, the first thing we have to check is that our system design model satisfies all the properties in a benign scenario, that is, without considering the effects of any threat model. 
+Once we have specified formally the properties of interest, the first thing we have to check is that our system design model satisfies all the properties in a benign scenario, that is, without considering the effects of any threat model. In order to do that, open the `CRV Settings` window:
 
-  
+<p align="center"><img align="middle" src="./images/drone/CRV_Settings_Menu.png"/></p>
 
-### 4.3.4 Performing Behavioral Analysis in a Adversarial Environment
+Make sure no Threat Model is selected, and save the settings:
+
+<p align="center"><img align="middle" src="./images/drone/Threat_Effect_Models_Menu.png"/></p>
+
+Select _DeliveryDrone_ model on the left pane, and select `Run Cyber Resilience Verifier` from the Verdict - Cyber Resilience Verifies (CRV) tab on the Verdict menu:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Run_Menu.png"/></p>
+
+This initiates the translation of the AADL model to an Intermediate Modeling Language (IML) and then to the VERDICT design model and finally the analysis. The user can observe the steps of the progression in the Console pane. The process can take from several minutes.
+
+The result of the analysis confirms that all cyber-resiliency  properties, including property P4 described in the previous section, are satisfied in the benign scenario:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_All_Properties_Valid.png"/></p>
+
+If this had not been the case, that is, one or more property violations would have been detected, it would be time to review the system design model because that might be indicative of a faulty behavioral specification.
+
+### 4.3.4 Behavioral Analysis under an Adversarial Environment
+
+After checking all cyber-resiliency properties are satisfied in the benign case (see previous section), it is time for analyzing the behavioral model under an adversarial environment. For that, we have to repeat the steps described in the previous section except that now we will select two threat models, `Network Injection` and `Remote Code Injection`, that we suspect could lead to the identification of an attack that violates property P4 defined in Section 4.3.2. We will also make sure the `Blame Assignment` option is selected:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Threat_Models_Selection.png"/></p>
+
+The following figure shows the result of the analysis after running CRV using the new setting:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Feedback_Properties.png"/></p>
+
+All properties except P4 are satisfied under the effects of the two selected threat models. Moreover, CRV is able to identify a `Network Injection` attack by compromising only the data going through port `comm1`. The user can right click on the red failure icon and select `View Counter-example` to view an execution trace that leads the system to a state where property P4 is violated as it is shown in the following figure:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Feedback_Cex.png"/></p>
+
+Once a vulnerable component or connection is identified, the
+user can consider multiple possibilities to address the root cause of the attack. Let's assume the user decide in this case to introduce resiliency measures such as cryptographic authentication and encryption for the compromised connection. The user can inform the tool about these measures by changing the corresponding VERDICT property values for the connection:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_Network_Injection_Fix.png"/></p>
+
+A new analysis of the system confirm the applied fix is enough to rule out new Network Injection attacks:
+
+<p align="center"><img align="middle" src="./images/drone/CRV_All_Properties_Valid.png"/></p>
