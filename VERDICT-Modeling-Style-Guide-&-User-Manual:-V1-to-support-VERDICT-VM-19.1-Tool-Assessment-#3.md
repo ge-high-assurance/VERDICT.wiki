@@ -1,6 +1,7 @@
 ## DARPA: Cyber Assured Systems Engineering (CASE)
 
 ## VERDICT Project 
+<center>
 
 ## Style Guide & User Manual V1
 
@@ -9,7 +10,6 @@ Contract # N6600118C4006
 General Electric Research
 
 December 11, 2019 
-
 
 Prepared by
 
@@ -27,6 +27,7 @@ Omar Chowdhury, University of Iowa
 Daniel Larraz, University of Iowa 
 Moosa Yahyazadeh, University of Iowa
 Fareed Arif, University of Iowa
+</center>
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Team%20Logo.png)
 
