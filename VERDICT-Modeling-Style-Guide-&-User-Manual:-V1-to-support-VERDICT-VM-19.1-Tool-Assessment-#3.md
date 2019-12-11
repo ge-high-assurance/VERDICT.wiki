@@ -92,7 +92,7 @@ Port and Connection properties are declared in the VERDICT_Properties.aadl file 
 ### 2.2.3) Component Properties
 Component properties are declared in the VERDICT_Properties.aadl file shown in the following figure. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the component is _inside the trust boundary_.
 
-![](./images/Component%20Properties%20Declaration.png)
+![](./images/drone/Component%20Properties%20Declaration.png)
 
 ### 2.2.4) Cyber Defense and Design Assurance Level Properties
 
