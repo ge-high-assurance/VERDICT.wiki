@@ -144,11 +144,7 @@ There are some other situations that you need to add more details in order to ca
 
 The next step is to review the list of safety functional requirements for the system that may affect its integrity, and formalize them as formal cyber-resiliency properties in the AGREE language.
 
-For instance, let's consider the following cyber-requirement for `DeliveryDroneSystem` that talks about the drone operation and the radio communication:
-
-```
-A command to release a valuable package is issued only if drone has received confirmation from base
-```
+For instance, let's consider the following cyber-requirement for `DeliveryDroneSystem` that talks about the drone operation and the radio communication: `A command to release a valuable package is issued only if drone has received confirmation from base`.
 
 To formalize this cyber-requirement we have to identify first the components and ports of the system that are relevant for the description of the property. In our example, the `Radio` is the component that receives the confirmation through the input port `comm1`, and the `DeliveryPlanner` is the component that issues the command to release a package by setting the output port `delivery_cmd` to `RELEASE_PACKAGE_CMD`. Moreover, to know whether a package is valuable or not, we need to check the item value of the most recent order, which is transmitted through the input port `bus1`.
 
