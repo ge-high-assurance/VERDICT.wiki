@@ -1,4 +1,4 @@
-# DARPA: Cyber Assured Systems Engineering (CASE)
+## DARPA: Cyber Assured Systems Engineering (CASE)
 
 ## VERDICT Project 
 
