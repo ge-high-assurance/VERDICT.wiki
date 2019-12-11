@@ -73,7 +73,7 @@ The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) 
 
 To create a model for a system to be analyzed by VERDICT one must first create an AADL model in OSATE that captures the system's architecture.  This model can be later enriched with VERDICT specific information. 
 
-Part of this information is added as VERDICT-specific AADL properties as described below. The rest, specifically, behavioral information, is entered as a formal specification in the AGREE language for each computational component of the system. More details on how to model a system's architecture in AADL and add behavioral specifications can be found in a tutorial available as Annex A.
+Part of this information is added as VERDICT-specific AADL properties as described below. The rest, specifically, behavioral information, is entered as a formal specification in the AGREE language for each computational component of the system. More details on how to model a system's architecture in AADL and add behavioral specifications can be found in a tutorial available as [Annex A](#annex-a-aadlagree-modeling-tutorial).
 
 
 ## 2.2) Declaring and setting VERDICT Properties
@@ -195,7 +195,7 @@ The following figure shows Cyber Defense and Design Assurance Level properties b
 
 # 3) VERDICT Analysis for Behavioral Models
 
-After the architecture has been revised to be secure, we then consider cyber-resiliency properties of the system design. To achieve this, the CRV component of VERDICT  considers the system architecture (defined using AADL) together with a component-level specification of the system behavior formulated the AGREE language. For an introduction on how to create a behavioral model using AGREE, please refer to our [AADL/AGREE Modeling Tutorial]() in Annex A.
+After the architecture has been revised to be secure, we then consider cyber-resiliency properties of the system design. To achieve this, the CRV component of VERDICT  considers the system architecture (defined using AADL) together with a component-level specification of the system behavior formulated the AGREE language. For an introduction on how to create a behavioral model using AGREE, please refer to our [AADL/AGREE Modeling Tutorial](#annex-a-aadlagree-modeling-tutorial) in Annex A.
 
 Capturing the component-level behavior allows CRV to take advantage of automated formal reasoning techniques such as model checking to analyze the satisfaction of formal cyber-resiliency properties while considering an adversarial environment.
 
