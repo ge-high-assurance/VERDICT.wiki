@@ -1,1 +1,1 @@
-&copy; General Electric Company 2019 
+Distribution Statement C: U.S. Government agencies and their contractors. Other requests shall be referred to DARPA’s Public Release Center via email at prc@darpa.mil
