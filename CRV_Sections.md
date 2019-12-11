@@ -63,36 +63,45 @@ For each component port, the trace shows the list of values at each step of the 
 
 # 4) Delivery Drone Example - Cont.
 
-## 4.3) Behavioral Analysis
-In order to perform the behavioral analysis on our model, we need to: 
-1. extend the architectural model with the fair amount of behaviors for the components; and,
-2. specify the properties of interest that can be verified by VERDICT given the expressed behaviors. 
+We show now how to perform behavioral analysis on our running example model, first in the benign case and then under the assumption of one or more possible attacks.
 
-After these two main steps, VERDICT can carry out a thorough behavioral analysis on the given model under the user-selected threat models. Particularly, VERDICT's behavioral analysis will answer the following questions:
+## 4.3) Behavioral Analysis
+To perform the behavioral analysis on our model, we need to: 
+
+1. extend the architectural model with the fair amount of behavioral information for the components, in the form of AGREE assume-guarantee contracts; and,
+
+2. specify system-level properties of interest to be verified by VERDICT given the expressed behaviors. 
+
+For each of these two main steps, VERDICT can carry out a thorough behavioral analysis on the given model under the user-selected threat models. in particular, VERDICT's behavioral analysis will answer the following questions:
+
 * _Does this behavioral model satisfy the specified properties under the target threat models?_
-* _For any property falsified, which threat it was vulnerable to? and which component can be blamed for that vulnerability?_
+
+* _For any property falsified, which threat was it vulnerable to? And which component(s) could be responsible for that vulnerability?_
 
 In what follows, we will explain the steps needed for performing behavioral analysis.
 
 ### 4.3.1 Extending the Architectural Model with Behavior
-In the first step, we need to add behavior for the components in the architectural model of our Delivery Drone system. As you have seen in Section 4.1, an architectural model consists of high-level definition of each component including its interface (_i.e._, _in_ ports and _out_ ports), cyber relations, error events, and safety relations. Now what we want to add as behavior to this high-level definition of a component is the functionality of that component with the appropriate level of abstraction. 
-This functional behavior, for each component, simply expresses how _out_ ports produces their values given the _in_ ports and/or its internal states.
+
+In the first step, we need to add behavior for the components in the architectural model of our Delivery Drone system. As you have seen in Section 4.1, an architectural model consists of high-level definition of each component including its interface (_i.e._, _in_ ports and _out_ ports), cyber relations, error events, and safety relations. Now we specify the intended functionality of that component. Using AGREE contract to specify that the functionality allows us to choose a level of abstraction in the specification that is enough to prove the system-level cyber-resilience property (as opposed to provide a complete and detailed specification). 
+This functional behavior, for each component, simply expresses temporal constraints between the values of _out_ ports and the value or _in_ ports. Sometimes these constraints may need to be expressed also in terms of the internal state of a component. In that case, relevant information on the internal states may be provided in virtual output ports that we refer to as _probes_.
 
 Now let's revisit the **Radio** component in our Delivery Drone model. This component has the following _in_ port–_out_ port interface:
+
 * `comm_in`: _in_ port representing radio response communication
 * `radio_in`: _in_ port representing a command issued for radio communication to base station
 * `comm_out`: _out_ port representing radio request communication
 * `radio_out`: _out_ port representing radio response data received from the communication
 * `health_status`: _out_ port representing the health status of the radio component
 
-Specifying the relation between _out_ ports and _in_ ports (and/or the internal states) depends on the level of abstraction we want to have for this component which eventually hinges on the properties we want to verify. However, the rule of thumb is to stay at the highest level of abstraction first and then try to verify the properties. If we need to specify more about this component to prove those properties we can come back later and do so. 
+Specifying the relation between _out_ ports and _in_ ports (and/or the internal states) depends on the level of abstraction we want to have for this component which eventually hinges on the properties we want to verify. However, the rule of thumb is to stay at the highest level of abstraction first and then try to verify the properties. If we need to specify more about this component to prove the desired system-level properties we can refine its specification later. 
 
-That being said, for radio component we know at least the following:
-1. there are two main pieces of information in the radio communication which is important to us: _(i)_ communication data is available _(ii)_ data shows the target is confirmed for making the delivery  
-2. radio component receives data from remote communication channel (i.e., `comm_in`) and presents the response data at its `radio_out` out port if a command was issued for radio communication
-3. if there is no command issued for radio communication (i.e., `radio_in`), there will be no available radio data
+Now, for radio component we know at least the following:
 
-These are the minimum abstraction we expect from radio component. To realize (1), we need to define a struct using the following syntax to include those pieces of information.
+1. Two main pieces of information in the radio communication are important to us: _(i)_ communication data is available _(ii)_ data shows the delivery target is confirmed.
+2. The radio component receives data from the remote communication channel (i.e., `comm_in`) and presents the response data at its `radio_out` out port if a command was issued for radio communication
+3. If no command for radio communication (i.e., `radio_in`) is issued, there is no available radio data.
+
+This is a minimal level of information about about the expected behavior of the radio component. To formalize (1), we define a record using the following syntax.
 
 ```
 data RadioResponse
@@ -105,7 +114,7 @@ data implementation RadioResponse.impl
 end RadioResponse.impl;
 ``` 
 
-To specify the second requirement, we need to pass `comm_in` to `radio_out` via following expression when `radio_in` is true:
+To specify point (2) above, we add a guarantee stating that  `radio_out` is the same as `comm_in` when `radio_in` is true:
 
 ```
 guarantee "Radio receives data from remote communication channel
@@ -114,14 +123,14 @@ guarantee "Radio receives data from remote communication channel
      	 	   comm_in.target_confirmed = radio_out.target_confirmed);
 ```
 
-And similarly for the third requirement, we will have:
+Similarly, for point (3) we add the following guarantee:
 
 ```
 guarantee "Without a request, no radio data is available":
     not radio_in => not radio_out.data_available;
 ```
 
-The above behavioral expressions will eventually be included inside the AGREE annex as following:
+The behavioral requirements above are included inside the AGREE annex as follows:
 
 ```
 annex agree {**
@@ -134,9 +143,9 @@ annex agree {**
 **};
 ```
 
-As can be seen, we have only specified `radio_out` _out_ port. If you do not specify any expression for an _out_ port, the system non-deterministically generates values for it given its type. For example, in our case, we do not care about `comm_out` so we leave it unspecified and also do the same thing for `health_status` since we intentionally what to be non-determinist in our model.
+As can be seen, so far we have only added constraints about the `radio_out` _out_ port. Any value that satisfies those constraints will be considered valid during the analysis performed by CVR. This also means that since we have not added any constraints about `comm_out` and `health_status`, CRV will assume that they can take any value allowed by their type.
 
-There are some other situations that you need to add more details in order to capture the behavior of a component. For instance, you can see such level of abstraction in the specification of `DeliveryPlanner` component [here](https://github.com/ge-high-assurance/VERDICT/blob/dec-deliverables/models/DeliveryDrone/DeliveryDrone.aadl#L165). This component uses some internal states (using `mode` notion) to specify its functionality.
+There are situations when one needs to add more detail to the specification in order to capture the behavior of a component more precisely. This can be seen in the specification of `DeliveryPlanner` component [here](https://github.com/ge-high-assurance/VERDICT/blob/dec-deliverables/models/DeliveryDrone/DeliveryDrone.aadl#L165). This the AGREE specification of that component relies on an abstract representation of the component internal states (using `mode` notion) to specify its functionality.
 
 ### 4.3.2 Formally specifying the properties of interest
 
