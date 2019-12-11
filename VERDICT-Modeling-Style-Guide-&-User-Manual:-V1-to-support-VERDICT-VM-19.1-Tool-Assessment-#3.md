@@ -7,6 +7,7 @@ December 11, 2019
 
 
 Prepared by
+
 Michael Durling, GE Research
 Heber Herencia-zapana, GE Research
 John Interrante, GE Research
