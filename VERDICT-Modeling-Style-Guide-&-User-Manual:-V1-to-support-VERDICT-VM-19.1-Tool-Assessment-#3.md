@@ -69,7 +69,11 @@ At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT too
 # 2) VERDICT Analysis for Architectural Models
 The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The Tool Assessment #3 version of VERDICT is delivered with OSATE 2.6.0. This document provides an introduction to creating an AADL model for analysis with VERDICT.
 
-## 2.1) Creating an AADL/AGREE Model for VERDICT
+## 2.1) Creating an AADL Model for VERDICT
+
+To create a model for a system to be analyzed by VERDICT one must first create an AADL model in OSATE that captures the system's architecture.  This model can be later enriched with VERDICT specific information. 
+
+Part of this information is added as VERDICT-specific AADL properties as described below. The rest, specifically, behavioral information, is entered as a formal specification in the AGREE language for each computational component of the system. More details on how to model a system's architecture in AADL and add behavioral specifications can be found in a tutorial available as Annex A.
 
 
 ## 2.2) Declaring and setting VERDICT Properties
