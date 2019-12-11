@@ -195,7 +195,7 @@ The following figure shows Cyber Defense and Design Assurance Level properties b
 
 # 3) VERDICT Analysis for Behavioral Models
 
-After the architecture has been revised to be secure, we then consider cyber-resiliency properties of the system design. To achieve this, the CRV component of VERDICT  considers the system architecture (defined using AADL) together with a component-level specification of the system behavior formulated the AGREE language. For an introduction on how to create a behavioral model using AGREE, please refer to our [AADL/AGREE Modeling Tutorial](#annex-a-aadlagree-modeling-tutorial) in Annex A.
+After the architecture has been revised to be secure, we then consider cyber-resiliency properties of the system design. To achieve this, the CRV component of VERDICT  considers the system architecture (defined using AADL) together with a component-level specification of the system behavior formulated the AGREE language.
 
 Capturing the component-level behavior allows CRV to take advantage of automated formal reasoning techniques such as model checking to analyze the satisfaction of formal cyber-resiliency properties while considering an adversarial environment.
 
