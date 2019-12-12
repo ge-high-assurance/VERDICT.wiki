@@ -137,7 +137,7 @@ The following figure shows the template for defining Cyber Requirements in the V
 
 The following figure shows the template for defining Error Events in the VERDICT annex. Error events are defined in the declaration section of the AADL model using the VERDICT annex.
 
-![](./images/drone/Annex%20Error%20Event.png)
+![](./images/Annex%20Error%20Event.png)
 
 The following figure shows the template for defining Safety Relations in the VERDICT annex. Safety Relations are defined in the declaration section of the AADL model using the VERDICT annex.
 
