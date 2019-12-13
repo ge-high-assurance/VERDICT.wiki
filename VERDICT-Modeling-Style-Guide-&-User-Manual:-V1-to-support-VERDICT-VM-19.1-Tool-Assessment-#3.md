@@ -134,7 +134,7 @@ The comm_out integrity is impacted by the plan_in integrity, etc.
 
 ![Cyber Relations](./images/drone/Cyber%20Relations.PNG)
 
-The following figure shows the template for defining Cyber Requirements in the VERDICT annex. Cyber Requirements must only be declared at the top most system level of the AADL project. It's a good practice to enter "The <Confidentiality,Integrity,Availability> of the _subject variable_ shall be <None, Minor, Major, Hazardous or Catastrophic>. For example - The **Integrity** of the estimated position signal input to the Navigator shall be **Hazardous**.  
+The following figure shows the template for defining Cyber Requirements in the VERDICT annex. Cyber Requirements must only be declared at the top most system level of the AADL project. It's a good practice to enter a message of the form "The <Confidentiality,Integrity,Availability> of the _subject variable_ shall be <None, Minor, Major, Hazardous or Catastrophic> in the "description" field. For example - The **Integrity** of the estimated position signal input to the Navigator shall be **Hazardous**.  
 
 ![](./images/drone/Annex%20Cyber%20Requirement.png)
 
