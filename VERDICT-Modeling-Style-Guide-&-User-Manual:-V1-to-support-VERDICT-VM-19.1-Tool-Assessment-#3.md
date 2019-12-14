@@ -78,7 +78,7 @@ The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) 
 
 To create a model for a system to be analyzed by VERDICT one must first create an AADL model in OSATE that captures the system's architecture.  This model can be later enriched with VERDICT specific information. 
 
-Part of this information is added as VERDICT-specific AADL properties as described below. The rest, specifically, behavioral information, is entered as a formal specification in the AGREE language for each computational component of the system. More details on how to model a system's architecture in AADL and add behavioral specifications can be found in a tutorial available as [Annex A](#annex-a-aadlagree-modeling-tutorial).
+Part of this information is added as VERDICT-specific AADL properties as described below. The rest, specifically, behavioral information, is entered as a formal specification in the AGREE language for each computational component of the system. More details on how to model a system's architecture in AADL and add behavioral specifications can be found in a tutorial available as [Appendix A](#annex-a-aadlagree-modeling-tutorial).
 
 
 ## 2.2 Declaring and setting VERDICT Properties
@@ -589,7 +589,7 @@ This document provided a summary of the capability currently implemented in the 
 <br>
 <br>
 
-# Annex A: AADL/AGREE Modeling Tutorial
+# Appendix A: AADL/AGREE Modeling Tutorial
 
 This annex describes how to use [AADL](http://www.openaadl.org/) to model the architecture and behavior of a simple settable thermostat. The aim of this tutorial is to introduce through an example the main concepts of top-down component-based design in AADL, and to show the specific AADL modeling constructs supported by the VERDICT tool chain.
 
