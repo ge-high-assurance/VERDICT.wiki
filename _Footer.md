@@ -1,1 +1,1 @@
-Distribution Statement C: U.S. Government agencies and their contractors. Other requests shall be referred to DARPA’s Public Release Center via email at prc@darpa.mil
+Distribution Statement A: Approved for Public Release, Distribution Unlimited
