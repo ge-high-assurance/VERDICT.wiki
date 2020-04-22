@@ -693,7 +693,7 @@ Observe that the assumption talks explicitly about the values of the two inputs 
 
 Finally, we consider these other properties that involve the activation signals, the set point, and the current temperature: <p align="center"><img src="./images/Controller_Properties_3.png" /></p>
 
-The last two properties use the binary temporal operator `Since` which is defined so that `Since(X,Y)` which is true precisely when `X` has been true at some point, and `Y` has been continuously true afterwards. AGREE provides a number of temporal operators that facilitate the formalization of assumptions and guarantees. Thanks to the power of the specification language, however, none of them is primitive as it can be defined (basically as a macro) in terms of the operators we have already seen. For instance, here is the definition of `Since`: 
+The last two properties use the binary temporal operator `Since` which is defined so that `Since(X,Y)` is true precisely when `X` has been true at some point, and `Y` has been continuously true afterwards. AGREE provides a number of temporal operators that facilitate the formalization of assumptions and guarantees. Thanks to the power of the specification language, however, none of them is primitive as it can be defined (basically as a macro) in terms of the operators we have already seen. For instance, here is the definition of `Since`: 
 
 <p align="center"><img src="./images/Since_Node.png" /></p>
 
