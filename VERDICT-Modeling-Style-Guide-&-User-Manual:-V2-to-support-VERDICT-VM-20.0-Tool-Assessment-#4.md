@@ -66,10 +66,18 @@ The VERDICT 20.0 release planned for the PI Meeting in February 2020 intends to 
 ## 1.6 AADL Language Elements Supported
 At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT tool supported a subset of the AADL language which is shown in the following list.
 
-* system
-* in data port
-* out data port 
-* subcomponents
+* system/device/process/thread type
+  * feature: ports, provides/requires data access
+* system/device/process/thread implementation
+  * subcomponents
+  * connections
+    * unidirectional
+    * bidirectional 
+* port
+  * in/out/in out
+  * data/event
+
+
  
 # 2 VERDICT Analysis for Architectural Models
 The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The Tool Assessment #3 version of VERDICT is delivered with OSATE 2.6.0. This document provides an introduction to creating an AADL model for analysis with VERDICT.
