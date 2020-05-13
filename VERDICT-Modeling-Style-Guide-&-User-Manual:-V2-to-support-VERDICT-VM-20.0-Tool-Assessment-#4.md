@@ -90,12 +90,22 @@ Part of this information is added as VERDICT-specific AADL properties as describ
 
 
 ## 2.2 Declaring and setting VERDICT Properties
-After your AADL model is created, you may add properties to it that will be used by the VERDICT tool during the analysis. There are five types of VERDICT Properties: 1) Component, 2) Connection and Port, 3) Cyber Attack, 4) Cyber Defense and 5) Design Assurance Level (DAL). The DAL properties are always used in combination with Cyber Defense properties. The VERDICT Properties are declared in the VERDICT_Properties.aadl file and then set for specific ports, connections and components in the "system implementation" section of the model. This section of the document provides more information on the various property types and how to use them. Note that vulnerability analysis is initiated for components with the property insideTrustedBoundary being true, so at least one component must have this property set to true. 
+VERDICT tools analyze a model based on a set of annotations contained in the VERDICT_Properties.aadl file. There are five types of VERDICT Properties: 1) Mandatory Properties, 2) Port Properties, 3) Connection Properties, 4) Connection Cyber Defense Properties and 5) Component Cyber Defense Properties. In addition to these standard VERDICT Properties, Cyber Attack Properties have been added for integration with CASE TA1 tools. VERDICT Properties are set in the "implementation" section of the model. This section of the document provides more information on the various property types and how to use them. 
 
-### 2.2.1 Cyber Attack Properties from TA 1
-TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Properties. The teams will use these properties in 2020 versions of the tool chain to communicate cyber requirements from TA 1 to TA 2. For example, the first Cyber Attack Property in the table is _Configuration Attack_. TA 1 will assign the _Configuration Attack_ property to the appropriate components and connections in the AADL model. If TA 1 assigns the _Configuration Attack_ property to the _Mission Management_ application in the AADL model, TA 2 would interpret that as "The _Mission Management_ application shall be resilient to _Configuration Attack_". 
+### 2.2.1 Mandatory Properties
+Mandatory Properties are those that must be set for every system in order to enable VERDICT tools to perform analysis. No default values have been set. 
 
-![](./images/drone/TA1%20Cyber%20Attack%20Table.png)  
+**canReceiveConfigUpdate** is a property used to determine whether the system is susceptible to attacks attempting to tamper with the configuration of a system. Apply this property if the configuration of software or hardware within the system can be updated outside of the original manufacturer's facility.
+
+**canRecieveSWUpdate** is a property used to determine whether the system is susceptible to attacks attempting to install malicious software updates. Apply this property if the software within the system can be updated outside of the original manufacturer's facility.
+
+**componentType** is a property used to determine whether the system is subject to attacks targeting software, hardware, humans, or hybrid (software and hardware). For example, systems that represent software only will not be subject to CAPEC-440 Hardware Integrity Attack.
+
+If a system contains the property **hasSensitiveInfo **it will be considered for attacks resulting in loss of confidentiality.
+
+**insideTrustedBoundary **designates a system that will be analyzed for their potential to be attacked. Also, systems where insideTrustedBoundary=TRUE will not be considered the initial source of attacks. 
+
+**pedigree **is a property used to infer the level of trust in a system. A "COTS" component will be untrusted and considered a potential source of attacks, whereas "Sourced" and "InternallyDeveloped" components will be trusted. Both of these can be explicitly overridden by the insideTrustedBoundary property.
 
 ### 2.2.2 Port and Connection Properties
 Port and Connection properties are declared in the VERDICT_Properties.aadl file shown in the following figure. All AADL models that use VERDICT can use the same VERDICT_Properties.aadl file. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the connection is _encrypted_ or _authenticated_.
@@ -118,6 +128,11 @@ Cyber Defense and Design Assurance Level (DAL) properties are declared in the VE
 The following figure shows VERDICT Component,Cyber Defense and DAL properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model. The Port, Connection, Component, Cyber Defense and DAL Properties will become part of design practice and included as common attributes for reused components. We intend to develop a library of common component AADL models that include VERDICT properties. The System and Design Engineers will review and perhaps update VERDICT properties during design, then perform VERDICT analysis and, based on the feedback, recommend additional safety and\or security mitigation.    
 
 ![](./images/drone/Component%20Properties.png)
+
+### 2.2.6 Cyber Attack Properties from TA 1
+TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Properties. The teams will use these properties in 2020 versions of the tool chain to communicate cyber requirements from TA 1 to TA 2. For example, the first Cyber Attack Property in the table is _Configuration Attack_. TA 1 will assign the _Configuration Attack_ property to the appropriate components and connections in the AADL model. If TA 1 assigns the _Configuration Attack_ property to the _Mission Management_ application in the AADL model, TA 2 would interpret that as "The _Mission Management_ application shall be resilient to _Configuration Attack_". 
+
+![](./images/drone/TA1%20Cyber%20Attack%20Table.png)  
 
 ## 2.3 Mission, Cyber & Safety Requirements and Relations defined in VERDICT Annex
 
