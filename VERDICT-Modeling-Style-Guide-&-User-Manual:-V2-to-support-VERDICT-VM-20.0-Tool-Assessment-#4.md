@@ -126,21 +126,115 @@ If **adversariallyTestedForTrojanOrLogicBomb** property of a component is assign
 Each cyber defense represents one or more NIST 800-53r4 controls that has been applied to the system and the relative level of rigor that is used to develop the implementation of that control. If the system does not have the property or the value is '0', it is assumed that this defense has not been applied. More information on NIST 800-53 controls can be found at: https://csrc.nist.gov/publications/detail/sp/800-53/rev-4/final.
 
 **encryptedTransmission**
-_SC-8 Transmission Confidentiality and Integrity_
+* _SC-8 Transmission Confidentiality and Integrity_
 SC-8 generally covers protection of the confidentiality of communications between two components, which can include encryption of the data payload, protection of the header or protocol fields, and confidentiality of data just prior to sending and just after receipt.
 
 **deviceAuthentication**
-_IA-3 Device Identification and Authentication_
-_IA-3 (1) Cryptographic Bidirectional Authentication_
+* _IA-3 Device Identification and Authentication_
+* _IA-3 (1) Cryptographic Bidirectional Authentication_
 IA-3 specifies general verification of the identity of other connected systems, while enhancement IA-3 (1) establishes requirements for mutual verification of identity through cryptographic algorithms.
  
 **sessionAuthenticity**
-_SC-23 Session Authenticity_
+* _SC-23 Session Authenticity_
 SC-23 specifies technical means to maintain the authenticity of communications after establishing initial identity. Mitigations focus on unique randomly generated session identifiers.
 
 ### 2.2.6 Component Cyber Defense Properties
+Each cyber defense represents one or more NIST 800-53r4 controls that has been applied to the system and the relative level of rigor that is used to develop the implementation of that control. If the system does not have the property or the value is '0', it is assumed that this defense has not been applied. More information on NIST 800-53 controls can be found at: https://csrc.nist.gov/publications/detail/sp/800-53/rev-4/final.
 
-The following figure shows VERDICT Component,Cyber Defense and DAL properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model. The Port, Connection, Component, Cyber Defense and DAL Properties will become part of design practice and included as common attributes for reused components. We intend to develop a library of common component AADL models that include VERDICT properties. The System and Design Engineers will review and perhaps update VERDICT properties during design, then perform VERDICT analysis and, based on the feedback, recommend additional safety and\or security mitigation.    
+**antiJamming**
+* _SC-40 Wireless Link Protection_
+* _SC-40 (1) Electromagnetic Interference_
+SC-40 specifies general protections for wireless links by directing protection on signal parameters, while SC-40 (1) specifies more specific techniques, such as cryptographic frequency hopping to prevent the adversary from jamming communications.
+ 
+**auditMessageResponses**
+* _SI-11 Error Handling_
+SI-11 ensures that error messages are designed to provide only the minimal information necessary for informed authorized users to take the appropriate corrective actions and exclude any additional information that would reveal more about the systems to potential attackers. 
+ 
+**dosProtection**
+* _SC-5 Denial of Service Protection_
+* _SC-5 (2) Excess Capacity/Bandwidth/Redundancy_
+SC-5 specifies general denial of service protections, including packet filtering and increased capacities to withstand attacks. Enhancement SC-5 (2) describes more specific solutions to manage capacities, which include usage priorities, quotas, and partitioning.
+ 
+**encryptedStorage**
+* _SC-28 Protection of Information at Rest_
+SC-28 specifies means to protect sensitive information stored within the system, which can include encryption of stored data or stored configuration files.
+ 
+**failSafe**
+* _SI-17 Fail-Safe Procedures_
+SI-17 specifies the implementation of logic within the system to follow a known procedure during attacks that result in sustained communication interruptions. Fail-Safe procedures can include shutdown process, alerts, or predefined operational paths to follow. 
+ 
+**heterogeneity**
+* _SC-29 Heterogeneity_
+SC-29 promotes the use of a diverse set of technologies to defend against common mode failures, which prevent the same attack from successfully defeating two systems intended to be independent.
+ 
+**inputValidation**
+* _SI-10 Information Input Validation_
+* _SI-10 (5) Restrict Inputs to Trusted Sources and Approved Formats_
+SI-10 specifies checking of the validity of incoming communications. Validity checks can be performed based on a whitelisted character set, packet length, numerical ranges, or a list of acceptable values, as well as many other factors. Enhancement SI-10 (5) focuses on enforcing only known trusted sources and valid message formats.
+ 
+**logging**
+* _AU-12 Audit Generation_
+* _AU-12 (1) System-Wide/Time-Correlated Audit Trails_
+* _AU-12 (3) Changes by Authorized Individuals_
+* _AU-9 Protection of Audit Information_
+* _AU-9 (3) Cryptographic Protection_
+AU-12 with enhancements (1) and (3) focuses on the implementation of auditable records that are time-synced across the broader system to aid in forensic activities and available only to authorized users. AU-9 with enhancement (3) ensures audit records are protected from tampering or deletion via signed hash functions or asymmetric encryption.
+ 
+**memoryProtection**
+* _SI-16 Memory Protection_
+SI-16 describes protections from unauthorized code execution, including non-executable regions of memory and address space layout randomization.
+ 
+**physicalAccessControl**
+* _PE-3 Physical Access Control_
+PE-3 is an operational control that describes elements of a program to physically secure a facility or site that containing a sensitive system. This includes verifying an individual's identity and authorization, logging physical accesses, escorting visitors, taking inventory of devices, and installing/maintaining physical access devices (e.g. locks, key readers, etc.).
+ 
+**remoteAttestation**
+* _IA-3 (4) Device Attestation_
+Enhancement IS-3 (4) describes means for one system to assure to another system the authenticity of its configuration and operating state. This is often paired with secure boot, secure update, and other run-time mechanisms to maintain trusted authenticity and identity between interdependent systems.
+ 
+**removeIdentifyingInformation**
+* _SI-15 Information Output Filtering_
+SI-15 requires validation of the output of the system to ensure that appropriate outputs are being sent given the context of the request. Mitigations satisfying this control could be to block unnecessary data or alert on anomalous behavior.
+ 
+**resourceAvailability**
+* _SC-6 Resource Availability_
+SC-6 describes protections preventing an attacker from consuming the resources of a system, including prioritization or quotas.
+ 
+**resourceIsolation**
+* _SC-4 Information in Shared Resources_
+SC-4 provides general protection mechanisms to prevent sensitive information from being leaked through shared registers, memory, or hard disk space.
+ 
+**secureBoot**
+* _SI-7 (1) Integrity Checks_
+* _SI-7 (5) Automated Response to Integrity Violations_
+* _SI-7 (6) Cryptographic Protection_
+* _SI-7 (9) Verify Boot Process_
+* _SI-7 (15) Code Authentication_
+SI-7 Enhancement (1) specifies integrity checks of software, firmware, and information on a system. Enhancement SI-7 (5) defines the response to detected violations of these checks. Enhancement SI-7 (6) specifies cryptographic algorithms should be used to perform these checks. Enhancement SI-7 (9) specifies the checks be performed on the boot process to ensures the system is operating correctly prior to execution. Enhancement SI-7 (15) specifies the checks be performed on all new software prior to installation and execution to ensure no malicious code is injected.
+ 
+**staticCodeAnalysis**
+* _SA-11 (1) Static Code Analysis_
+Enhancement SA-11 (1) is an organizational control specifying the use of software tools to look for common source code patterns that can be exploited by known attacks.
+ 
+**strongCryptoAlgorithms**
+* _SC-13 Cryptographic Protection_
+SC-13 is an enhancement to controls specifying the use of cryptographic algorithms. Application of this control ensures only approved algorithms are used and their implementation is sufficient to protect against known attacks.
+ 
+**supplyChainSecurity**
+* _SA-12 Supply Chain Protection_
+SA-12 is an organizational control listing best practices for acquiring services, systems, components securely. These best practices include supplier reviews, operational security, component validation, and component identification and traceability.
+ 
+**systemAccessControl**
+* _PE-3 (1) Information System Access_
+Enhancement PE-3 (1) improves the protection applied in the "physicalAccessControl" defense by additionally restricting physical access to each critical system beyond those applied to a site or facility, such that only authentic and authorized individuals for that system can gain physical access.
+ 
+**tamperProtection**
+* _SA-18 (1) [Tamper Resistance and Detection] Multiple Phases of SDLC_
+Enhancement SA-18 (1) describes multiple technical countermeasures to prevent reverse engineering or tampering with a component. These countermeasures can include obfuscation, self-checking, and customization.
+  
+**zeroize**
+* _MP-6 (8) Remote Purging / Wiping of Information_
+Enhancement MP-6 (8) specifies the purging or wiping of sensitive information either from a remote command or following some logic within the device to prevent unauthorized individuals from extracting that information.
 
 ### 2.2.7 Cyber Attack Properties from TA 1
 TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Properties. The teams will use these properties in 2020 versions of the tool chain to communicate cyber requirements from TA 1 to TA 2. For example, the first Cyber Attack Property in the table is _Configuration Attack_. TA 1 will assign the _Configuration Attack_ property to the appropriate components and connections in the AADL model. If TA 1 assigns the _Configuration Attack_ property to the _Mission Management_ application in the AADL model, TA 2 would interpret that as "The _Mission Management_ application shall be resilient to _Configuration Attack_". 
