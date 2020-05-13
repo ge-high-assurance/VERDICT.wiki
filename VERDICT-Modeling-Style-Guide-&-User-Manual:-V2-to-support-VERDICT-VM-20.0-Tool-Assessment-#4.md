@@ -66,9 +66,10 @@ The VERDICT 20.0 release planned for the PI Meeting in February 2020 intends to 
 ## 1.6 AADL Language Elements Supported
 At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT tool supported a subset of the AADL language which is shown in the following list.
 
-* system/device/process/thread type
+* system/abstract/device/process/thread type
   * feature: ports, provides/requires data access
-* system/device/process/thread implementation
+* bus type
+* system/abstract/device/process/thread implementation
   * subcomponents
   * connections
     * unidirectional
@@ -80,6 +81,8 @@ At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT too
   * property 
     * with default value
     * Boolean/integer/enumerated type
+* property definition
+  * actual connection binding
 
  
 # 2 VERDICT Analysis for Architectural Models
