@@ -76,7 +76,10 @@ At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT too
 * port
   * in/out/in out
   * data/event
-
+* property set
+  * property 
+    * with default value
+    * Boolean/integer/enumerated type
 
  
 # 2 VERDICT Analysis for Architectural Models
