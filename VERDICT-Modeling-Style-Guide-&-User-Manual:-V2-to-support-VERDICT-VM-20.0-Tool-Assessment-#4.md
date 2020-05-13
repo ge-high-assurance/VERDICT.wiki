@@ -82,7 +82,7 @@ At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT too
     * with default value
     * Boolean/integer/enumerated type
 * property definition
-  * actual connection binding
+  * actual connection bindings for bus
 
  
 # 2 VERDICT Analysis for Architectural Models
