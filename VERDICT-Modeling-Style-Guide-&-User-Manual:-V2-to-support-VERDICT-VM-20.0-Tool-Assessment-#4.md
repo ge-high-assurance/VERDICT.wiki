@@ -90,7 +90,7 @@ Part of this information is added as VERDICT-specific AADL properties as describ
 
 
 ## 2.2 Declaring and setting VERDICT Properties
-VERDICT tools analyze a model based on a set of annotations contained in the VERDICT_Properties.aadl file. There are five types of VERDICT Properties: 1) Mandatory Properties, 2) Port Properties, 3) Connection Properties, 4) Connection Cyber Defense Properties and 5) Component Cyber Defense Properties. In addition to these standard VERDICT Properties, Cyber Attack Properties have been added for integration with CASE TA1 tools. VERDICT Properties are set in the "implementation" section of the model. This section of the document provides more information on the various property types and how to use them. 
+VERDICT tools analyze a model based on a set of annotations contained in the VERDICT_Properties.aadl file. There are six types of VERDICT Properties: 1) Mandatory Properties, 2) Port Properties, 3) Connection Properties, 4) Component Properties, 5) Connection Cyber Defense Properties and 6) Component Cyber Defense Properties. In addition to these standard VERDICT Properties, Cyber Attack Properties have been added for integration with CASE TA1 tools. VERDICT Properties are set in the "implementation" section of the model. This section of the document provides more information on the various property types and how to use them. 
 
 ### 2.2.1 Mandatory Properties
 Mandatory Properties are those that must be set for every system in order to enable VERDICT tools to perform analysis. No default values have been set. 
@@ -111,19 +111,38 @@ If a system contains the property **hasSensitiveInfo** it will be considered for
 **probe** is the only port property, and it signifies to CRV that the port is not part of the original architecture but is included just for the convenience of CRV's reasoning. When a system is modeled hierarchically, a probe port allows CRV to peek inside a component's behavior without needing to expose the behavior completely at a top level.
 
 ### 2.2.3 Connection Properties
-Component properties are declared in the VERDICT_Properties.aadl file shown in the following figure. System and Design Engineers use the properties in the implementation section of the AADL model to describe important attributes such as whether or not the component is _inside the trust boundary_.
-
-![](./images/drone/Component%20Properties%20Declaration.png)
-
-### 2.2.4 Connection Cyber Defense Properties
+Connections Properties are those that apply to connections but are optional for performing analysis. If not applied, VERDICT tools will default to the conservative values as defined.
 
 **connectionType** is used by MBAA to make decisions around the level of trust for connections. An example Untrusted connectionType would be GPS, where the satelite and ground systems may be excluded from the model, but this could also be used for logical models where the physical connection passes outside of the trust boundary. An example Trusted connectionType would be a connection passing between two local systems, where the physical communications medium is entirely contained within the trust boundary indicating that the connection itself can be trusted. connectionType enables CRV to decide whether a certain connection can be susceptible to network injection attack or the component to which this connection is incident upon is susceptible to Remote code injection or other software attacks(e.g., virus, trojan, worm). Trusted connections are assumed to be free of attacks whereas Untrusted connections can be susceptible to attacks depending on the values of the following additional properties (authenticated/encryptedTransmission).
 
-### 2.2.5 Component Cyber Defense Properties
+### 2.2.4 Component Properties
+Component Properties are those that apply to systems but are optional for performing analysis. If not applied, VERDICT tools will default to the conservative values as defined.
+
+The **category** property lets CRV know whether a certain component is one of the pre-defined ones (e.g., GPS, IMU, LIDAR). If it is one of the pre-defined components, then CRV decides it to be susceptible to a pre-defined set of attacks (e.g., Location spoofing).  
+
+If **adversariallyTestedForTrojanOrLogicBomb** property of a component is assigned an integer greater than '0', it suggests CRV that even if the component's pedigree is sourced/COTS, it is not susceptible to hardware trojan or logic bomb type of attacks. 
+
+### 2.2.5 Connection Cyber Defense Properties
+Each cyber defense represents one or more NIST 800-53r4 controls that has been applied to the system and the relative level of rigor that is used to develop the implementation of that control. If the system does not have the property or the value is '0', it is assumed that this defense has not been applied. More information on NIST 800-53 controls can be found at: https://csrc.nist.gov/publications/detail/sp/800-53/rev-4/final.
+
+**encryptedTransmission**
+_SC-8 Transmission Confidentiality and Integrity_
+SC-8 generally covers protection of the confidentiality of communications between two components, which can include encryption of the data payload, protection of the header or protocol fields, and confidentiality of data just prior to sending and just after receipt.
+
+**deviceAuthentication**
+_IA-3 Device Identification and Authentication_
+_IA-3 (1) Cryptographic Bidirectional Authentication_
+IA-3 specifies general verification of the identity of other connected systems, while enhancement IA-3 (1) establishes requirements for mutual verification of identity through cryptographic algorithms.
+ 
+**sessionAuthenticity**
+_SC-23 Session Authenticity_
+SC-23 specifies technical means to maintain the authenticity of communications after establishing initial identity. Mitigations focus on unique randomly generated session identifiers.
+
+### 2.2.6 Component Cyber Defense Properties
 
 The following figure shows VERDICT Component,Cyber Defense and DAL properties being set in the "Radio" _system_ _subcomponent_ in the _system implementation_ section of the model. The Port, Connection, Component, Cyber Defense and DAL Properties will become part of design practice and included as common attributes for reused components. We intend to develop a library of common component AADL models that include VERDICT properties. The System and Design Engineers will review and perhaps update VERDICT properties during design, then perform VERDICT analysis and, based on the feedback, recommend additional safety and\or security mitigation.    
 
-### 2.2.6 Cyber Attack Properties from TA 1
+### 2.2.7 Cyber Attack Properties from TA 1
 TA 1 and 2 teams collaborated to develop the following table of Cyber Attack Properties. The teams will use these properties in 2020 versions of the tool chain to communicate cyber requirements from TA 1 to TA 2. For example, the first Cyber Attack Property in the table is _Configuration Attack_. TA 1 will assign the _Configuration Attack_ property to the appropriate components and connections in the AADL model. If TA 1 assigns the _Configuration Attack_ property to the _Mission Management_ application in the AADL model, TA 2 would interpret that as "The _Mission Management_ application shall be resilient to _Configuration Attack_". 
 
 ![](./images/drone/TA1%20Cyber%20Attack%20Table.png)  
