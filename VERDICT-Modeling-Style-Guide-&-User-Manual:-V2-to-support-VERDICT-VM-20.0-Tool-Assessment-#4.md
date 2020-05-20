@@ -80,7 +80,7 @@ At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT too
 * property set
   * property 
     * with default value
-    * Boolean/integer/enumerated type
+    * Boolean/string/integer/enumerated type
 * property definition
   * actual connection bindings for bus
 
