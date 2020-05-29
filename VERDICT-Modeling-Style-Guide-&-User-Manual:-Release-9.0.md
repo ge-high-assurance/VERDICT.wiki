@@ -12,7 +12,7 @@ Contract # N6600118C4006
 
 General Electric Research
 
-December 11, 2019 
+May 29, 2020 
 
 Prepared by
 
@@ -52,19 +52,13 @@ The GE team is working on TA 2, Design for Resiliency. The GE VERDICT tool has t
 ## 1.3 Cyber Resiliency Verifier (CRV)
 The second major function in the GE TA 2 Design for Resiliency project is the Cyber-Resiliency Verifier (CRV). The CRV takes in formal cyber-resiliency properties/requirements, architecture, and behavioral models - performs a formal analysis using an improved version of the Kind2 model checker developed at the University of Iowa, then returns design proof evidence, localized design errors, suggested run time monitors, and test cases. 
 
-## 1.4 New Capabilities since V19.0 released for the PI Meeting in August 2019
-The VERDICT 19.1 release includes the following new capabilities:
+## 1.4 New Capabilities since V20.0 released for the PI Meeting in February 2020
+The VERDICT 9.0 release includes the following new capabilities:
 1. Support for additional Component, Connector, Cyber Attack and Cyber Defense Properties
-2. Support for additional CAPEC threats and NIST-800-53 mitigations
-3. Support for hierarchical AADL models
+2. Support for additional CAPEC threats and NIST-800-53 mitigations (see 2.2)
+3. Support for additional AADL language elements (see 1.5)
  
-## 1.5 New Capability targeted for February PI Meeting
-The VERDICT 20.0 release planned for the PI Meeting in February 2020 intends to include the following new capabilities:
-1. Support for additional AADL language elements
-2. Update on integration of translator with the UTRC TA 4 team
-
-## 1.6 AADL Language Elements Supported
-At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT tool supported a subset of the AADL language which is shown in the following list.
+## 1.5 AADL Language Elements Supported
 
 * system/abstract/device/process/thread type
   * feature: ports, provides/requires data access
