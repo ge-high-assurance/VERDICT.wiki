@@ -445,7 +445,7 @@ Now we show an example with commented out Cyber Defenses and DAL's, then run the
 
 The following figure shows the _Radio_ component from the Impl (implementation) section of the model. It is important to note that, based on the VERDICT Component Property definitions, the _Radio_ is inside the trusted boundary, but is receiving both data and control from untrusted sources. 
 
-![](./images/drone/MBAS_Step1.png)
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Radio.png)
 
 ### 4.2.2 Performing Architectural Analysis
 
