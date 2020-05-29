@@ -314,7 +314,7 @@ The following figure shows the template for defining Safety Requirements in the 
 
 The following figure shows MBAS user feedback in the VERDICT tool. After the VERDICT MBAS tool is executed, user feedback is provided in the MBAS Result console tab. When the Acceptable Likelihood is not satisfied, the user can right click on the red failure icon to view the Failure Paths. This tab shows the Likelihood of successful attack for each of the attacked components, along with the CAPEC Attack Type and Suggested NIST 800-53 Defense. The System and Design Engineers using the VERDICT tool will use this information to help them understand where this system is vulnerable and to suggest options for improving resilience.
 
-![](./images/drone/MBAS%20Feedback.png)
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VERDICT_MBAS_Feedback.png)
 
 ### 2.4.1 [CAPEC](https://capec.mitre.org/) Threats
 
