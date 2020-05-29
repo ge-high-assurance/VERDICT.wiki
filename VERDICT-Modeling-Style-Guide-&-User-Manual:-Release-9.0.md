@@ -58,7 +58,7 @@ The VERDICT 9.0 release includes the following new capabilities:
 2. Support for additional CAPEC threats and NIST-800-53 mitigations (see 2.2)
 3. Support for additional AADL language elements (see 1.5)
 
-This version of the Style Guide and User Manual was developed to support VRRDICT Release 9.0. The release includes an example Delivery Drone model. The tool is under active development so users should make sure they have the correct user manual and example model to ensure successful operation. 
+This version of the Style Guide and User Manual was developed to support VRRDICT Release 9.0. The release includes an example Delivery Drone model. The tool is under active development so users should make sure they have the user manual and example model from Release 9.0 to ensure successful operation. 
  
 ## 1.5 AADL Language Elements Supported
 
