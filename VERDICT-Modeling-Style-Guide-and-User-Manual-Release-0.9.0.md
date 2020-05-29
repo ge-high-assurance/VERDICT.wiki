@@ -94,7 +94,7 @@ Part of this information is added as VERDICT-specific AADL properties as describ
 ## 2.2 Declaring and setting VERDICT Properties
 VERDICT tools analyze a model based on a set of annotations contained in the VERDICT_Properties.aadl or CASE_Consolidatd_Properties.aadl file. There are six types of VERDICT Properties: 1) Mandatory Properties, 2) Port Properties, 3) Connection Properties, 4) Component Properties, 5) Connection Cyber Defense Properties and 6) Component Cyber Defense Properties. In addition to these standard VERDICT Properties, Cyber Attack Properties have been added for integration with CASE TA1 tools. VERDICT Properties are set in the "implementation" section of the model. This section of the document provides more information on the various property types and how to use them. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/CASE_Properties.png)
+![](./images/CASE_Properties.png)
 
 ### 2.2.1 Mandatory Properties
 Mandatory Properties are those that must be set for every system in order to enable VERDICT tools to perform analysis. No default values have been set. 
@@ -314,7 +314,7 @@ The following figure shows the template for defining Safety Requirements in the 
 
 The following figure shows MBAS user feedback in the VERDICT tool. After the VERDICT MBAS tool is executed, user feedback is provided in the MBAS Result console tab. When the Acceptable Likelihood is not satisfied, the user can right click on the red failure icon to view the Failure Paths. This tab shows the Likelihood of successful attack for each of the attacked components, along with the CAPEC Attack Type and Suggested NIST 800-53 Defense. The System and Design Engineers using the VERDICT tool will use this information to help them understand where this system is vulnerable and to suggest options for improving resilience.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/VERDICT_MBAS_Feedback.png)
+![](./images/VERDICT_MBAS_Feedback.png)
 
 ### 2.4.1 [CAPEC](https://capec.mitre.org/) Threats
 
@@ -354,7 +354,7 @@ The following figure shows an example portion of a Fault Tree graphic. These gra
 
 The following figure shows Cyber Defense and Design Assurance Level properties being applied to the _Navigation_ AADL model component, and the MBAS Result tab which shows that the model succeeded in terms of satisfying the Acceptable Likelihood of Successful Attack.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Navigation.png)
+![](./images/Navigation.png)
 
 # 3 VERDICT Analysis for Behavioral Models (Release 9.0 does not have an updated user manual for Behavioral Analysis with CRV)
 
@@ -445,7 +445,7 @@ Now we show an example with commented out Cyber Defenses and DAL's, then run the
 
 The following figure shows the _Radio_ component from the Impl (implementation) section of the model. It is important to note that, based on the VERDICT Component Property definitions, the _Radio_ is inside the trusted boundary, but is receiving both data and control from untrusted sources. 
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Radio.png)
+![](./images/Radio.png)
 
 ### 4.2.2 Performing Architectural Analysis
 
@@ -457,11 +457,11 @@ The following diagram shows the _DeliveryDrone_ model selected on the left pane 
 
 The results of the analysis highlight the vulnerabilities in the _Radio_. You can also see that defenses have been applied to both the _Actuation_ and _Camera_ components. The figure shows that the Radio is vulnerable to a long list of CAPEC threats including 131, 25, 26, 607, 125, ..., and recommends NIST 800-53 defenses SC-6, SA 11-1, ... . At this point the System or Design Engineer using the tool would review the CAPEC (Vulnerability), NIST 800-53 (Defense Controls) and VERDICT Properties table to select the appropriate action and design assurance level. This tool allows the user to select defense properties to make the system more resilient in the architectural model, but it is up to the designers at the next level to make sure the properties are satisfied in the implementation. Mapping the properties to an assurance case is one approach to managing the information to ensure traceability and follow through.    
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Results.png)
+![](./images/MBAS_Results.png)
 
 The following figure shows all of the VERDICT Cyber Defense Properties and DAL's set that should resolve all of the feedback. The user may want to experiment with commenting out subsets of the property and DAL set to understand the relationship between CAPEC's, VERDICT Properties and NIST 800-53 Defense Controls. The figure also shows that the Mission, Cyber and Safety Requirements are all met.
 
-![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Updated_Radio.png)
+![](./images/Updated_Radio.png)
 
 
 # 4 Delivery Drone Example - Cont.
