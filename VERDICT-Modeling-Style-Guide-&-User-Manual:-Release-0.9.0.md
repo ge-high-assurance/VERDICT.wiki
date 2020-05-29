@@ -459,13 +459,10 @@ The results of the analysis highlight the vulnerabilities in the _Radio_. You ca
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Results.png)
 
-The following figure shows all of the VERDICT Cyber Defense Properties and DAL's set that should resolve all of the feedback. The user may want to experiment with commenting out subsets of the property and DAL set to understand the relationship between CAPEC's, VERDICT Properties and NIST 800-53 Defense Controls.
+The following figure shows all of the VERDICT Cyber Defense Properties and DAL's set that should resolve all of the feedback. The user may want to experiment with commenting out subsets of the property and DAL set to understand the relationship between CAPEC's, VERDICT Properties and NIST 800-53 Defense Controls. The figure also shows that the Mission, Cyber and Safety Requirements are all met.
 
 ![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Updated_Radio.png)
 
-The following figure shows the MBAS Results after the resiliency design improvements were made to the architectural model.
-
-![](./images/drone/MBAS_Step%205.png)
 
 # 4 Delivery Drone Example - Cont.
 
