@@ -6,7 +6,7 @@
 ## VERDICT Project 
 
 
-## Style Guide & User Manual for VERDICT Release 9.0
+## Style Guide & User Manual for VERDICT Release 0.9.0
 
 Contract # N6600118C4006
 
@@ -53,12 +53,12 @@ The GE team is working on TA 2, Design for Resiliency. The GE VERDICT tool has t
 The second major function in the GE TA 2 Design for Resiliency project is the Cyber-Resiliency Verifier (CRV). The CRV takes in formal cyber-resiliency properties/requirements, architecture, and behavioral models - performs a formal analysis using an improved version of the Kind2 model checker developed at the University of Iowa, then returns design proof evidence, localized design errors, suggested run time monitors, and test cases. 
 
 ## 1.4 New Capabilities since V20.0 released for the PI Meeting in February 2020
-The VERDICT 9.0 release includes the following new capabilities:
+The VERDICT 0.9.0 release includes the following new capabilities:
 1. Support for additional Component, Connector, Cyber Attack and Cyber Defense Properties
 2. Support for additional CAPEC threats and NIST-800-53 mitigations (see 2.2)
 3. Support for additional AADL language elements (see 1.5)
 
-This version of the Style Guide and User Manual was developed to support VRRDICT Release 9.0. The release includes an example Delivery Drone model. The tool is under active development so users should make sure they have the user manual and example model from Release 9.0 to ensure successful operation. 
+This version of the Style Guide and User Manual was developed to support VRRDICT Release 0.9.0. The release includes an example Delivery Drone model. The tool is under active development so users should make sure they have the user manual and example model from Release 0.9.0 to ensure successful operation. 
  
 ## 1.5 AADL Language Elements Supported
 
