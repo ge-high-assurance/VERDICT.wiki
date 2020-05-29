@@ -6,7 +6,7 @@
 ## VERDICT Project 
 
 
-## Style Guide & User Manual V1
+## Style Guide & User Manual for VERDICT Release 9.0
 
 Contract # N6600118C4006
 
