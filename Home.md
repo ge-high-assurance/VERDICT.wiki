@@ -1,3 +1,3 @@
 Welcome to the VERDICT wiki!
 
-Follow this link to our [latest Style Guide and User Manual](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Style-Guide-&-User-Manual:-Release-9.0)
+Follow this link to our [latest Style Guide and User Manual](https://github.com/ge-high-assurance/VERDICT/wiki/VERDICT-Modeling-Style-Guide-&-User-Manual:-Release-0.9.0)
