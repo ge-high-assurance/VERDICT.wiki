@@ -457,7 +457,7 @@ The following diagram shows the _DeliveryDrone_ model selected on the left pane 
 
 The results of the analysis highlight the vulnerabilities in the _Radio_. You can also see that defenses have been applied to both the _Actuation_ and _Camera_ components. The figure shows that the Radio is vulnerable to a long list of CAPEC threats including 131, 25, 26, 607, 125, ..., and recommends NIST 800-53 defenses SC-6, SA 11-1, ... . At this point the System or Design Engineer using the tool would review the CAPEC (Vulnerability), NIST 800-53 (Defense Controls) and VERDICT Properties table to select the appropriate action and design assurance level. This tool allows the user to select defense properties to make the system more resilient in the architectural model, but it is up to the designers at the next level to make sure the properties are satisfied in the implementation. Mapping the properties to an assurance case is one approach to managing the information to ensure traceability and follow through.    
 
-![](./images/drone/MBAS_Step%204.png)
+![](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAS_Results.png)
 
 The following figure shows all of the VERDICT Cyber Defense Properties and DAL's set that should resolve all of the feedback. The user may want to experiment with commenting out subsets of the property and DAL set to understand the relationship between CAPEC's, VERDICT Properties and NIST 800-53 Defense Controls.
 
