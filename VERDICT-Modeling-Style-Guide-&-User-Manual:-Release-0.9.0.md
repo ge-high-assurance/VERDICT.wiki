@@ -52,7 +52,7 @@ The GE team is working on TA 2, Design for Resiliency. The GE VERDICT tool has t
 ## 1.3 Cyber Resiliency Verifier (CRV)
 The second major function in the GE TA 2 Design for Resiliency project is the Cyber-Resiliency Verifier (CRV). The CRV takes in formal cyber-resiliency properties/requirements, architecture, and behavioral models - performs a formal analysis using an improved version of the Kind2 model checker developed at the University of Iowa, then returns design proof evidence, localized design errors, suggested run time monitors, and test cases. 
 
-## 1.4 New Capabilities since V20.0 released for the PI Meeting in February 2020
+## 1.4 New Capabilities in VERDICT Release 0.9.0
 The VERDICT 0.9.0 release includes the following new capabilities:
 1. Support for additional Component, Connector, Cyber Attack and Cyber Defense Properties
 2. Support for additional CAPEC threats and NIST-800-53 mitigations (see 2.2)
