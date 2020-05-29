@@ -688,63 +688,6 @@ A new analysis of the system confirm the applied fix is enough to rule out new N
 
 <p align="center"><img align="middle" src="./images/drone/CRV_All_Properties_Valid.png"/></p>
 
-# 5 Working with the Virtual Machine(VM)
-
-The VERDICT team provides a fully functioning version of the tool in a Virtual Machine (VM) format for ease of installation and setup for end users. For team members the VM (VERDICT.ova) file is available on the team share site. The file is large (~7.5 GB). We run the file in a Virtual Box application downloaded from [https://www.virtualbox.org/](https://www.virtualbox.org/). On a Windows system, the user should download and install the Virtual Box, then _import_ the .ova _appliance_. Once the VERDICT.ova file is in the Virtual Box, the user simply selects the _start_ arrow to run the VM.
-
-The following figure shows the VERDICT.ova file (appliance) loaded in the Virtual Box application. 
-
-![](./images/drone/VM%201.png)
-
-The following figure shows the desktop of the VM running in Virtual Box. The OSATE icon is on the lower left side of the desktop. Double click the OSATE icon to open the AADL environment and start working with VERDICT.
-
-![](./images/drone/VM%20Desktop.png)
-
-## 5.1 Moving models to and from the VM
-1. Move the mouse to the folder icon in your VirtualBox window’s tray.
-
-![](./images/drone/VM1.png)
-
-2. Click the right mouse button on the folder icon, then click on the Shared Folder Settings when it pops up.
-
-![](./images/drone/VM2.png)
-
-3. Click on the green folder+ icon to add a new shared folder.
-
-![](./images/drone/VM3.png)
-
-4. Enter the new folder’s location in the Folder Path.  Click the OK button.
-
-![](./images/drone/VM4.png)
-
-5. Click the OK button to save the new Shared Folder setting.
-
-![](./images/drone/VM5.png)
-
-6. Now the folder icon in the VirtualBox window’s tray will have a blue color and if you mouse over it, it will pop up the name of the shared folder that is available to the VM.
-
-![](./images/drone/VM6.png)
-
-7. You still need to do one more step before the VM can use the shared folder.  Open a terminal window and run the following command: sudo mount -t vboxsf VMShare /mnt. 
-
-![](./images/drone/VM7.png)
-
-8. Now you can copy files between /mnt and /home/ubuntu as necessary.  If you need to remove or change the shared folder later, run the following command: sudo umount /mnt.
-
-![](./images/drone/VM8.png)
-
-# 6 Summary and Conclusions
-
-The main capability improvements to VERDICT in the V19.1 release are: 
-*  Support for safety modeling, cutset and fault tree generation
-*  Support for significantly more CAPEC threats and NIST 800-53 defenses
-*  Support for hierarchical modeling of sub-components in AADL 
-
-This document provided a summary of the capability currently implemented in the VERDICT tool and demonstrated it on a delivery drone use case. The tool worked well in terms of identifying vulnerabilities in the community accepted CAPEC attack patterns, and suggested NIST 800-53 defensive design modifications to improve system resiliency. In the next major sprint, the team plans to add support for additional AADL language elements.
-
-<br>
-<br>
-
 # Appendix A: AADL/AGREE Modeling Tutorial
 
 This annex describes how to use [AADL](http://www.openaadl.org/) to model the architecture and behavior of a simple settable thermostat. The aim of this tutorial is to introduce through an example the main concepts of top-down component-based design in AADL, and to show the specific AADL modeling constructs supported by the VERDICT tool chain.
