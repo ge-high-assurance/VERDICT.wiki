@@ -57,6 +57,8 @@ The VERDICT 9.0 release includes the following new capabilities:
 1. Support for additional Component, Connector, Cyber Attack and Cyber Defense Properties
 2. Support for additional CAPEC threats and NIST-800-53 mitigations (see 2.2)
 3. Support for additional AADL language elements (see 1.5)
+
+This version of the Style Guide and User Manual was developed to support VRRDICT Release 9.0. The release includes an example Delivery Drone model. The tool is under active development so users should make sure they have the correct user manual and example model to ensure successful operation. 
  
 ## 1.5 AADL Language Elements Supported
 
@@ -352,7 +354,7 @@ The following figure shows Cyber Defense and Design Assurance Level properties b
 
 ![](./images/drone/MBAS%20Navigation%20Pass.png)
 
-# 3 VERDICT Analysis for Behavioral Models
+# 3 VERDICT Analysis for Behavioral Models (Release 9.0 does not have an updated user manual for Behavioral Analysis with CRV)
 
 After the architecture has been revised to be secure, we then consider cyber-resiliency properties of the system design. To achieve this, the CRV component of VERDICT  considers the system architecture (defined using AADL) together with a component-level specification of the system behavior formulated the AGREE language.
 
