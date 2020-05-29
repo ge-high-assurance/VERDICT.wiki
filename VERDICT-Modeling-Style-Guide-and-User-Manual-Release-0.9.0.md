@@ -34,7 +34,7 @@ Fareed Arif, University of Iowa
 ![](./images/Team%20Logo.png)
 </center>
 
-
+<p style="page-break-before: always">
 
 # 1 Tool Introduction
 This Wiki provides a technical description of the Verification Evidence and Resilient Design in Anticipation of Cybersecurity Threats (VERDICT) project which is part of the DARPA Cyber Assured Systems Engineering ([CASE](https://www.darpa.mil/program/cyber-assured-systems-engineering)) program. The VERDICT team is composed of researchers and engineers from General Electric Research (GRC), General Electric Aviation Systems (GEAS), and the University of Iowa (UI). The team is creating the VERDICT tool to generate Fault and Attack-Defense trees with quantified reliability and likelihood of successful attack metrics, prove behavioral models meet formal cyber properties, identify the need for and suggest placement of run time monitors, and generate cyber test cases. This Wiki is intended to help end users of the tool understand how to create models and run the tool. 
