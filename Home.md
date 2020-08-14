@@ -2,6 +2,8 @@
 
 ## DARPA: Cyber Assured Systems Engineering (CASE) - VERDICT Project 
 
+## Documentation to support Release 1.0.0
+
 Contract # N6600118C4006
 
 General Electric Research
