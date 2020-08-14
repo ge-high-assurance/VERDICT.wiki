@@ -45,19 +45,31 @@ Port and Connection properties are declared in the VERDICT_Properties.aadl file 
 ![](./images/drone/Ports%20and%20Connection%20Properties.png)
 
 ### Mandatory Properties
-Mandatory Properties are those that must be set for every system in order to enable VERDICT tools to perform analysis. No default values have been set for these properties.
+Mandatory Properties are those that must be set for every system in order to enable VERDICT tools to perform analysis. If no value is set, insecure default values are set for these properties.
 
-**canReceiveConfigUpdate** is a property used to determine whether the system is susceptible to attacks attempting to tamper with the configuration of a system. Apply this property if the configuration of software or hardware within the system can be updated outside of the original manufacturer's facility.
+**canReceiveConfigUpdate** is a property used to determine whether the system is susceptible to attacks attempting to tamper with the configuration of a system. Apply this property if the configuration of software or hardware within the system can be updated outside of the original manufacturer's facility. The line below shows the property being set to a default value of True and it applies to the list of aadl elements inside the parentheses.
+
+ canReceiveConfigUpdate: aadlboolean => True applies to (abstract, bus, device, system, process, processor, thread);
 
 **canReceiveSWUpdate** is a property used to determine whether the system is susceptible to attacks attempting to install malicious software updates. Apply this property if the software within the system can be updated outside of the original manufacturer's facility.
 
+canReceiveSWUpdate: aadlboolean => True applies to (abstract, bus, device, system, process, processor, thread);
+
 **componentType** is a property used to determine whether the system is subject to attacks targeting software, hardware, humans, or hybrid (software and hardware). For example, systems that represent software only will not be subject to CAPEC-440 Hardware Integrity Attack.
+
+componentType: enumeration (Software, Hardware, Human, SwHwHybrid, SwHumanHybrid, HwHumanHybrid, Hybrid) => Hybrid applies to (abstract, bus, device, system, process, processor, thread);
 
 If a system contains the property **hasSensitiveInfo** it will be considered for attacks resulting in loss of confidentiality.
 
+hasSensitiveInfo: aadlboolean => True applies to (abstract, bus, device, system, process, processor, thread);
+
 **insideTrustedBoundary** designates a system that will be analyzed for their potential to be attacked. Also, systems where insideTrustedBoundary=TRUE will not be considered the initial source of attacks.
 
+insideTrustedBoundary: aadlboolean => False applies to (abstract, bus, device, system, process, processor, thread);
+
 **pedigree** is a property used to infer the level of trust in a system. A "COTS" component will be untrusted and considered a potential source of attacks, whereas "Sourced" and "InternallyDeveloped" components will be trusted. Both of these can be explicitly overridden by the insideTrustedBoundary property.
+
+pedigree: enumeration (InternallyDeveloped, COTS, Sourced) => COTS applies to (abstract, bus, device, system, process, processor, thread);
 
 ### Port Properties
 The only port property is **probe**, and it signifies to CRV that the port is not part of the original architecture, but it is included just for the convenience of CRV's reasoning. When a system is modeled hierarchically, a probe port allows CRV to peek inside a component's behavior without needing to expose the behavior completely at a higher level.
