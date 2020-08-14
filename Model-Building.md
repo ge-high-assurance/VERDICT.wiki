@@ -9,17 +9,21 @@ bus type
 
 system/abstract/device/process/thread implementation
 > subcomponents
+
 > connections
 > > unidirectional
+
 > > bidirectional
 
 port
 > in/out/in out
+
 > data/event
 
 property set
 > property
 > > with default value
+
 > > Boolean/string/integer/enumerated type
 
 property definition
