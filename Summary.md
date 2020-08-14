@@ -4,30 +4,30 @@
 
 Bugs in deployed systems are hard to eliminate. Therefore, considering resiliency during the design phase of the system development can save future costs associated with debugging. Also, accounting for resiliency at the design level can help in designing stable systems. Specifically, by analyzing the system design for cyber resiliency, one can develop reliable system architectures, where the system has the ability to degrade gracefully even when exposed to cyber-attacks.
 
-![needforResiliency](.images/Summary_Workflow/needforResiliency.png)
+![needforResiliency](./images/Summary_Workflow/needforResiliency.png)
 
 System Design V model includes the various phases of system development lifecycle. The VERDICT project focuses on the initial design phases of the System Design V model.
 
-![sysDesignV](.images/Summary_Workflow/systemDesignV.png)
+![sysDesignV](./images/Summary_Workflow/systemDesignV.png)
 
 The system designer is an integral part of the system design process. Our goal is to enhance the capabilities of the system designer. Specifically, the VERDICT tool can aid the system designer in making efficient and informed design choices, by accounting for resiliency while achieving essential system goals and capabilities. The VERDICT tool has two capabilities namely 1. Model-based Architecture Analysis and Synthesis (MBAAS) and 2. Cyber-Resiliency Verifier (CRV).
 
-![verdictToolAndTheSysDesigner](.images/Summary_Workflow/verdictToolAndTheSysDesigner.png)
+![verdictToolAndTheSysDesigner](./images/Summary_Workflow/verdictToolAndTheSysDesigner.png)
 
 The MBAAS capability of the VERDICT tool helps the designer to analyze the system architecture by focusing on the safety and cyber properties of the system, its subcomponents and connections. The CRV capability of the VERDICT tool helps the designer to analyze the system architecture by focusing on the safety properties, cyber properties and behavioral properties of the system, its subcomponents and connections.
 
-![MBASS_CRV_inSysDesignV.png](.images/Summary_Workflow/MBASS_CRV_inSysDesignV.png)
+![MBASS_CRV_inSysDesignV.png](./images/Summary_Workflow/MBASS_CRV_inSysDesignV.png)
 
 
 ## VERDICT Program
 
 The figure below highlights the capabilities that we have now that did not exist when the program began.
 
-![beforeNow](.images/Summary_Workflow/beforeNow.png)
+![beforeNow](./images/Summary_Workflow/beforeNow.png)
 
 Figure below shows an overview of the VERDICT program along with a figure that highlights the intended interactions of the various teams performing research in each of the technical areas (TA’s). The toolchain is designed to enable System Engineers to analyze security along with other desired properties (e.g., safety, performance, cost, weight) at design time.
 
-![verdicttoolchain](.images/Summary_Workflow/verdicttoolchain.png)
+![verdicttoolchain](./images/Summary_Workflow/verdicttoolchain.png)
 
 The program has seven Technical Areas (TA). TA 6 are the System Providers. They provide the systems to analyze including requirements, models, and code. TA 5 are the Systems Integrators. They facilitate integration of all the tools into a toolchain. TA 4 is focused on Explainable Formal Methods. They are developing technology and tools that enables system engineers to benefit from formal methods technology without being formal methods experts. TA 3 supports Legacy Components such as binary and source code. TA 3 is working on tools that will extract models and properties from legacy code, so that it may be understood more clearly and reused. TA 2 is Design for Resiliency. The TA 2 performers are developing design tools to model, analyze and verify improvements in cyber-resiliency properties. The TA 1 performers are generating cyber-resiliency properties from the content provided to them by the TA 6 system providers. 
 The GE team is working on TA 2, Design for Resiliency. Table below shows the CASE program Technical Areas and describes our interaction expectations as a TA2 performer. 
