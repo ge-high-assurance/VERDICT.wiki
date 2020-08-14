@@ -1,12 +1,12 @@
 # Welcome to the VERDICT wiki!
 
-## Introduction
+## Summary
 
 ## Workflow
 
 ## Model Building
 
-## Illustrative Example
+## Introduction of Illustrative Example
 
 ## Model Based Architecture Analysis & Synthesis
 
