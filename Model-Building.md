@@ -60,7 +60,7 @@ If a system contains the property **hasSensitiveInfo** it will be considered for
 **pedigree** is a property used to infer the level of trust in a system. A "COTS" component will be untrusted and considered a potential source of attacks, whereas "Sourced" and "InternallyDeveloped" components will be trusted. Both of these can be explicitly overridden by the insideTrustedBoundary property.
 
 ### Port Properties
-The only port property is probe, and it signifies to CRV that the port is not part of the original architecture, but it is included just for the convenience of CRV's reasoning. When a system is modeled hierarchically, a probe port allows CRV to peek inside a component's behavior without needing to expose the behavior completely at a higher level.
+The only port property is **probe**, and it signifies to CRV that the port is not part of the original architecture, but it is included just for the convenience of CRV's reasoning. When a system is modeled hierarchically, a probe port allows CRV to peek inside a component's behavior without needing to expose the behavior completely at a higher level.
 
 ### Connection Properties
 Connections Properties are those that apply to connections but are optional for performing analysis. If not applied, VERDICT tools will default to the conservative values as defined.
@@ -78,15 +78,18 @@ If **adversariallyTestedForTrojanOrLogicBomb** property of a component is assign
 Each cyber defense represents one or more NIST 800-53r4 controls that has been applied to the system and the relative level of rigor that is used to develop the implementation of that control. If the system does not have the property or the value is '0', it is assumed that this defense has not been applied. More information on NIST 800-53 controls can be found at: https://csrc.nist.gov/publications/detail/sp/800-53/rev-4/final.
 
 **encryptedTransmission**
+
 •	SC-8 Transmission Confidentiality and Integrity
 SC-8 generally covers protection of the confidentiality of communications between two components, which can include encryption of the data payload, protection of the header or protocol fields, and confidentiality of data just prior to sending and just after receipt.
 
 **deviceAuthentication**
+
 •	IA-3 Device Identification and Authentication
 •	IA-3 (1) Cryptographic Bidirectional Authentication
 IA-3 specifies general verification of the identity of other connected systems, while enhancement IA-3 (1) establishes requirements for mutual verification of identity through cryptographic algorithms.
 
 **sessionAuthenticity**
+
 •	SC-23 Session Authenticity
 SC-23 specifies technical means to maintain the authenticity of communications after establishing initial identity. Mitigations focus on unique randomly generated session identifiers.
 
@@ -94,32 +97,43 @@ SC-23 specifies technical means to maintain the authenticity of communications a
 Each cyber defense represents one or more NIST 800-53r4 controls that has been applied to the system and the relative level of rigor that is used to develop the implementation of that control. If the system does not have the property or the value is '0', it is assumed that this defense has not been applied. More information on NIST 800-53 controls can be found at: https://csrc.nist.gov/publications/detail/sp/800-53/rev-4/final.
 
 **antiJamming**
+
 •	SC-40 Wireless Link Protection
 •	SC-40 (1) Electromagnetic Interference
 SC-40 specifies general protections for wireless links by directing protection on signal parameters, while SC-40 (1) specifies more specific techniques, such as cryptographic frequency hopping to prevent the adversary from jamming communications.
 
 **auditMessageResponses**
+
 •	SI-11 Error Handling
 SI-11 ensures that error messages are designed to provide only the minimal information necessary for informed authorized users to take the appropriate corrective actions and exclude any additional information that would reveal more about the systems to potential attackers.
-dosProtection
+
+**dosProtection**
+
 •	SC-5 Denial of Service Protection
 •	SC-5 (2) Excess Capacity/Bandwidth/Redundancy
 SC-5 specifies general denial of service protections, including packet filtering and increased capacities to withstand attacks. Enhancement SC-5 (2) describes more specific solutions to manage capacities, which include usage priorities, quotas, and partitioning.
 
 **encryptedStorage**
+
 •	SC-28 Protection of Information at Rest
 SC-28 specifies means to protect sensitive information stored within the system, which can include encryption of stored data or stored configuration files.
-failSafe
+
+**failSafe**
+
 •	SI-17 Fail-Safe Procedures
 SI-17 specifies the implementation of logic within the system to follow a known procedure during attacks that result in sustained communication interruptions. Fail-Safe procedures can include shutdown process, alerts, or predefined operational paths to follow.
 heterogeneity
 •	SC-29 Heterogeneity
 SC-29 promotes the use of a diverse set of technologies to defend against common mode failures, which prevent the same attack from successfully defeating two systems intended to be independent.
-inputValidation
+
+**inputValidation**
+
 •	SI-10 Information Input Validation
 •	SI-10 (5) Restrict Inputs to Trusted Sources and Approved Formats
 SI-10 specifies checking of the validity of incoming communications. Validity checks can be performed based on a whitelisted character set, packet length, numerical ranges, or a list of acceptable values, as well as many other factors. Enhancement SI-10 (5) focuses on enforcing only known trusted sources and valid message formats.
-logging
+
+**logging**
+
 •	AU-12 Audit Generation
 •	AU-12 (1) System-Wide/Time-Correlated Audit Trails
 •	AU-12 (3) Changes by Authorized Individuals
@@ -128,30 +142,37 @@ logging
 AU-12 with enhancements (1) and (3) focuses on the implementation of auditable records that are time-synced across the broader system to aid in forensic activities and available only to authorized users. AU-9 with enhancement (3) ensures audit records are protected from tampering or deletion via signed hash functions or asymmetric encryption.
 
 **memoryProtection**
+
 •	SI-16 Memory Protection
 SI-16 describes protections from unauthorized code execution, including non-executable regions of memory and address space layout randomization.
 
 **physicalAccessControl**
+
 •	PE-3 Physical Access Control
 PE-3 is an operational control that describes elements of a program to physically secure a facility or site that containing a sensitive system. This includes verifying an individual's identity and authorization, logging physical accesses, escorting visitors, taking inventory of devices, and installing/maintaining physical access devices (e.g. locks, key readers, etc.).
 
 **remoteAttestation**
+
 •	IA-3 (4) Device Attestation
 Enhancement IS-3 (4) describes means for one system to assure to another system the authenticity of its configuration and operating state. This is often paired with secure boot, secure update, and other run-time mechanisms to maintain trusted authenticity and identity between interdependent systems.
 
 **removeIdentifyingInformation**
+
 •	SI-15 Information Output Filtering
 SI-15 requires validation of the output of the system to ensure that appropriate outputs are being sent given the context of the request. Mitigations satisfying this control could be to block unnecessary data or alert on anomalous behavior.
 
 **resourceAvailability**
+
 •	SC-6 Resource Availability
 SC-6 describes protections preventing an attacker from consuming the resources of a system, including prioritization or quotas.
 
 **resourceIsolation**
+
 •	SC-4 Information in Shared Resources
 SC-4 provides general protection mechanisms to prevent sensitive information from being leaked through shared registers, memory, or hard disk space.
 
 **secureBoot**
+
 •	SI-7 (1) Integrity Checks
 •	SI-7 (5) Automated Response to Integrity Violations
 •	SI-7 (6) Cryptographic Protection
@@ -160,28 +181,34 @@ SC-4 provides general protection mechanisms to prevent sensitive information fro
 SI-7 Enhancement (1) specifies integrity checks of software, firmware, and information on a system. Enhancement SI-7 (5) defines the response to detected violations of these checks. Enhancement SI-7 (6) specifies cryptographic algorithms should be used to perform these checks. Enhancement SI-7 (9) specifies the checks be performed on the boot process to ensures the system is operating correctly prior to execution. Enhancement SI-7 (15) specifies the checks be performed on all new software prior to installation and execution to ensure no malicious code is injected.
 
 **staticCodeAnalysis**
+
 •	SA-11 (1) Static Code Analysis
 Enhancement SA-11 (1) is an organizational control specifying the use of software tools to look for common source code patterns that can be exploited by known attacks.
 
 **strongCryptoAlgorithms**
+
 •	SC-13 Cryptographic Protection
 SC-13 is an enhancement to controls specifying the use of cryptographic algorithms. Application of this control ensures only approved algorithms are used and their implementation is sufficient to protect against known attacks.
 
 **supplyChainSecurity**
+
 •	SA-12 Supply Chain Protection
 SA-12 is an organizational control listing best practices for acquiring services, systems, components securely. These best practices include supplier reviews, operational security, component validation, and component identification and traceability.
 
 **systemAccessControl**
+
 •	PE-3 Physical Access Control
 •	PE-3 (1) Information System Access Control
 PE-3 is an operational control that describes elements of a program to physically secure a facility or site that containing a sensitive system. This includes verifying an individual's identity and authorization, logging physical accesses, escorting visitors, taking inventory of devices, and installing/maintaining physical access devices (e.g. locks, key readers, etc.). PE-3 corresponds to the ”physicalAccessControl” defense.
 Enhancement PE-3 (1) improves the protection PE-3 as applied by the "physicalAccessControl" defense by additionally restricting physical access to each critical system beyond those applied to a site or facility, such that only authentic and authorized individuals for that system can gain physical access.
 
 **tamperProtection**
+
 •	SA-18 (1) [Tamper Resistance and Detection] Multiple Phases of SDLC
 Enhancement SA-18 (1) describes multiple technical countermeasures to prevent reverse engineering or tampering with a component. These countermeasures can include obfuscation, self-checking, and customization.
 
 **zeroize**
+
 •	MP-6 (8) Remote Purging / Wiping of Information
 Enhancement MP-6 (8) specifies the purging or wiping of sensitive information either from a remote command or following some logic within the device to prevent unauthorized individuals from extracting that information.
 
