@@ -6,9 +6,6 @@
 
 ## VERDICT Project 
 
-
-## Style Guide & User Manual V2
-
 Contract # N6600118C4006
 
 General Electric Research
