@@ -2,25 +2,23 @@
 # VERDICT Analysis for Architectural Models
 The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The current version of VERDICT is delivered with OSATE 2.7.0. This document provides an introduction to creating an AADL model for analysis with VERDICT. The VERDICT tool currently supports the following AADL language elements.
 
-•	system/abstract/device/process/thread type
-o	feature: ports, provides/requires data access
-•	bus type
-•	system/abstract/device/process/thread implementation
-o	subcomponents
-o	connections
-	unidirectional
-	bidirectional
-•	port
-o	in/out/in out
-o	data/event
-•	property set
-o	property
-	with default value
-	Boolean/string/integer/enumerated type
-•	property definition
-o	actual connection bindings for bus
-
-
+system/abstract/device/process/thread type
+> feature: ports, provides/requires data access
+bus type
+system/abstract/device/process/thread implementation
+> subcomponents
+> connections
+> > unidirectional
+> > bidirectional
+port
+> in/out/in out
+> data/event
+property set
+> property
+> > with default value
+> > Boolean/string/integer/enumerated type
+property definition
+> actual connection bindings for bus
 
 ## Creating an AADL Model for VERDICT
 
