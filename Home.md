@@ -37,7 +37,7 @@ Fareed Arif, University of Iowa
 
 ## Workflow
 
-## Model Building
+## 
 
 ## Introduction of Illustrative Example
 
