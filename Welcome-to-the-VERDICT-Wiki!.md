@@ -1,9 +1,6 @@
 <center>
 
-## DARPA: Cyber Assured Systems Engineering (CASE)
-
-
-## VERDICT Project 
+## DARPA: Cyber Assured Systems Engineering (CASE) - VERDICT Project 
 
 Contract # N6600118C4006
 
