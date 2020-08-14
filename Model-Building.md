@@ -1,35 +1,4 @@
-## 1.1 Overview
-The Overall DARPA CASE Toolchain shown below is designed to enable System Engineers to analyze security along with other desired properties (e.g., safety, performance, cost, weight) at design time. 
 
-![Figure 1: DARPA CASE Program](./images/drone/CASE-Program-Diagram.png)
- 
-The program has seven Technical Areas (TA). TA 6 are the System Providers. They provide the systems to analyze including requirements, models, and code. TA 5 are the System Integrators. They facilitate integration of all the tools into a tool-chain. TA 4 is focused on Explainable Formal Methods. They are developing technology and tools that enables system engineers to benefit from formal methods technology without being formal methods experts.  TA 3 supports Legacy Components such as binary and source code. TA 3 is working on tools that will extract models and properties from legacy code, so that it may be understood more clearly and reused. TA 2 is Design for Resiliency. The TA 2 performers are developing design tools to model, analyze and verify improvements in cyber-resiliency properties. The TA 1 performers are generating cyber-resiliency properties from the content provided to them by the TA 6 system providers.
-
-## 1.2 Model Based Architecture Analysis & Synthesis (MBAAS)
-The GE team is working on TA 2, Design for Resiliency. The GE VERDICT tool has two major functions. The first is the Model Based Architecture Synthesis (MBAS). The MBAS tool, takes in architecture models, mission, safety and cyber-resiliency requirements, then generates fault and attack-defense trees with resiliency metrics. The MBAS tool uses the fault and attack-defense tree information along with cybersecurity requirements and constraints as inputs to a synthesis function that in Phase 2 of the program will generate an architecture that meets predefined resiliency design constraints. The MBAS tool is built as an extension to a Fault Tree modeling and synthesis tool named [SOTERIA](https://github.com/ge-high-assurance/SOTERIA) that was developed previously for NASA. The MBAS tool enables the system engineer to model components, then synthesize architectures that meet both safety (based on fault tree analysis) and security (based on attack-defense tree analysis) design goals.   
- 
-## 1.3 Cyber Resiliency Verifier (CRV)
-The second major function in the GE TA 2 Design for Resiliency project is the Cyber-Resiliency Verifier (CRV). The CRV takes in formal cyber-resiliency properties/requirements, architecture, and behavioral models - performs a formal analysis using an improved version of the Kind2 model checker developed at the University of Iowa, then returns design proof evidence, localized design errors, suggested run time monitors, and test cases. 
-
-## 1.4 New Capabilities since V19.0 released for the PI Meeting in August 2019
-The VERDICT 19.1 release includes the following new capabilities:
-1. Support for additional Component, Connector, Cyber Attack and Cyber Defense Properties
-2. Support for additional CAPEC threats and NIST-800-53 mitigations
-3. Support for hierarchical AADL models
- 
-## 1.5 New Capability targeted for February PI Meeting
-The VERDICT 20.0 release planned for the PI Meeting in February 2020 intends to include the following new capabilities:
-1. Support for additional AADL language elements
-2. Update on integration of translator with the UTRC TA 4 team
-
-## 1.6 AADL Language Elements Supported
-At the time of the 2019 Tool Assessment #3 VERDICT 19.1 Release, the VERDICT tool supported a subset of the AADL language which is shown in the following list.
-
-* system
-* in data port
-* out data port 
-* subcomponents
- 
 # 2 VERDICT Analysis for Architectural Models
 The VERDICT tool is implemented as a plug-in to the [OSATE](https://osate.org/) (Open Source AADL Tool Environment). The Tool Assessment #3 version of VERDICT is delivered with OSATE 2.6.0. This document provides an introduction to creating an AADL model for analysis with VERDICT.
 
