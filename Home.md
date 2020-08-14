@@ -7,13 +7,13 @@
 ## VERDICT Project 
 
 
-## Style Guide & User Manual V1
+## Style Guide & User Manual V2
 
 Contract # N6600118C4006
 
 General Electric Research
 
-December 11, 2019 
+August 14, 2020 
 
 Prepared by
 
