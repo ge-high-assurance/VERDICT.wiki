@@ -265,10 +265,10 @@ The following figure shows the template for defining Mission Requirements in the
 
 ![](./images/drone/Annex%20Mission%20Requirements.png)
 
-### Security Relations & Requirements
+### Cyber Relations & Requirements
 
-The following figure shows the template for defining Cyber Relations in the VERDICT annex. Cyber Relations are used to map component vulnerability of inputs to outputs. For example, the figure below shows that the Availability of out1 is impacted by the the Availability of in1 or in2.  
-
+The following figure shows the template for defining Cyber Relations in the VERDICT annex. Cyber Relations are used to map component vulnerability of inputs to outputs. For example, the figure below shows that the Availability of out1 is impacted by the the Availability of in1 or in2. 
+ 
 ![](./images/drone/Annex%20Cyber%20Relation.png)
 
 VERDICT requires the user to declare the Cyber Relations for each of the components in the AADL model. Cyber Relations represent the relationship of the input and output signals of a component. Cyber Relations are defined in the declaration section of the AADL model using the verdict annex. The figure below shows the the Cyber Relations for a Radio component. 
@@ -276,7 +276,15 @@ The comm_out integrity is impacted by the plan_in integrity, etc.
 
 ![Cyber Relations](./images/drone/Cyber%20Relations.PNG)
 
-The following figure shows the template for defining Cyber Requirements in the VERDICT annex. Cyber Requirements must only be declared at the top most system level of the AADL project. It's a good practice to enter a message of the form "The <Confidentiality,Integrity,Availability> of the _subject variable_ shall be <None, Minor, Major, Hazardous or Catastrophic> in the "description" field. For example - The **Integrity** of the estimated position signal input to the Navigator shall be **Hazardous**.  
+The following figure shows the template for defining Cyber Requirements in the VERDICT annex. Cyber Requirements must only be declared at the top most system level of the AADL project. It's a good practice to enter a message of the form "The <Confidentiality,Integrity,Availability> of the _subject variable_ shall be <None, Minor, Major, Hazardous or Catastrophic> in the "description" field. For example - The **Integrity** of the estimated position signal input to the Navigator shall be **Hazardous**. 
+
+The following list shows the Acceptable Likelihood of Successful Attack value for each of the severity levels:
+•	Catastrophic = 1e-9
+•	Hazardous = 1e-7
+•	Major = 1e-5
+•	Minor = 1e-3
+•	None = 0
+
 
 ![](./images/drone/Annex%20Cyber%20Requirement.png)
 
