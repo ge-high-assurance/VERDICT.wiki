@@ -19,6 +19,7 @@ John Interrante, GE Research
 Baoluo (Paul) Meng, GE Research
 Abha Moitra, GE Research
 Kit Siu, GE Research
+Vidhya Tekken Valapil, GE Research
 
 Daniel Prince, GE Aviation Systems
 
