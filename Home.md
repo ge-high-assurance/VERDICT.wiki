@@ -32,7 +32,7 @@ Fareed Arif, University of Iowa
 </center>
 
 
-## Summary
+## [Summary](https://github.com/ge-high-assurance/VERDICT/wiki/Summary)
 
 ## Workflow
 
