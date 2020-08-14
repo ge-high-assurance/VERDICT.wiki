@@ -40,6 +40,6 @@ Fareed Arif, University of Iowa
 
 ## Model Based Architecture Analysis & Synthesis 
 
-## Cyber Resiliency Versifier
+## Cyber Resiliency Verifier
 
 ## [Appendix A: AADL Modeling Tutorial](https://github.com/ge-high-assurance/VERDICT/wiki/Appendix-A--AADL-Modeling-Tutorial)
