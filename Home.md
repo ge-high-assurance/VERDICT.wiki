@@ -37,7 +37,7 @@ Fareed Arif, University of Iowa
 
 ## Workflow
 
-## 
+## [Model Building](https://github.com/ge-high-assurance/VERDICT/wiki/Model-Building)
 
 ## Introduction of Illustrative Example
 
