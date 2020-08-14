@@ -261,7 +261,7 @@ Mission, Cyber & Safety Requirements, Cyber & Safety Relations, and Error Events
 
 ### Mission Requirements
 
-The following figure shows the template for defining Mission Requirements in the VERDICT annex.
+All of the VERDICT architectural calculations roll up to Mission Requirements. Multiple Cyber and Safety Requirements can be associated with a Mission Requirement. VERDICT performs an analysis to determine if Mission Requirements are satisfied based on the Cyber and Safety Requirements that have been associated with the mission. If all the Cyber and Safety requirements associated with a mission satisfy their threshold, then the architecture is acceptable to meet the defined missions. The following figure shows the template for defining Mission Requirements in the VERDICT annex. 
 
 ![](./images/drone/Annex%20Mission%20Requirements.png)
 
