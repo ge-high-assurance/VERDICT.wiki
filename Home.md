@@ -38,7 +38,7 @@ Fareed Arif, University of Iowa
 
 ## Introduction of Illustrative Example
 
-## Model Based Architecture Analysis & Synthesis
+## Model Based Architecture Analysis & Synthesis [Appendix A: AADL Modeling Tutorial](https://github.com/ge-high-assurance/VERDICT/wiki/Appendix-A--AADL-Modeling-Tutorial)
 
 ## Cyber Resiliency Versifier
 
