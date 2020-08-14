@@ -1,4 +1,4 @@
-# Welcome to the VERDICT wiki!
+[Appendix A: AADL Modeling Tutorial](https://github.com/ge-high-assurance/VERDICT/wiki/Appendix-A:-AADL-Modeling-Tutorial)# Welcome to the VERDICT wiki!
 <center>
 
 ## DARPA: Cyber Assured Systems Engineering (CASE)
