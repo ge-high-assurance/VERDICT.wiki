@@ -1,7 +1,5 @@
 # Welcome to the VERDICT wiki!
 
-## Executive Summary
-
 ## Introduction
 
 ## Workflow
