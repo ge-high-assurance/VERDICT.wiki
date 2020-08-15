@@ -34,7 +34,7 @@ Fareed Arif, University of Iowa
 
 ## [Summary](https://github.com/ge-high-assurance/VERDICT/wiki/Summary)
 
-## Workflow
+## [Workflow](https://github.com/ge-high-assurance/VERDICT/wiki/Workflow)
 
 ## [Model Building](https://github.com/ge-high-assurance/VERDICT/wiki/Model-Building)
 
