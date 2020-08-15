@@ -8,8 +8,6 @@ Based on the typical workflow shown in the figure below, the VERDICT user will c
 
 ![verdict_updated_workflow](./images/Summary_Workflow/verdict_updated_workflow.PNG)
 
-![droneInpOutp](./images/Summary_Workflow/droneInpOutp.png)
-
 The VERDICT Model Based Architecture Analysis and Synthesis (MBAAS) back-end tool will analyze the architecture to identify cyber vulnerabilities and recommend defenses. Specifically, for the MBAAS capability of the VERDICT tool, the designer will have to identify and specify the cyber requirements of the system. The cyber requirements of the system are defined in terms “Confidentiality, Integrity and Availability” of inputs or outputs of the system. 
 
 ![CyberReqCorrToGoals](./images/Summary_Workflow/CyberReqCorrToGoals.png)
