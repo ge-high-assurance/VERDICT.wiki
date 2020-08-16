@@ -49,8 +49,6 @@ At the point, the user can manually update the Cyber Defenses in the AADL Model.
 
 As an alternative to the manual analysis iteration loop, VERDICT also provides an automated Synthesis capability. The Synthesis feature allows the user to select a cost model for each of the defenses, then automatically generate a solution that satisfies all of the resiliency constraints with the minimum cost. The following figure shows the pull down menu used to configure and run VERDICT Synthesis. Select "Use Implemented Defenses" if you want to tool to consider the defenses already captured in the model.
 
-<a href="url"><img src="./images/MBAS_Config.png" align="left" height="48" width="48" ></a>
-
 ![Synthesis_Configuration](./images/MBAS_Config.png)
 
 The following figure shows the results from Synthesis. The tool recommends adding tamper protection to 4 components and increasing the memory defense on the radio from design assurance level 5 to 7.
