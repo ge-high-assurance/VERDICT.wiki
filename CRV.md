@@ -278,3 +278,5 @@ user can consider multiple possibilities to address the root cause of the attack
 A new analysis of the system confirm the applied fix is enough to rule out new Network Injection attacks:
 
 <p align="center"><img align="middle" src="./images/drone/CRV_All_Properties_Valid.png"/></p>
+
+[Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
