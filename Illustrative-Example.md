@@ -63,3 +63,6 @@ VERDICT provides feedback to the designer in the console, by generated fault and
 ** Step 6:** Run CRV
 
 ...
+
+[Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
+
