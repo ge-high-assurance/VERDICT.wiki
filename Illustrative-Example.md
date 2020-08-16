@@ -27,3 +27,39 @@ Next, define the Mission, Cyber and Safety Requirements at the system level usin
 **Step 4:** Capture Cyber and Safety Relations at component level.
 
 ![Delivery_Drone_Cyber_Saftey_Relations](./images/Delivery_Drone_Cyber_Saftey_Relations.png)
+
+**Step 5:** Run VERDICT MBAA.
+
+![Run_MBAA](./images/Run_MBAA.png)
+
+Feedback on each mission, cyber and safety requirement – localized to components is returned. 
+
+![MBAA_Results_1](./images/MBAA_Results_1.png)
+
+Right click on a failed requirement to view failure paths.
+
+![MBAA_Results_2](./images/MBAA_Results_2.png)
+
+List of failure paths are displayed.
+
+![MBAA_Results_3](./images/MBAA_Results_3.png)
+
+At the point, the user can manually update the Cyber Defenses in the AADL Model. Once the defenses have been implemented, update the AADL model accordingly and rerun MBAA. 
+
+![MBAA_Results_4](./images/MBAA_Results_4.png)
+
+As an alternaltive to the manual analysis iteration loop, VERDICT also provides an automated Synthesis capability. The Synthesis feature allows the user to select a cost model for each of the defeneses, then automatically generate a solution that satifies all of the resiliency constraints with the minium cost. The following figure shows the pull down menu used to configure and run VEDICT Synthesis. Select "Use Implemented Defenses" if you want to tool to consider the defenses already captured in the model.
+
+![Synthesis_Configuration](./images/MBAS_Config.png)
+
+The following figure shows the results from Synthesis. The tool recomends adding tamper protection to 4 components and increasing the memory defense on the radio from design assurance level 5 to 7.
+
+![Synthesis_Results](./images/MBAS_Synthesis_Results.png)
+
+VERDICT provides feedabck to the designer in the console, by generated fault and attack-defense trees, and it also generate assurance case fragments. The following figure shows example results from running the  "Create GSN Assurance Case Fragments" function. The GSN output is also saved in xml format.
+
+![GSN_Results](./images/GSN_Output.png)
+
+** Step 6:** Run CRV
+
+...
