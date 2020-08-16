@@ -11,9 +11,9 @@ system/abstract/device/process/thread implementation
 * subcomponents
 
 * connections
-> > unidirectional
+1. unidirectional
 
-> > bidirectional
+2. bidirectional
 
 port
 * in/out/in out
@@ -22,9 +22,9 @@ port
 
 property set
 * property
-> > with default value
+1. with default value
 
-> > Boolean/string/integer/enumerated type
+2. Boolean/string/integer/enumerated type
 
 property definition
 * actual connection bindings for bus
