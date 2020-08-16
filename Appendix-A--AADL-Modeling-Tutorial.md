@@ -112,3 +112,5 @@ Additional operators, temporal or not, can be defined by the user by providing `
 ## Full AADL Model
 
 The final AADL model for the Thermostat Controller is available [here](https://github.com/ge-high-assurance/VERDICT/blob/master/models/Thermostat/Thermostat.aadl). You can comment out the assumption `"Up/Down button signals are mutually exclusive"` (by prepending it with `--`) to verify the failure of the two `setpoint` properties mentioned earlier. 
+
+[Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
