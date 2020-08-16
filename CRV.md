@@ -1,4 +1,4 @@
-# VERDICT Analysis for Behavioral Models
+# Cyber Resiliency Verifier
 
 After the architecture has been revised to be secure, we then consider cyber-resiliency properties of the system design. To achieve this, the CRV component of VERDICT  considers the system architecture (defined using AADL) together with a component-level specification of the system behavior formulated the AGREE language.
 
