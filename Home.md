@@ -38,7 +38,7 @@ Fareed Arif, University of Iowa
 
 ## [Model Building](https://github.com/ge-high-assurance/VERDICT/wiki/Model-Building)
 
-## [Introduction of Illustrative Example] (https://github.com/ge-high-assurance/VERDICT/wiki/Illustrative-Example)
+## [Introduction of Illustrative Example](https://github.com/ge-high-assurance/VERDICT/wiki/Illustrative-Example)
 
 ## Model Based Architecture Analysis & Synthesis 
 
