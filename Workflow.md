@@ -20,3 +20,5 @@ Once the architectural analysis is complete, VERDICT supports refinement of the 
 ![inpAndFeedbackCRV](./images/Summary_Workflow/inpAndFeedbackCRV.png)
 
 The CRV capability provides an additional depth of analysis of a model that includes behavioral details of the architectural component models which help to identify design mistakes earlier in the development process. Once the CRV analysis is complete, the developer can create a detailed implementation. MBAAS and CRV work hand in hand to analyze the system design for resiliency. MBAAS analyzes the system design for resiliency using minimal information. Whereas CRV captures behavioral information, therefore it can be used to validate requirements that need such detailed behavioral information for their analysis. 
+
+[Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
