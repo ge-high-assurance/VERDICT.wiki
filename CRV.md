@@ -22,7 +22,7 @@ Like MBAS, CRV also takes into account non-functional properties of the system f
 
 <p align="center"><img align="middle" src="./images/drone/CRV_Properties.png"/></p>
 
-## 3.4 Settings for Behavioral Analysis
+## Settings for Behavioral Analysis
 
 The behavioral analysis depends on a set of configurable options. They can be accessed from the `Cyber Resiliency Verifier (CRV)` menu in OSATE:
 
