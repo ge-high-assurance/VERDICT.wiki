@@ -1,3 +1,5 @@
+This wiki provides an overview of the VERDICT tool and highlights from an illustrative example use case. For a more detailed report please contact the developers.
+
 
 ## Motivation
 
