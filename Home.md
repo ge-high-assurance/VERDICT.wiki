@@ -40,7 +40,7 @@ Fareed Arif, University of Iowa
 
 ## [Introduction of Illustrative Example](https://github.com/ge-high-assurance/VERDICT/wiki/Illustrative-Example)
 
-## Model Based Architecture Analysis & Synthesis 
+## [Model Based Architecture Analysis & Synthesis] (https://github.com/ge-high-assurance/VERDICT/wiki/MBAAS) 
 
 ## Cyber Resiliency Verifier
 
