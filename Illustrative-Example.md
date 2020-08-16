@@ -55,7 +55,7 @@ The following figure shows the results from Synthesis. The tool recommends addin
 
 ![Synthesis_Results](./images/MBAS_Synthesis_Results.png)
 
-VERDICT provides feedback to the designer in the console, by generated fault and attack-defense trees, and it also generate assurance case fragments. The following figure shows example results from running the  "Create GSN Assurance Case Fragments" function. The GSN output is also saved in xml format.
+VERDICT provides feedback to the designer in the console, in generated fault and attack-defense trees, and it also generates assurance case fragments. The following figure shows example results from running the  "Create GSN Assurance Case Fragments" function. The GSN output is also saved in xml format.
 
 ![GSN_Results](./images/GSN_Output.png)
 
