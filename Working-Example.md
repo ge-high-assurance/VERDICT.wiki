@@ -7,28 +7,28 @@ To illustrate VERDICT, an architecture model of a representative delivery drone 
 
 To analyze the system design of the Delivery Drone using VERDICT, the system designer will have to model the system architecture in AADL, specify the properties of the system and its sub-components in VERDICT annex along with the defense properties, and specify safety and cyber requirements at the system and sub-component level.
 
-#**Step 1:** Create the architectural model of the system in AADL.
+# **Step 1:** Create the architectural model of the system in AADL.
 
 ![Delivery_Drone_AADL](./images/Delivery_Drone_AADL.png)
 
 
-**Step 2:** Declare and set VERDICT properties.
+# **Step 2:** Declare and set VERDICT properties.
 
 The following figure shows Component, Cyber Defense and Design Assurance Level (DAL) properties being applied to the radio AADL model component.
 
 ![Delivery_Drone_Properties](./images/Delivery_Drone_Properties.png)
 
-**Step 3:** Capture Mission, Cyber and Safety Requirements at system level.
+# **Step 3:** Capture Mission, Cyber and Safety Requirements at system level.
 
 Next, define the Mission, Cyber and Safety Requirements at the system level using the VERDICT annex.
 
 ![Delivery_Drone_Mission_Cyber_Safety_Requirements](./images/Delivery_Drone_Mission_Cyber_Safety_Requirements.png)
 
-**Step 4:** Capture Cyber and Safety Relations at component level.
+# **Step 4:** Capture Cyber and Safety Relations at component level.
 
 ![Delivery_Drone_Cyber_Safety_Relations](./images/Delivery_Drone_FC_Cyber_Relations.png)
 
-**Step 5:** Run VERDICT MBAA.
+# **Step 5:** Run VERDICT MBAA.
 
 ![Run_MBAA](./images/Run_MBAA.png)
 
@@ -59,7 +59,7 @@ VERDICT provides feedback to the designer in the console, in generated fault and
 
 ![GSN_Results](./images/GSN_Output.png)
 
-** Step 6:** Run CRV
+# ** Step 6:** Run CRV
 
 ...
 
