@@ -60,7 +60,7 @@ VERDICT provides feedback to the designer in the console, in generated fault and
 
 # **Step 6:** Extending the Architectural Model with Behavior
 
-Add behavior for the components in the architectural model of the Delivery Drone system. For example, for the component "DeliveryItemMechanism", if a delivery command is issued, the delivery status must become different from _not started_. This is formalized by adding the following guarantee,
+Add behavior for the components in the architectural model of the Delivery Drone system. For example, for the component "DeliveryItemMechanism", if a delivery command is issued, the delivery status must become different from _not started_. This is formalized by adding the following guarantee (in AGREE) to the AADL model,
 
 <!--must be in one of these four possible states: the delivery has _not started_, it is _in progress_, it has been _completed_, or it has _failed_ and this is formalized by defining the enumeration type below,
 
@@ -79,6 +79,25 @@ Add behavior for the components in the architectural model of the Delivery Drone
 
     guarantee "If delivery command is issued, status is different from NOT_STARTED": 
     true -> (release_cmd => delivery_status_out <> Agree_Constants::NOT_STARTED_STATUS);
+
+
+# **Step 7:** Specifying the property of interest formally
+The next step is to review the list of safety functional requirements for the system that may affect its integrity and formalize them as formal cyber-resiliency properties in the AGREE language.
+
+For instance, let's consider the cyber-requirement for the Delivery Drone that requires _P7: The drone never initiates packet release to an off-limits location._
+
+The cyber-requirement is expressed with the following guarantee:
+
+    eq started: bool = (delivery_status <> Agree_Constants::NOT_STARTED_STATUS);
+    guarantee "P7: The drone never initiates packet release to an off-limits location":
+    started => not Agree_Nodes::InRestrictedArea(delivery_location);
+    
+    node InRestrictedArea(p: Data_Types::Position.impl) returns (f: bool);
+    let
+        f = (X0 <= p.x and p.x <= X1) and 
+        (Y0 <= p.y and p.y <= Y1);
+    tel;
+
 
 
 [Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
