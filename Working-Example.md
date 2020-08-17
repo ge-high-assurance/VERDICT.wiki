@@ -62,11 +62,15 @@ VERDICT provides feedback to the designer in the console, in generated fault and
 
 Add behavior for the components in the architectural model of the Delivery Drone system. For example, the component "DeliveryItemMechanism" must be in one of these four possible states: the delivery has _not started_, it is _in progress_, it has been _completed_, or it has _failed_ and this is formalized by defining the enumeration type below,
 
+    data DeliveryStatus
+          properties
+            Data_Model::Data_Representation => Enum;
+            Data_Model::Enumerators => ("NOT_STARTED", "IN_PROGRESS", "COMPLETED", "FAILED");
+    end DeliveryStatus;
+
     system DeliveryPlanner 
         features
         -- inputs
-        bus_in: in data port Data_Types::InputBus.impl;
-        cur_pos: in data port Data_Types::Position.impl;
         delivery_status: in data port Data_Types::DeliveryStatus;
     end DeliveryPlanner
 
