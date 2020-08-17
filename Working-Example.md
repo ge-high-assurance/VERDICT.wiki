@@ -97,7 +97,7 @@ For instance, let's consider the cyber-requirement for the Delivery Drone that r
         (Y0 <= p.y and p.y <= Y1);
     tel;
 
-# **Step 8:** Behavioral Analysis in the Benign Scenario
+# **Step 8:** Run CRV - Behavioral Analysis in the Benign Scenario
 Once the properties of interest are specified formally, to check if the system design model satisfies the properties in a benign scenario, that is, without considering the effects of any threat model open the CRV Settings window:
 
 ![CRV Settings Menu Option](./images/CRV_WorkingExample/crvSettingsMenu.png)
@@ -122,7 +122,7 @@ Right clicking over the property and selecting View Inductive Validity Core, dis
 
 ![CRV_IVC](./images/CRV_WorkingExample/CRV_IVC.png)
 
-# **Step 9:** Behavioral Analysis under an Adversarial Environment
+# **Step 9:** Run CRV - Behavioral Analysis under an Adversarial Environment
 To analyze the behavioral model under an adversarial environment, repeat the steps described in the previous, but all threat models should be selected along with the Blame Assignment option. 
 
 ![CRVSettingsBlameAssignments](./images/CRV_WorkingExample/CRVSettingsBlameAssignments.png)
