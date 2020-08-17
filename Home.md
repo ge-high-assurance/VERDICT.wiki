@@ -38,10 +38,10 @@ Fareed Arif, University of Iowa
 
 ## [Model Building](https://github.com/ge-high-assurance/VERDICT/wiki/Model-Building)
 
-## [Introduction of Illustrative Example](https://github.com/ge-high-assurance/VERDICT/wiki/Illustrative-Example)
-
 ## [Model Based Architecture Analysis & Synthesis](https://github.com/ge-high-assurance/VERDICT/wiki/MBAAS) 
 
 ## [Cyber Resiliency Verifier](https://github.com/ge-high-assurance/VERDICT/wiki/CRV)
+
+## [Introduction of Illustrative Example](https://github.com/ge-high-assurance/VERDICT/wiki/Illustrative-Example)
 
 ## [Appendix A: AADL Modeling Tutorial](https://github.com/ge-high-assurance/VERDICT/wiki/Appendix-A--AADL-Modeling-Tutorial)
