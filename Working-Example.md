@@ -1,5 +1,3 @@
-# Working Example
-
 Delivery Drone
 To illustrate VERDICT, an architecture model of a representative delivery drone system was constructed. This model was created in AADL within the OSATE toolchain. The drone system is a part of the delivery operation which consists of a van with packages to be delivered and one or more of these delivery drones. After the van arrives at a location that is close to multiple delivery sites, the delivery drones are initialized with their current position, delivery location, and the package to be delivered is loaded up. After a delivery drone is launched, it uses the inputs from the GPS and IMU to navigate to the delivery location. When the drone reaches the delivery location, it uses its Camera to capture an image of the receiving site to confirm that it is free of obstacles and it is safe for the package to be dropped off. For a high-value package, the Delivery Planner will use the Radio to get confirmation from the operator in the van. If there are no obstacles on the receiving site and confirmation (if needed) is received from the operator, then the Delivery Planner will activate the Delivery Item Mechanism to drop off the package. The Delivery Drone also needs to avoid certain locations and airspace, for example airports, schools and government buildings. The GPS and IMU are subcomponents of GNC to illustrate model hierarchy. 
 
@@ -56,6 +54,8 @@ The following figure shows the results from Synthesis. The tool recommends addin
 ![Synthesis_Results](./images/MBAS_Synthesis_Results.png)
 
 VERDICT provides feedback to the designer in the console, in generated fault and attack-defense trees, and it also generates assurance case fragments. The following figure shows example results from running the  "Create GSN Assurance Case Fragments" function. The GSN output is also saved in xml format.
+
+![GSN_Results](./images/CreateAssuranceCaseFragmentsMenuOption.png)
 
 ![GSN_Results](./images/GSN_Output.png)
 
