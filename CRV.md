@@ -26,17 +26,15 @@ Like MBAS, CRV also takes into account non-functional properties of the system f
 
 The behavioral analysis depends on a set of configurable options. They can be accessed from the `CRV Setting` menu under `Verdict` in OSATE:
 
-<p align="center"><img align="middle" src="./images/drone/CRV_Settings_Menu.png"/></p>
-
-**
+![CRV Settings Menu Option](./images/CRV_WorkingExample/crvSettingsMenu.png)
 
 The next subsections provides more information on these options.
 
 ### Threat Effect Models
 
-The user can select zero or more threat (effect) models from the menu:
+The user can select threat (effect) models from the menu:
 
-<p align="center"><img align="middle" src="./images/drone/Threat_Effect_Models_Menu.png"/></p>
+![CRV Settings](./images/CRV_WorkingExample/CRVSettings.png)
 
 If no threat model is selected, CRV will check the satisfaction of the cyber-resiliency properties for the _benign case_, that is, without considering any adversarial model. This setting is useful as a sanity check to be sure the system design satisfies the properties in a benign scenario, when no attacks are present. It should be the first check to be performed, before analyzing the model under any adversarial environment. When one or more threat models are selected, CRV will check whether the system satisfies the cyber-resiliency properties when considering the possible effects of the selected threat models.
 
@@ -44,7 +42,7 @@ If no threat model is selected, CRV will check the satisfaction of the cyber-res
 
 CRV implements a blame assignment technique to generate an explanation of cyber-resiliency property violations which details which components and links vulnerable to attack. 
 
-<p align="center"><img align="middle" src="./images/drone/Blame_Assignment_Menu.png"/></p>
+![CRVSettingsBlameAssignments](./images/CRV_WorkingExample/CRVSettingsBlameAssignments.png)
 
 When the blame assignment analysis is enabled, CRV will try to identify a minimal number of responsible components or links to assist the System Designer in pinpointing the vulnerable parts of the system.
 
@@ -240,15 +238,15 @@ guarantee "P4: a command to release a valuable package is issued only
 
 Once we have specified formally the properties of interest, the first thing we have to check is that our system design model satisfies all the properties in a benign scenario, that is, without considering the effects of any threat model. In order to do that, open the `CRV Settings` window:
 
-<p align="center"><img align="middle" src="./images/drone/CRV_Settings_Menu.png"/></p>
+![CRV Settings Menu Option](./images/CRV_WorkingExample/crvSettingsMenu.png)
 
 Make sure no Threat Model is selected, and save the settings:
 
-<p align="center"><img align="middle" src="./images/drone/Threat_Effect_Models_Menu.png"/></p>
+![CRV Settings](./images/CRV_WorkingExample/CRVSettings.png)
 
 Select _DeliveryDrone_ model on the left pane, and select `Run Cyber Resilience Verifier` from the Verdict - Cyber Resilience Verifies (CRV) tab on the Verdict menu:
 
-<p align="center"><img align="middle" src="./images/drone/CRV_Run_Menu.png"/></p>
+![RunCRV](./images/CRV_WorkingExample/RunCRV.png)
 
 This initiates the translation of the AADL model to an Intermediate Modeling Language (IML) and then to the VERDICT design model and finally the analysis. The user can observe the steps of the progression in the Console pane. The process can take from several minutes.
 
@@ -262,7 +260,7 @@ If this had not been the case, that is, one or more property violations would ha
 
 After checking all cyber-resiliency properties are satisfied in the benign case (see previous section), it is time for analyzing the behavioral model under an adversarial environment. For that, we have to repeat the steps described in the previous section except that now we will select two threat models, `Network Injection` and `Remote Code Injection`, that we suspect could lead to the identification of an attack that violates property P4. We will also make sure the `Blame Assignment` option is selected:
 
-<p align="center"><img align="middle" src="./images/drone/CRV_Threat_Models_Selection.png"/></p>
+![CRVSettingsBlameAssignments](./images/CRV_WorkingExample/CRVSettingsBlameAssignments.png)
 
 The following figure shows the result of the analysis after running CRV using the new setting:
 
