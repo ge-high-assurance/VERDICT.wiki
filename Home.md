@@ -12,21 +12,21 @@ August 14, 2020
 
 Prepared by
 
-Michael Durling, GE Research. 
-Heber Herencia-zapana, GE Research. 
-John Interrante, GE Research
-Baoluo (Paul) Meng, GE Research
-Abha Moitra, GE Research
-Kit Siu, GE Research
-Vidhya Tekken Valapil, GE Research
+Michael Durling, GE Research  
+Heber Herencia-zapana, GE Research  
+John Interrante, GE Research  
+Baoluo (Paul) Meng, GE Research  
+Abha Moitra, GE Research  
+Kit Siu, GE Research  
+Vidhya Tekken Valapil, GE Research  
 
 Daniel Prince, GE Aviation Systems
 
-Cesare Tinelli, University of Iowa
-Omar Chowdhury, University of Iowa
-Daniel Larraz, University of Iowa 
-Moosa Yahyazadeh, University of Iowa
-Fareed Arif, University of Iowa
+Cesare Tinelli, University of Iowa  
+Omar Chowdhury, University of Iowa  
+Daniel Larraz, University of Iowa  
+Moosa Yahyazadeh, University of Iowa  
+Fareed Arif, University of Iowa  
 
 ![](./images/Team%20Logo.png)
 </center>
