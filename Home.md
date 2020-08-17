@@ -13,7 +13,7 @@ August 14, 2020
 Prepared by
 
 Michael Durling, GE Research
-
+***
 Heber Herencia-zapana, GE Research
 
 John Interrante, GE Research
@@ -47,3 +47,4 @@ Fareed Arif, University of Iowa
 ## [Working Example](https://github.com/ge-high-assurance/VERDICT/wiki/Working-Example)
 
 ## [Appendix A: AADL Modeling Tutorial](https://github.com/ge-high-assurance/VERDICT/wiki/Appendix-A--AADL-Modeling-Tutorial)
+***
