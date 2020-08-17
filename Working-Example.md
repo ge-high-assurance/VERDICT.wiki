@@ -60,7 +60,9 @@ VERDICT provides feedback to the designer in the console, in generated fault and
 
 # **Step 6:** Extending the Architectural Model with Behavior
 
-Add behavior for the components in the architectural model of the Delivery Drone system. For example, the component "DeliveryItemMechanism" must be in one of these four possible states: the delivery has _not started_, it is _in progress_, it has been _completed_, or it has _failed_ and this is formalized by defining the enumeration type below,
+Add behavior for the components in the architectural model of the Delivery Drone system. For example, for the component "DeliveryItemMechanism", if a delivery command is issued, the delivery status must become different from _not started_. This is formalized by adding the following guarantee,
+
+<!--must be in one of these four possible states: the delivery has _not started_, it is _in progress_, it has been _completed_, or it has _failed_ and this is formalized by defining the enumeration type below,
 
     data DeliveryStatus
           properties
@@ -73,6 +75,11 @@ Add behavior for the components in the architectural model of the Delivery Drone
         -- inputs
         delivery_status: in data port Data_Types::DeliveryStatus;
     end DeliveryPlanner
+-->
+
+    guarantee "If delivery command is issued, status is different from NOT_STARTED": 
+    true -> (release_cmd => delivery_status_out <> Agree_Constants::NOT_STARTED_STATUS);
+
 
 [Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
 
