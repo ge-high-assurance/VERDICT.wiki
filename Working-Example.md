@@ -32,7 +32,7 @@ Next, define the Mission, Cyber and Safety Requirements at the system level usin
 
 Feedback on each mission, cyber and safety requirement – localized to components is returned. 
 
-![MBAA_Results_1](./images/MBAAS_Results_1.png)
+<!---![MBAA_Results_1](./images/MBAAS_Results_1.png)-->
 
 Right click on a failed requirement to view failure paths.
 
