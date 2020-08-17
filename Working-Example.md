@@ -59,7 +59,7 @@ VERDICT provides feedback to the designer in the console, in generated fault and
 
 ![GSN_Results](./images/GSN_Output.png)
 
-# ** Step 6:** Run CRV
+# **Step 6:** Run CRV
 
 ...
 
