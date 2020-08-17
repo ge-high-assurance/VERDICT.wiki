@@ -4,7 +4,7 @@ The GE VERDICT tool has two major functions. The first is the Model Based Archit
 
 The MBAAS tool uses the architectural model, mission, safety and cyber-resiliency requirements, to generate fault and attack-defense trees with resiliency metrics. Using the system architectural information along with the resiliency (safety & cyber) requirements of the system, MBAAS identifies system vulnerabilities (CAPEC threats) and suggests defenses (NIST Defenses) to mitigate them.  
 
-![MBAAS_Overview_Chart](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/MBAAS_CAPEC_NIST.png)
+![MBAAS_Overview_Chart](./images/MBAAS_CAPEC_NIST.png)
 
 ## CAPEC Threats
 
