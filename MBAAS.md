@@ -23,7 +23,7 @@ The following tabls shows the mapping of CAPEC threats to NIST 800-53 mitigation
 
 CAPEC to NIST Table
 
-<img align="center" src="./images/CAPEC_to_NIST_Table.png" width="400"/>
+<img align="center" src="./images/CAPEC_to_NIST_Table.png" width="1000"/>
 
 The following figure shows MBAAS user feedback in the VERDICT tool. After the VERDICT MBAAS tool is executed, user feedback is provided in the MBAAS Result console tab. When the Acceptable Likelihood is not satisfied, the user can right click on the red failure icon to view the Failure Paths. This tab shows the Likelihood of successful attack for each of the attacked components, along with the CAPEC Attack Type and Suggested NIST 800-53 Defense. The System and Design Engineers using the VERDICT tool will use this information to help them understand where this system is vulnerable and to suggest options for improving resilience.
 
