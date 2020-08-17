@@ -123,7 +123,7 @@ Right clicking over the property and selecting View Inductive Validity Core, dis
 ![CRV_IVC](./images/CRV_WorkingExample/CRV_IVC.png)
 
 # **Step 9:** Behavioral Analysis under an Adversarial Environment
-To analyze the behavioral model under an adversarial environment, repeat the steps described in the previous, and all threat models should be selected along with the Blame Assignment option. 
+To analyze the behavioral model under an adversarial environment, repeat the steps described in the previous, but all threat models should be selected along with the Blame Assignment option. 
 
 ![CRVSettingsBlameAssignments](./images/CRV_WorkingExample/CRVSettingsBlameAssignments.png)
 
@@ -135,7 +135,7 @@ Right click over the property and select View Counter-Example to display trace t
 
 ![CRVBlame_CounterExample](./images/CRV_WorkingExample/CRVCounterExample.png)
 
-Once the vulnerable components and ports are identified, the user can address the root cause of the attack. Once the root cause is identified and eliminated, rerun CRV to ensure property satisfaction.
+Once the vulnerable components and ports are identified, the user can address the root cause of the attack. Once the root cause is identified and mitigated, rerun CRV to ensure property satisfaction.
 
 ![CRVBlame_CounterExample](./images/CRV_WorkingExample/CRVPositiveResult1.png)
 
