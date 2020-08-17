@@ -42,6 +42,6 @@ Fareed Arif, University of Iowa
 
 ## [Cyber Resiliency Verifier](https://github.com/ge-high-assurance/VERDICT/wiki/CRV)
 
-## [Working Example](https://github.com/ge-high-assurance/VERDICT/wiki/Illustrative-Example)
+## [Working Example](https://github.com/ge-high-assurance/VERDICT/wiki/Working-Example)
 
 ## [Appendix A: AADL Modeling Tutorial](https://github.com/ge-high-assurance/VERDICT/wiki/Appendix-A--AADL-Modeling-Tutorial)
