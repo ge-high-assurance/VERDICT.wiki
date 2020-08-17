@@ -68,7 +68,7 @@ Add behavior for the components in the architectural model of the Delivery Drone
 			bus_in: in data port Data_Types::InputBus.impl;
 			cur_pos: in data port Data_Types::Position.impl;
 			delivery_status: in data port Data_Types::DeliveryStatus;
-end DeliveryPlanner<\code>
+end DeliveryPlanner</code>
 
 [Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
 
