@@ -13,9 +13,7 @@ August 14, 2020
 Prepared by
 
 Michael Durling, GE Research
-***
 Heber Herencia-zapana, GE Research
-
 John Interrante, GE Research
 Baoluo (Paul) Meng, GE Research
 Abha Moitra, GE Research
