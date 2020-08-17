@@ -7,7 +7,7 @@ To illustrate VERDICT, an architecture model of a representative delivery drone 
 
 To analyze the system design of the Delivery Drone using VERDICT, the system designer will have to model the system architecture in AADL, specify the properties of the system and its sub-components in VERDICT annex along with the defense properties, and specify safety and cyber requirements at the system and sub-component level.
 
-**Step 1:** Create the architectural model of the system in AADL.
+#**Step 1:** Create the architectural model of the system in AADL.
 
 ![Delivery_Drone_AADL](./images/Delivery_Drone_AADL.png)
 
