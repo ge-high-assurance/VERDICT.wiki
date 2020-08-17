@@ -84,9 +84,7 @@ Add behavior for the components in the architectural model of the Delivery Drone
 # **Step 7:** Specifying the property of interest formally
 The next step is to review the list of safety functional requirements for the system that may affect its integrity and formalize them as formal cyber-resiliency properties in the AGREE language.
 
-For instance, let's consider the cyber-requirement for the Delivery Drone that requires _P7: The drone never initiates packet release to an off-limits location._
-
-The cyber-requirement is expressed with the following guarantee:
+For instance, let's consider the cyber-requirement for the Delivery Drone that requires _P7: The drone never initiates packet release to an off-limits location_. This cyber-requirement is expressed using the following guarantee:
 
     eq started: bool = (delivery_status <> Agree_Constants::NOT_STARTED_STATUS);
     
@@ -98,6 +96,32 @@ The cyber-requirement is expressed with the following guarantee:
         f = (X0 <= p.x and p.x <= X1) and 
         (Y0 <= p.y and p.y <= Y1);
     tel;
+
+# **Step 8:** Behavioral Analysis in the Benign Scenario
+Once the properties of interest are specified formally, to check if the system design model satisfies the properties in a benign scenario, that is, without considering the effects of any threat model open the CRV Settings window:
+
+Make sure no Threat Model is selected, Merit Assignment is enabled, and save the settings:
+
+Select Delivery Drone model on the left pane, and click on Run Cyber Resilience Verifier (CRV) the Verdict menu:
+
+CRV will find scenarios where properties are violated:
+
+In case of violations, right click over the property and select View Counter-example to display a sequence of input values that lead the system to the violation of the property. Examining the trace, one can identify and fix the reason for the violation. Re-running CRV after the fix, should result in property satisfaction.
+
+Right clicking over the property and selecting View Inductive Validity Core, displays a set of components that are responsible for the satisfaction of the property. 
+
+# **Step 9:** Behavioral Analysis under an Adversarial Environment
+To analyze the behavioral model under an adversarial environment, repeat the steps described in the previous, and all threat models should be selected along with the Blame Assignment option. 
+
+
+Run CRV with the new settings and review the results.
+
+
+
+Right click over the property and select View Counter-Example to display trace that leads the system to the violation of the property.
+
+
+Once the vulnerable components and ports are identified, the user can address the root cause of the attack. Once the root cause is identified and eliminated, rerun CRV to ensure property satisfaction.
 
 
 
