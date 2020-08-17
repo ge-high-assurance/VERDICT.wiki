@@ -9,7 +9,7 @@ To analyze the system design of the Delivery Drone using VERDICT, the system des
 The system designer creates the architectural model of the delivery drone in AADL modeling language.
 
 ![Delivery_Drone_AADL](./images/Delivery_Drone_AADL.png)
-<!--![Delivery_Drone_AADL](./images/deliverydroneAADL.png)-->
+![Delivery_Drone_AADL](./images/deliverydroneAADL.png)
 
 # **Step 2:** Declare and set VERDICT properties.
 
