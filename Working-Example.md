@@ -90,7 +90,8 @@ The cyber-requirement is expressed with the following guarantee:
 
     eq started: bool = (delivery_status <> Agree_Constants::NOT_STARTED_STATUS);
     
-    guarantee "P7: The drone never initiates packet release to an off-limits location": started => not Agree_Nodes::InRestrictedArea(delivery_location);
+    guarantee "P7: The drone never initiates packet release to an off-limits location": 
+      started => not Agree_Nodes::InRestrictedArea(delivery_location);
     
     node InRestrictedArea(p: Data_Types::Position.impl) returns (f: bool);
     let
