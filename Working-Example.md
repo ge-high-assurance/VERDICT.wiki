@@ -100,44 +100,44 @@ For instance, let's consider the cyber-requirement for the Delivery Drone that r
 # **Step 8:** Behavioral Analysis in the Benign Scenario
 Once the properties of interest are specified formally, to check if the system design model satisfies the properties in a benign scenario, that is, without considering the effects of any threat model open the CRV Settings window:
 
-![CRV Settings Menu Option](./images/crvSettingsMenu.png)
+![CRV Settings Menu Option](./images/CRV_WorkingExample/crvSettingsMenu.png)
 
 Make sure no Threat Model is selected, Merit Assignment is enabled, and save the settings:
 
-![CRV Settings](./images/CRVSettings.png)
+![CRV Settings](./images/CRV_WorkingExample/CRVSettings.png)
 
 Select Delivery Drone model on the left pane, and click on Run Cyber Resilience Verifier (CRV) the Verdict menu:
 
-![RunCRV](./images/RunCRV.png)
+![RunCRV](./images/CRV_WorkingExample/RunCRV.png)
 
 CRV will find scenarios where properties are violated:
 
-![CRVNegativeResults](./images/CRVfailedResult.png)
+![CRVNegativeResults](./images/CRV_WorkingExample/CRVfailedResult.png)
 
 In case of violations, right click over the property and select View Counter-example to display a sequence of input values that lead the system to the violation of the property. Examining the trace, one can identify and fix the reason for the violation. Re-running CRV after the fix, should result in property satisfaction.
 
-![CRVPositiveResults](./images/CRVPositiveResult.png)
+![CRVPositiveResults](./images/CRV_WorkingExample/CRVPositiveResult.png)
 
 Right clicking over the property and selecting View Inductive Validity Core, displays a set of components that are responsible for the satisfaction of the property.
 
-![CRV_IVC](./images/CRV_IVC.png)
+![CRV_IVC](./images/CRV_WorkingExample/CRV_IVC.png)
 
 # **Step 9:** Behavioral Analysis under an Adversarial Environment
 To analyze the behavioral model under an adversarial environment, repeat the steps described in the previous, and all threat models should be selected along with the Blame Assignment option. 
 
-![CRVSettingsBlameAssignments](./images/CRVSettingsBlameAssignments.png)
+![CRVSettingsBlameAssignments](./images/CRV_WorkingExample/CRVSettingsBlameAssignments.png)
 
 Run CRV with the new settings and review the results.
 
-![CRV_BlameAssignmentResult](./images/CRV_BlameAssignmentResult.png)
+![CRV_BlameAssignmentResult](./images/CRV_WorkingExample/CRV_BlameAssignmentResult.png)
 
 Right click over the property and select View Counter-Example to display trace that leads the system to the violation of the property.
 
-![CRVBlame_CounterExample](./images/CRVCounterExample.png)
+![CRVBlame_CounterExample](./images/CRV_WorkingExample/CRVCounterExample.png)
 
 Once the vulnerable components and ports are identified, the user can address the root cause of the attack. Once the root cause is identified and eliminated, rerun CRV to ensure property satisfaction.
 
-![CRVBlame_CounterExample](./images/CRVPositiveResult1.png)
+![CRVBlame_CounterExample](./images/CRV_WorkingExample/CRVPositiveResult1.png)
 
 [Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
 
