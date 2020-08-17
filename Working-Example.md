@@ -9,6 +9,7 @@ To analyze the system design of the Delivery Drone using VERDICT, the system des
 The system designer creates the architectural model of the delivery drone in AADL modeling language.
 
 ![Delivery_Drone_AADL](./images/Delivery_Drone_AADL.png)
+![Delivery_Drone_AADL](./images/deliverydroneAADL.png)
 
 # **Step 2:** Declare and set VERDICT properties.
 
@@ -31,9 +32,7 @@ Next, define the Mission, Cyber and Safety Requirements at the system level usin
 ![Run_MBAA](./images/Run_MBAA.png)
 
 Feedback on each mission, cyber and safety requirement – localized to components is returned. 
-
 <!--![MBAA_Results_1](./images/MBAAS_Results_1.png)-->
-
 Right click on a failed requirement to view failure paths.
 
 ![MBAA_Results_2](./images/MBAAS_Results_2.png)
