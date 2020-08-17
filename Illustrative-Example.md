@@ -26,7 +26,7 @@ Next, define the Mission, Cyber and Safety Requirements at the system level usin
 
 **Step 4:** Capture Cyber and Safety Relations at component level.
 
-![Delivery_Drone_Cyber_Safety_Relations](https://github.com/ge-high-assurance/VERDICT/blob/master/docs/images/Delivery_Drone_FC_Cyber_Relations.png)
+![Delivery_Drone_Cyber_Safety_Relations](./images/Delivery_Drone_FC_Cyber_Relations.png)
 
 **Step 5:** Run VERDICT MBAA.
 
