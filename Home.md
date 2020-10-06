@@ -46,5 +46,5 @@ Fareed Arif, University of Iowa
 
 ## [Appendix A: AADL Modeling Tutorial](https://github.com/ge-high-assurance/VERDICT/wiki/Appendix-A--AADL-Modeling-Tutorial)
 
-## [References](https://github.com/ge-high-assurance/VERDICT/wiki/Publications)
+## [Publications](https://github.com/ge-high-assurance/VERDICT/wiki/Publications)
 ***
