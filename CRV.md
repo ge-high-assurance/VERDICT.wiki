@@ -18,9 +18,7 @@ The following figure shows an example of cyber-resiliency property written in AG
 
 ## Setting VERDICT Properties
 
-Like MBAS, CRV also takes into account non-functional properties of the system for its analysis. The following figure shows the list of VERDICT Properties that are currently supported for the behavioral analysis:
-
-<p align="center"><img align="middle" src="./images/drone/CRV_Properties.png"/></p>
+Like MBAS, CRV also takes into account non-functional properties of the system for its analysis. A comprehensive list of meta-level attributes used in CRV, and a list of threat models used in CRV together with their English and formal descriptions can be found [here](./doc/crv_threat_models.pdf).
 
 ## Settings for Behavioral Analysis
 
@@ -141,7 +139,7 @@ annex agree {**
 
 As can be seen, so far we have only added constraints about the `radio_out` _out_ port. Any value that satisfies those constraints will be considered valid during the analysis performed by CVR. This also means that since we have not added any constraints about `comm_out` and `health_status`, CRV will assume that they can take any value allowed by their type.
 
-There are situations when one needs to add more detail to the specification in order to capture the behavior of a component more precisely. This can be seen in the specification of `DeliveryPlanner` component [here](https://github.com/ge-high-assurance/VERDICT/blob/dec-deliverables/models/DeliveryDrone/DeliveryDrone.aadl#L165). This the AGREE specification of that component relies on an abstract representation of the component internal states (using `mode` notion) to specify its functionality.
+There are situations when one needs to add more detail to the specification in order to capture the behavior of a component more precisely. This can be seen in the specification of `DeliveryPlanner` component [here](https://github.com/ge-high-assurance/VERDICT/blob/master/models/DeliveryDrone_CRV/DeliveryDrone.aadl#L72). This the AGREE specification of that component relies on an abstract representation of the component internal states (using `mode` notion) to specify its functionality.
 
 ### Formally specifying the properties of interest
 
@@ -229,7 +227,7 @@ eq target_confirmed: bool =
 Finally, we express the definition of the cyber-resiliency property as a guarantee for `DeliveryDroneSystem` using the previous defined auxiliary variables:
 
 ```
-guarantee "P4: a command to release a valuable package is issued only
+guarantee "P4: A command to release a valuable package is issued only
            if drone has received confirmation from base":
   release_cmd and valuable_package => target_confirmed;
 ```
@@ -260,7 +258,7 @@ If this had not been the case, that is, one or more property violations would ha
 
 After checking all cyber-resiliency properties are satisfied in the benign case (see previous section), it is time for analyzing the behavioral model under an adversarial environment. For that, we have to repeat the steps described in the previous section except that now we will select two threat models, `Network Injection` and `Remote Code Injection`, that we suspect could lead to the identification of an attack that violates property P4. We will also make sure the `Blame Assignment` option is selected:
 
-![CRVSettingsBlameAssignments](./images/CRV_WorkingExample/CRVSettingsBlameAssignments.png)
+![CRVSettingsBlameAssignments](./images/drone/CRV_Threat_Models_Selection2.png)
 
 The following figure shows the result of the analysis after running CRV using the new setting:
 
