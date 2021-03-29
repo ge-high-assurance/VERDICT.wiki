@@ -49,4 +49,5 @@ Fareed Arif, University of Iowa
 ## [Publications](https://github.com/ge-high-assurance/VERDICT/wiki/Publications)
 
 ## [Summary Presentation]
+
 ***
