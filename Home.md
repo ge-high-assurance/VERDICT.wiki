@@ -48,6 +48,6 @@ Fareed Arif, University of Iowa
 
 ## [Publications](https://github.com/ge-high-assurance/VERDICT/wiki/Publications)
 
-## [Summary Presentation]
+## [Summary Presentation] (https://github.com/ge-high-assurance/VERDICT/blob/master/docs/DARPA%20CASE%20PI%20Meeting%202021%2002%2022_Final.pdf)
 
 ***
