@@ -64,11 +64,11 @@ We will use the delivery drone example to demonstrate the XML syntax to encode d
 ```
 3.	A scaling factor of 3.0 for all defense properties of the actuation subcomponent of DeliveryDroneSystem.Impl. (Note that the triple colon “:::” is used to concatenate the component implementation with the subcomponent instance. Also, the XML field keyword for connections is also component.)
 ```xml
-<cost compo-nent=“DeliveryDroneSystem.Impl:::actuation”>3.0</cost>
+<cost component=“DeliveryDroneSystem.Impl:::actuation”>3.0</cost>
 ```
 4.	A scaling factor of 4.0 for the “antiJaming” defense property of the camera subcom-ponent of DeliveryDroneSystem.Impl.
 ```xml
-<costcomponent=“DeliveryDroneSystem.Impl:::camera” de-fense=“antiJamming”>4.0</cost>
+<cost component=“DeliveryDroneSystem.Impl:::camera” defense=“antiJamming”>4.0</cost>
 ```
 
 ### Globally optimal defense solution 
