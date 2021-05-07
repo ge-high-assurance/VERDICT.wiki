@@ -24,7 +24,8 @@ The following figure shows a table listing all the CAPEC threats supported by th
 
 The following figure shows a list of NIST Defenses supported by the 1.x version of VERDICT. For more information on NIST 800-53 Control defenses please refer to https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf.
 
-![CNIST_800_Defenses_Table](./images/NIST_800_Defenses_Table.png)
+<img src="./images/NIST_800_Defenses_Table.png" alt="CNIST_800_Defenses_Table" width="750"/>
+<!--- ![CNIST_800_Defenses_Table](./images/NIST_800_Defenses_Table.png) --->
 
 The following tabls shows the mapping of CAPEC threats to NIST 800-53 mitigation controls and Cyber Defense Properties. The tables are very useful when analyzing the MBAAS feedback in the Failure Path tab.
 
