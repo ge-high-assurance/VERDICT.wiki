@@ -16,7 +16,7 @@ The MBAAS tool enables the system engineer to model components, then synthesize 
 
 The following figure shows a table listing all the CAPEC threats supported by the 1.x version of VERDICT. For more information on CAPEC please refer to https://capec.mitre.org/.
 
-<img src="./images/CAPEC_Table.png" alt="CAPEC_Table" width="600"/>
+<img src="./images/CAPEC_Table.png" alt="CAPEC_Table" width="750"/>
 <!--- ![CAPEC_Table](./images/CAPEC_Table.png) --->
 
 
