@@ -1,13 +1,19 @@
-1.  “Architectural and Behavioral Analysis for Cyber Security.” Digital Avionics Systems Conference 2019.
+1. K. Siu et al., "Architectural and Behavioral Analysis for Cyber Security," 2019 IEEE/AIAA 38th Digital Avionics Systems Conference (DASC), 2019, pp. 1-10, doi: 10.1109/DASC43569.2019.9081652.
 
-2.  “A Model-Based Framework for Analyzing the Security of System Architectures.” Reliability and Maintainability Symposium 2020.
+2. K. Siu, H. Herencia-Zapana, D. Prince and A. Moitra, "A Model-Based Framework for Analyzing the Security of System Architectures," 2020 Annual Reliability and Maintainability Symposium (RAMS), 2020, pp. 1-6, doi: 10.1109/RAMS48030.2020.9153607.
 
 3. "DARPA Project Producing Tool to Help Anticipate Military and Industrial Systems’ Cyber Threats”, NextGov.com, April 2020.
 
-4.  “Threat Identification and Defense Control Selection”, SAE International Journal of Transportation Cybersecurity and Privacy, June 2020.
+4. Moitra, A., Prince, D., Siu, K., Durling, M. et al., “Threat Identification and Defense Control Selection for Embedded Systems,” SAE Int. J. Transp. Cyber. & Privacy 3(2):2020, doi:10.4271/11-03-02-0005.
 
-5. “Towards Developing Formalized Assurance Case”, Digital Avionics Systems Conference (DASC), October 2020.
+5. B. Meng et al., "Towards Developing Formalized Assurance Cases," 2020 AIAA/IEEE 39th Digital Avionics Systems Conference (DASC), 2020, pp. 1-9, doi: 10.1109/DASC50938.2020.9256740.
 
-6.  “Expat: Expectation-based Policy Analysis and Enforcement for Appified Smart-Home Platforms”, ACM SACMAT 2019.
+6. Moosa Yahyazadeh, Proyash Podder, Endadul Hoque, and Omar Chowdhury. 2019. Expat: Expectation-based Policy Analysis and Enforcement for Appified Smart-Home Platforms. In Proceedings of the 24th ACM Symposium on Access Control Models and Technologies (SACMAT '19). Association for Computing Machinery, New York, NY, USA, 61–72. DOI:https://doi.org/10.1145/3322431.3325107
 
-7.  “PatrIoT: Policy-assisted Resilient Programmable IoT system”, Runtime Verification (RV), 2020.
+7. Yahyazadeh M., Hussain S.R., Hoque E., Chowdhury O. (2020) PatrIoT: Policy Assisted Resilient Programmable IoT System. In: Deshmukh J., Ničković D. (eds) Runtime Verification. RV 2020. Lecture Notes in Computer Science, vol 12399. Springer, Cham. https://doi.org/10.1007/978-3-030-60508-7_8.
+
+8. Meng, B.; Larraz, D.; Siu, K.; Moitra, A.; Interrante, J.; Smith,W.; Paul, S.; Prince, D.; Herencia-Zapana, H.; Arif, M.F.; et al. VERDICT: A Language and Framework for Engineering Cyber Resilient and Safe System. Systems 2021, 9, 18. https://doi.org/10.3390/systems9010018.
+
+9. Meng, B., Smith, W., and Durling, M., “Security Threat Modeling and Automated Analysis for System Design,” SAE Int. J. Transp. Cyber. & Privacy 4(1):2021, doi:10.4271/11-04-01-0001.
+
+10. B. Meng et al., "Automating the Assembly of Security Assurance Case Fragments", 40th International Conference on Computer Safety, Reliability and Security, 2021
