@@ -16,7 +16,7 @@ The MBAAS tool enables the system engineer to model components, then synthesize 
 
 The following figure shows a table listing all the CAPEC threats supported by the 1.x version of VERDICT. For more information on CAPEC please refer to https://capec.mitre.org/.
 
-![CAPEC_Table](./images/CAPEC_Table.png "List of 37 Meta Attack CAPECs incorporated in STEM.")
+![CAPEC_Table](./images/CAPEC_Table.png)
 
 
 ### Recomended Cyber Defenes Mitigations (NIST 800-53)
@@ -25,9 +25,9 @@ The following figure shows a list of NIST Defenses supported by the 1.x version 
 
 ![CNIST_800_Defenses_Table](./images/NIST_800_Defenses_Table.png)
 
-The following tabls shows the mapping of CAPEC threats to NIST 800-53 mitigation controls and Cyber Defense Properties. The table is very useful when analyzing the MBAAS feedback in the Failure Path tab.
+The following tabls shows the mapping of CAPEC threats to NIST 800-53 mitigation controls and Cyber Defense Properties. The tables are very useful when analyzing the MBAAS feedback in the Failure Path tab.
 
-CAPEC to NIST Table
+CAPECs to Mitigations to NIST Controls where CAPECs map to single and multiple Mitigation
 
 ![CAPEC_to_NIST_Table_Single](./images/CAPEC_to_NIST_Table_Single.png)
 ![CAPEC_to_NIST_Table_Mult](./images/CAPEC_to_NIST_Table_Mult.png)
