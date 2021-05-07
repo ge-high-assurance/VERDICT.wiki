@@ -30,16 +30,17 @@ The following figure shows a list of NIST Defenses supported by the 1.x version 
 The following tabls shows the mapping of CAPEC threats to NIST 800-53 mitigation controls and Cyber Defense Properties. The tables are very useful when analyzing the MBAAS feedback in the Failure Path tab.
 
 CAPECs to Mitigations to NIST Controls where CAPECs map to single mitigation.
-
-![CAPEC_to_NIST_Table_Single](./images/CAPEC_to_NIST_Table_Single.png)
+<img src="./images/CAPEC_to_NIST_Table_Single.png" alt="CAPEC_to_NIST_Table_Single" width="750"/>
+<!--- ![CAPEC_to_NIST_Table_Single](./images/CAPEC_to_NIST_Table_Single.png) --->
 
 CAPECs to Mitigations to NIST Controls where CAPECs map to multiple mitigations.
-
-![CAPEC_to_NIST_Table_Mult](./images/CAPEC_to_NIST_Table_Mult.png)
+<img src="./images/CAPEC_to_NIST_Table_Mult.png" alt="CAPEC_to_NIST_Table_Mult" width="750"/>
+<!--- ![CAPEC_to_NIST_Table_Mult](./images/CAPEC_to_NIST_Table_Mult.png) --->
 
 The following figure shows MBAAS user feedback in the VERDICT tool. After the VERDICT MBAAS tool is executed, user feedback is provided in the MBAAS Result console tab. When the Acceptable Likelihood is not satisfied, the user can right click on the red failure icon to view the Failure Paths. This tab shows the Likelihood of successful attack for each of the attacked components, along with the CAPEC Attack Type and Suggested NIST 800-53 Defense. The System and Design Engineers using the VERDICT tool will use this information to help them understand where this system is vulnerable and to suggest options for improving resilience.
 
-![MBAAS_Results_1](./images/MBAAS_Results_1.png)
+<img src="./images/MBAAS_Results_1.png" alt="MBAAS_Results_1" width="750"/>
+<!--- ![MBAAS_Results_1](./images/MBAAS_Results_1.png) --->
 
 ## Model Based Architecture Synthesis
 The idea of synthesis is to transform attack-defense tree to only defense tree, where each defense node is associated with a user-specified cost. Then the defense tree with costs is further encoded into logical formulas in MaxSMT.
@@ -74,16 +75,19 @@ We will use the delivery drone example to demonstrate the XML syntax to encode d
 Under this mode, synthesis will synthesize a globally optimal defense solution that satisfy all cyber-requirements without considering existing implemented defenses. The solution is globally optimal with respect to the set of NIST-800-53 controls supported by VERDICT. It is a minimal (not necessarily unique) set of entity-defense-DAL triples. The synthesis problem is reduced to MaxSMT to be solved with Z3 solver.
 A globally optimal defense solution example for the delivery drone example returned by the synthesis is shown below.
 
-![synthesis_global](./images/synthesis_global.png)
+<img src="./images/synthesis_global.png" alt="synthesis_global" width="750"/>
+<!--- ![synthesis_global](./images/synthesis_global.png) --->
 
 ### Locally optimal defense solution  
 Under this mode, synthesis will synthesize a locally optimal solution using existing implemented defenses based on whether the implemented defenses satisfy the cyber requirements or not. In the case that implemented defenses do not satisfy the cyber requirements, synthesis selects a minimal set of component-defense-DAL triples to implement or upgrade in order to satisfy all cyber requirements. An example of such synthesis solution is shown below. This mode considers the already-implemented defenses to be free. The output of the tool still specifies the cost of the already-implemented defenses. The implemented defenses are free for the purposes of minimizing total cost. This solution is minimal among the solutions that can be obtained without removing or downgrading any defenses. Note that there may be already implemented defenses that are unnecessary, which if removed (as recommended by the other mode below) will yield a solution with smaller cost. 
 
-![synthesis_local_1](./images/synthesis_local_1.png)
+<img src="./images/synthesis_local_1.png" alt="synthesis_local_1" width="750"/>
+<!--- ![synthesis_local_1](./images/synthesis_local_1.png) --->
 
 Conversely, if the implemented defenses already satisfy the cyber requirements, synthesis performs additional cost reductions, which is to select a maximal set of entity-defense-DAL triples to remove or downgrade while still satisfying the cyber requirements. In essence, we no longer treat the already-implemented defenses as free. This solution is minimal among solutions that can be obtained without implementing or upgrading any defenses. The resulting solution is locally minimal because achieving a more minimal solution, if one exists, requires removing or downgrading some defenses and implementing or upgrading others. An example of such case is shown below.
 
-![synthesis_local_2](./images/synthesis_local_2.png)
+<img src="./images/synthesis_local_2.png" alt="synthesis_local_2" width="750"/>
+<!--- ![synthesis_local_2](./images/synthesis_local_2.png) --->
 
 
 [Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
