@@ -16,4 +16,6 @@
 
 9. Meng, B., Smith, W., and Durling, M., “Security Threat Modeling and Automated Analysis for System Design,” SAE Int. J. Transp. Cyber. & Privacy 4(1):2021, doi:10.4271/11-04-01-0001.
 
-10. B. Meng et al., "Automating the Assembly of Security Assurance Case Fragments", 40th International Conference on Computer Safety, Reliability and Security, 2021
+10. B. Meng et al., "Automating the Assembly of Security Assurance Case Fragments", 40th International Conference on Computer Safety, Reliability and Security, 2021.
+
+11. Jeniffer Barzeele et al. "Experience in Designing for Cyber Resiliency in Embedded DoD Systems", 31st Annual INCOSE International Symposium, 2021. 
