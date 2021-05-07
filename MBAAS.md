@@ -16,8 +16,7 @@ The MBAAS tool enables the system engineer to model components, then synthesize 
 
 The following figure shows a table listing all the CAPEC threats supported by the 1.x version of VERDICT. For more information on CAPEC please refer to https://capec.mitre.org/.
 
-![CAPEC_Table](./images/CAPEC_Table.png)
-|*List of 37 Meta Attack CAPECs incorporated in STEM.*|
+![CAPEC_Table](./images/CAPEC_Table.png "List of 37 Meta Attack CAPECs incorporated in STEM.")
 
 
 ### Recomended Cyber Defenes Mitigations (NIST 800-53)
