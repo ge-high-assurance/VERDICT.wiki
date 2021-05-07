@@ -45,20 +45,28 @@ The idea of synthesis is to transform attack-defense tree to only defense tree, 
 ### Cost modeling for defenses
 To run synthesis, the user needs to provide an implementation cost model for all possible combinations of component, defense property, and DAL. The cost model may be specified under linear scaling mode. Designers need to provide a scaling factor, and then the cost for a \<component-property-DAL\> triple will be the DAL multiplied by the scaling factor, thus is monotonic increasing with respect to DAL (i.e., higher DAL demands higher costs in general). The cost model is specified in an XML file in compliance with XML syntax and must be named “costModel.xml” placed at the top-level of the AADL project repository. In addition, the interpreter of the cost modeling abides by the following rules:
 
-- By default (no costs specified), a scaling factor of 1 is used for all <component-property-DAL> triples.
+- By default (no costs specified), a scaling factor of 1 is used for all \<component-property-DAL\> triples.
 - Unless a scaling factor for the generic cases is specified as shown in item #2 below, a scaling factor of 1 will be used for all unspecified costs.
 - More specific costs take precedence over less specific costs. For instance, costs specified in item #4 below take precedence over costs specified in item #2 and #3; and costs specified in item #3 take precedence over costs specified in item #2.
 
 We will use the delivery drone example to demonstrate the XML syntax to encode different scenarios under linearly scaling cost mode. 
-1.	Default mode (a scaling factor of 1 will be used for all <component-defense-DAL> triples):
+1.	Default mode (a scaling factor of 1 will be used for all \<component-defense-DAL\> triples):
+```xml
 <?xml version=“1.0” encoding=“UTF-8” standalone=“no”?>
 <cost-model> </cost-model>
+```
 2.	A scaling factor of 2.0 for all <component-defense-DAL> triples
+```xml
 <cost>2.0</cost>
+```
 3.	A scaling factor of 3.0 for all defense properties of the actuation subcomponent of DeliveryDroneSystem.Impl. (Note that the triple colon “:::” is used to concatenate the component implementation with the subcomponent instance. Also, the XML field keyword for connections is also component.)
+```xml
 <cost compo-nent=“DeliveryDroneSystem.Impl:::actuation”>3.0</cost>
+```
 4.	A scaling factor of 4.0 for the “antiJaming” defense property of the camera subcom-ponent of DeliveryDroneSystem.Impl.
+```xml
 <costcomponent=“DeliveryDroneSystem.Impl:::camera” de-fense=“antiJamming”>4.0</cost>
+```
 
 
 [Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
