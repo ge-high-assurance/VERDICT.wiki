@@ -68,5 +68,18 @@ We will use the delivery drone example to demonstrate the XML syntax to encode d
 <costcomponent=“DeliveryDroneSystem.Impl:::camera” de-fense=“antiJamming”>4.0</cost>
 ```
 
+### Globally optimal defense solution 
+Under this mode, synthesis will synthesize a globally optimal defense solution that satisfy all cyber-requirements without considering existing implemented defenses. The solution is globally optimal with respect to the set of NIST-800-53 controls supported by VERDICT. It is a minimal (not necessarily unique) set of entity-defense-DAL triples. The synthesis problem is reduced to MaxSMT to be solved with Z3 solver.
+A globally optimal defense solution example for the delivery drone example returned by the synthesis is shown below.
 
+![synthesis_global](./images/synthesis_global.png)
+
+### Locally optimal defense solution  
+Under this mode, synthesis will synthesize a locally optimal solution using existing implemented defenses based on whether the implemented defenses satisfy the cyber requirements or not. In the case that implemented defenses do not satisfy the cyber requirements, synthesis selects a minimal set of component-defense-DAL triples to implement or upgrade in order to satisfy all cyber requirements. An example of such synthesis solution is shown below. This mode considers the already-implemented defenses to be free. The output of the tool still specifies the cost of the already-implemented defenses. The implemented defenses are free for the purposes of minimizing total cost. This solution is minimal among the solutions that can be obtained without removing or downgrading any defenses. Note that there may be already implemented defenses that are unnecessary, which if removed (as recommended by the other mode below) will yield a solution with smaller cost. 
+
+![synthesis_local_1](./images/synthesis_local_1.png)
+
+Conversely, if the implemented defenses already satisfy the cyber requirements, synthesis performs additional cost reductions, which is to select a maximal set of enti-ty-defense-DAL triples to remove or downgrade while still satisfying the cyber re-quirements. In essence, we no longer treat the already-implemented defenses as free. This solution is minimal among solutions that can be obtained without implementing or upgrading any defenses. The resulting solution is locally minimal because achieving a more minimal solution, if one exists, requires removing or downgrading some defenses and implementing or upgrading others.
+
+![synthesis_local_2](./images/synthesis_local_2.png)
 [Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
