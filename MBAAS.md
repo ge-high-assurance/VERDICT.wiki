@@ -79,7 +79,9 @@ Under this mode, synthesis will synthesize a locally optimal solution using exis
 
 ![synthesis_local_1](./images/synthesis_local_1.png)
 
-Conversely, if the implemented defenses already satisfy the cyber requirements, synthesis performs additional cost reductions, which is to select a maximal set of enti-ty-defense-DAL triples to remove or downgrade while still satisfying the cyber re-quirements. In essence, we no longer treat the already-implemented defenses as free. This solution is minimal among solutions that can be obtained without implementing or upgrading any defenses. The resulting solution is locally minimal because achieving a more minimal solution, if one exists, requires removing or downgrading some defenses and implementing or upgrading others.
+Conversely, if the implemented defenses already satisfy the cyber requirements, synthesis performs additional cost reductions, which is to select a maximal set of entity-defense-DAL triples to remove or downgrade while still satisfying the cyber requirements. In essence, we no longer treat the already-implemented defenses as free. This solution is minimal among solutions that can be obtained without implementing or upgrading any defenses. The resulting solution is locally minimal because achieving a more minimal solution, if one exists, requires removing or downgrading some defenses and implementing or upgrading others. An example of such case is shown below.
 
 ![synthesis_local_2](./images/synthesis_local_2.png)
+
+
 [Return to Home](https://github.com/ge-high-assurance/VERDICT/wiki)
