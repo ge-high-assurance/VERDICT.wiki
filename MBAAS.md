@@ -8,6 +8,8 @@ MBAS is to synthesize a minimal set of defenses with Design Assurance Level (DAL
 
 The MBAAS tool enables the system engineer to model components, then synthesize architectures that meet both safety (based on fault tree analysis) and security (based on attack-defense tree analysis) design goals.
 
+Two important notes about using the MBAAS tool:
+
 - The MBAAS tool expects unique names to be used for components and connections in the AADL project. 
 - The synthesis (MBAS) process is iterative. The reason is that when the global optimal solution case is generated and is applied to the project, the applied defenses would trigger additional threats to the components, which in turn may fail cyber requirements. This can be verified by running the analysis. If some cyber requirements indeed are failed becaused of additional triggered threats, one may continue the synthesis process by enabling "Use Implemented Defenses" option to generate another set of defenses and apply it to the project. Then, MBAA can be invoked again to check if all requirements are satisfied. MBAS and MBAA are invoked iteratively until MBAA confirms that all cyber requirements are satisfied. After MBAA confirms that all cyber requirements are satisfied, MBAS can be invoked again to furthur synthesize a set of defenses to downgrade to be able to save implementation costs.
 
