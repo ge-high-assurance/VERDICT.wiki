@@ -8,9 +8,9 @@ MBAS is to synthesize a minimal set of defenses with Design Assurance Level (DAL
 
 The MBAAS tool enables the system engineer to model components, then synthesize architectures that meet both safety (based on fault tree analysis) and security (based on attack-defense tree analysis) design goals.
 
-An important note on using the MBAAS feature:
+Known issues:
 
-- The MBAAS tool expects unique names for components and connections in the AADL project. 
+- The MBAAS tool expects unique names for components and connections in an AADL project. 
 
 <!--- ![MBAAS_Overview_Chart](./images/MBAAS_CAPEC_NIST.png) --->
 
