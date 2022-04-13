@@ -21,3 +21,5 @@
 11. Jeniffer Barzeele et al. "Experience in Designing for Cyber Resiliency in Embedded DoD Systems", 31st Annual INCOSE International Symposium, 2021. 
 
 12. D. Larraz, M. Laurent, and C. Tinelli, "Merit and Blame Assignment with Kind 2," 26th International Conference on Formal Methods for Industrial Critical Systems (FMICS'21).
+
+13. Meng, Baoluo et al. "Synthesis of Optimal Defenses for System Architecture Design Model in MaxSMT." In NASA Formal Methods Symposium. Springer, Cham, 2022.
