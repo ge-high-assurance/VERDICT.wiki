@@ -13,10 +13,9 @@ system/abstract/device/process/thread implementation
 * connections
 > 1. unidirectional
 
-> 2. bidirectional
 
 port
-* in/out/in out
+* in/out (not both in and out port)
 
 * data/event
 
