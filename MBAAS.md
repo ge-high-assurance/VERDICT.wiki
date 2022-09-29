@@ -50,6 +50,31 @@ The following figure shows MBAAS user feedback in the VERDICT tool. After the VE
 The idea of synthesis is to transform attack-defense tree to only defense tree, where each defense node is associated with a user-specified cost. Then the defense tree with costs is further encoded into logical formulas in MaxSMT.
 
 ### Cost modeling for defenses
+By default defense implementation costs are equal to the design assurance level required. The user can configure how costs are calculated based on the defense definition (component, defense, dal tuple) using the `costModel.xml` XML file placed at the top-level of the AADL project repository. Costs can be specified with any combination of the defense profile properties (examples shown below). Depending on which defense properties are included the cost function will change. If a DAL is included in the defense cost configuration the cost is treated as an absolute value, otherwise the cost becomes a scaling factor to DAL. When a DAL is configured the absolute value is used as a base cost for all greater DALs (example below). Configured costs must be monotonic meaning any defense profile cost must be equal to or greater than more general defense profiles and all DALs must have costs greater to or equal costs to lower DALs.
+
+- By default (no costs specified), a scaling factor of 1 is used for all \<component-property-DAL\> triples.
+- More specific costs take precedence over less specific defense profile configurations
+- If a cost configuration includes DAL in the defense profile the cost is treated as an absolute value, otherwise its used as a scaling factor to DAL. Costs configured by DAL becomes the base absolute value for all greater DALs
+- Configured costs must be monotonic meaning all defense profiles must have costs greater than or equal to more general defense profiles, and lower DALs
+
+The below configurations result in the expected target costs for the drone AADL example <component=“DeliveryDroneSystem.Impl:::camera” defense=“antiJamming” dal="5">	
+```xml
+-- Default mode (a scaling factor of 1 will be used for all \<component-defense-DAL\> triples):
+<cost-model></cost-model> -- cost = 1 * 5 (DAL) => 5
+
+-- A scaling factor of 2.0 for all <component-defense-DAL> triples
+<cost>2.0</cost> -- cost = 2 * 5 (DAL) => 10
+
+-- A scaling factor of 3.0 for all defense properties of the actuation subcomponent of DeliveryDroneSystem.Impl. (Note that the triple colon “:::” is used to concatenate the component implementation with the subcomponent instance. Also, the XML field keyword for connections is also component.)
+<cost component=“DeliveryDroneSystem.Impl:::camera”>3.0</cost> -- cost = 3 * 5 (DAL) => 15
+
+-- Configurations growing in specificity
+<cost>4.0</cost> -- cost = 4 * 5 (DAL) => 20
+<cost component=“DeliveryDroneSystem.Impl:::camera”>5.0</cost> -- cost = 5 * 5 (DAL) => 25
+
+ 
+```
+
 <!--- Pre-Cost Tree (Non-linear enhancement)
 To run synthesis, the user needs to provide an implementation cost model for all possible combinations of component, defense property, and DAL. The cost model may be specified under linear scaling mode. Designers need to provide a scaling factor, and then the cost for a \<component-property-DAL\> triple will be the DAL multiplied by the scaling factor, thus is monotonic increasing with respect to DAL (i.e., higher DAL demands higher costs in general). The cost model is specified in an XML file in compliance with XML syntax and must be named “costModel.xml” placed at the top-level of the AADL project repository. In addition, the interpreter of the cost modeling abides by the following rules:
 
@@ -76,6 +101,8 @@ We will use the delivery drone example to demonstrate the XML syntax to encode d
 <cost component=“DeliveryDroneSystem.Impl:::camera” defense=“antiJamming”>4.0</cost>
 ```
 --->
+
+
 ### Globally optimal defense solution 
 Under this mode, synthesis will synthesize a globally optimal defense solution that satisfy all cyber-requirements without considering existing implemented defenses. The solution is globally optimal with respect to the set of NIST-800-53 controls supported by VERDICT. It is a minimal (not necessarily unique) set of entity-defense-DAL triples. The synthesis problem is reduced to MaxSMT to be solved with Z3 solver.
 A globally optimal defense solution example for the delivery drone example returned by the synthesis is shown below.
