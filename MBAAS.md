@@ -36,7 +36,6 @@ The following tabls shows the mapping of CAPEC threats to NIST 800-53 mitigation
 CAPECs to Mitigations to NIST Controls where CAPECs map to single mitigation.
 <img src="./images/CAPEC_to_NIST_Table_Single.png" alt="CAPEC_to_NIST_Table_Single" width="750"/>
 <!--- ![CAPEC_to_NIST_Table_Single](./images/CAPEC_to_NIST_Table_Single.png) --->
-<!--- This is a comment --->
 
 CAPECs to Mitigations to NIST Controls where CAPECs map to multiple mitigations.
 <img src="./images/CAPEC_to_NIST_Table_Mult.png" alt="CAPEC_to_NIST_Table_Mult" width="750"/>
@@ -51,6 +50,7 @@ The following figure shows MBAAS user feedback in the VERDICT tool. After the VE
 The idea of synthesis is to transform attack-defense tree to only defense tree, where each defense node is associated with a user-specified cost. Then the defense tree with costs is further encoded into logical formulas in MaxSMT.
 
 ### Cost modeling for defenses
+<!--- Pre-Cost Tree (Non-linear enhancement)
 To run synthesis, the user needs to provide an implementation cost model for all possible combinations of component, defense property, and DAL. The cost model may be specified under linear scaling mode. Designers need to provide a scaling factor, and then the cost for a \<component-property-DAL\> triple will be the DAL multiplied by the scaling factor, thus is monotonic increasing with respect to DAL (i.e., higher DAL demands higher costs in general). The cost model is specified in an XML file in compliance with XML syntax and must be named “costModel.xml” placed at the top-level of the AADL project repository. In addition, the interpreter of the cost modeling abides by the following rules:
 
 - By default (no costs specified), a scaling factor of 1 is used for all \<component-property-DAL\> triples.
@@ -75,7 +75,7 @@ We will use the delivery drone example to demonstrate the XML syntax to encode d
 ```xml
 <cost component=“DeliveryDroneSystem.Impl:::camera” defense=“antiJamming”>4.0</cost>
 ```
-
+--->
 ### Globally optimal defense solution 
 Under this mode, synthesis will synthesize a globally optimal defense solution that satisfy all cyber-requirements without considering existing implemented defenses. The solution is globally optimal with respect to the set of NIST-800-53 controls supported by VERDICT. It is a minimal (not necessarily unique) set of entity-defense-DAL triples. The synthesis problem is reduced to MaxSMT to be solved with Z3 solver.
 A globally optimal defense solution example for the delivery drone example returned by the synthesis is shown below.
