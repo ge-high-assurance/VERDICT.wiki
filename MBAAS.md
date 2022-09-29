@@ -36,6 +36,7 @@ The following tabls shows the mapping of CAPEC threats to NIST 800-53 mitigation
 CAPECs to Mitigations to NIST Controls where CAPECs map to single mitigation.
 <img src="./images/CAPEC_to_NIST_Table_Single.png" alt="CAPEC_to_NIST_Table_Single" width="750"/>
 <!--- ![CAPEC_to_NIST_Table_Single](./images/CAPEC_to_NIST_Table_Single.png) --->
+<!--- This is a comment --->
 
 CAPECs to Mitigations to NIST Controls where CAPECs map to multiple mitigations.
 <img src="./images/CAPEC_to_NIST_Table_Mult.png" alt="CAPEC_to_NIST_Table_Mult" width="750"/>
