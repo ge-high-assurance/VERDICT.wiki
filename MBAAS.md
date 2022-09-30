@@ -76,7 +76,10 @@ The below configurations result in the expected target costs for the drone AADL 
 <cost>4.0</cost> -- cost = 4 * 5 (DAL) => 20
 <cost component="DeliveryDroneSystem.Impl:::camera">5.0</cost> -- cost = 5 * 5 (DAL) => 25
 <cost component="DeliveryDroneSystem.Impl:::camera" defense="antiJamming">6.0</cost> -- cost = 5 * 6 (DAL) => 30
-<cost component="DeliveryDroneSystem.Impl:::camera" defense="antiJamming" dal="3">40.0</cost> -- cost = 40 (Highest DAL Meeting Requirements)
+<cost component="DeliveryDroneSystem.Impl:::camera" defense="antiJamming" dal="3">40.0</cost> -- cost = 40 (Next highest DAL cost)
+
+## Fallback costs
+<cost dal="1">3</cost> -- cost = 3 (Next highest DAL cost)
 
 ```
 
