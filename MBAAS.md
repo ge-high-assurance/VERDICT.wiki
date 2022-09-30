@@ -71,8 +71,23 @@ The below configurations result in the expected target costs for the drone AADL 
 -- Configurations growing in specificity
 <cost>4.0</cost> -- cost = 4 * 5 (DAL) => 20
 <cost component=“DeliveryDroneSystem.Impl:::camera”>5.0</cost> -- cost = 5 * 5 (DAL) => 25
+<cost component=“DeliveryDroneSystem.Impl:::camera” defense="antiJamming">6.0</cost> -- cost = 5 * 6 (DAL) => 30
+<cost component=“DeliveryDroneSystem.Impl:::camera” defense="antiJamming" dal="3">40.0</cost> -- cost = 40 (Highest DAL Meeting Requirements)
+```
 
- 
+Configurations must be monotonic meaning costs grow (or remain equal) with greater specificity and greater DALs otherwise an error explains the offending cost configuration pair. Examples below
+```
+-- Not-Monotonic since the base multiplier is greater than a more specific identifier
+<cost>4</cost>
+<cost component=“DeliveryDroneSystem.Impl:::camera”>3</cost>
+
+-- Not-Monotonic since the base multiplier * the next lowest DAL is greater than the DAL configured cost e.g. 2 * 3 (DAL-2) > 5
+<cost>2</cost>
+<cost component=“DeliveryDroneSystem.Impl:::camera” dal="5">5</cost>
+
+-- Not-Monotonic since the DAL configurations in a more specific cost configuration are less than the base
+<cost component=“DeliveryDroneSystem.Impl:::camera” dal="5">5</cost>
+<cost component=“DeliveryDroneSystem.Impl:::camera” defense="antiJamming" dal="5">4</cost>
 ```
 
 <!--- Pre-Cost Tree (Non-linear enhancement)
