@@ -59,16 +59,16 @@ By default defense implementation costs are equal to the design assurance level 
 
 The below configurations result in the expected target costs for the drone AADL example <component=“DeliveryDroneSystem.Impl:::camera” defense=“antiJamming” dal="5">	
 ```xml
--- Default mode (a scaling factor of 1 will be used for all \<component-defense-DAL\> triples):
+## Default mode (a scaling factor of 1 will be used for all \<component-defense-DAL\> triples):
 <cost-model></cost-model> -- cost = 1 * 5 (DAL) => 5
 
--- A scaling factor of 2.0 for all <component-defense-DAL> triples
+## A scaling factor of 2.0 for all <component-defense-DAL> triples
 <cost>2.0</cost> -- cost = 2 * 5 (DAL) => 10
 
--- A scaling factor of 3.0 for all defense properties of the actuation subcomponent of DeliveryDroneSystem.Impl. (Note that the triple colon “:::” is used to concatenate the component implementation with the subcomponent instance. Also, the XML field keyword for connections is also component.)
+## A scaling factor of 3.0 for all defense properties of the actuation subcomponent of DeliveryDroneSystem.Impl. (Note that the triple colon “:::” is used to concatenate the component implementation with the subcomponent instance. Also, the XML field keyword for connections is also component.)
 <cost component=“DeliveryDroneSystem.Impl:::camera”>3.0</cost> -- cost = 3 * 5 (DAL) => 15
 
--- Configurations growing in specificity
+## Configurations growing in specificity
 <cost>4.0</cost> -- cost = 4 * 5 (DAL) => 20
 <cost component=“DeliveryDroneSystem.Impl:::camera”>5.0</cost> -- cost = 5 * 5 (DAL) => 25
 <cost component=“DeliveryDroneSystem.Impl:::camera” defense="antiJamming">6.0</cost> -- cost = 5 * 6 (DAL) => 30
@@ -77,15 +77,15 @@ The below configurations result in the expected target costs for the drone AADL 
 
 Configurations must be monotonic meaning costs grow (or remain equal) with greater specificity and greater DALs otherwise an error explains the offending cost configuration pair. Examples below
 ```
--- Not-Monotonic since the base multiplier is greater than a more specific identifier
+## Not-Monotonic since the base multiplier is greater than a more specific identifier
 <cost>4</cost>
 <cost component=“DeliveryDroneSystem.Impl:::camera”>3</cost>
 
--- Not-Monotonic since the base multiplier * the next lowest DAL is greater than the DAL configured cost e.g. 2 * 3 (DAL-2) > 5
+## Not-Monotonic since the base multiplier * the next lowest DAL is greater than the DAL configured cost e.g. 2 * 3 (DAL-2) > 5
 <cost>2</cost>
 <cost component=“DeliveryDroneSystem.Impl:::camera” dal="5">5</cost>
 
--- Not-Monotonic since the DAL configurations in a more specific cost configuration are less than the base
+## Not-Monotonic since more specific DAL configurations have costs less than the more general
 <cost component=“DeliveryDroneSystem.Impl:::camera” dal="5">5</cost>
 <cost component=“DeliveryDroneSystem.Impl:::camera” defense="antiJamming" dal="5">4</cost>
 ```
