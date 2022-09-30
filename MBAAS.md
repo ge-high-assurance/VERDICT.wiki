@@ -59,6 +59,7 @@ By default defense implementation costs are equal to the design assurance level 
 
 The below configurations result in the expected target costs for the drone AADL example <component=“DeliveryDroneSystem.Impl:::camera” defense=“antiJamming” dal="5">	
 ```xml
+
 ## Default mode (a scaling factor of 1 will be used for all \<component-defense-DAL\> triples):
 <cost-model></cost-model> -- cost = 1 * 5 (DAL) => 5
 
@@ -73,10 +74,13 @@ The below configurations result in the expected target costs for the drone AADL 
 <cost component=“DeliveryDroneSystem.Impl:::camera”>5.0</cost> -- cost = 5 * 5 (DAL) => 25
 <cost component=“DeliveryDroneSystem.Impl:::camera” defense="antiJamming">6.0</cost> -- cost = 5 * 6 (DAL) => 30
 <cost component=“DeliveryDroneSystem.Impl:::camera” defense="antiJamming" dal="3">40.0</cost> -- cost = 40 (Highest DAL Meeting Requirements)
+
 ```
 
 Configurations must be monotonic meaning costs grow (or remain equal) with greater specificity and greater DALs otherwise an error explains the offending cost configuration pair. Examples below
-```
+
+```xml
+
 ## Not-Monotonic since the base multiplier is greater than a more specific identifier
 <cost>4</cost>
 <cost component=“DeliveryDroneSystem.Impl:::camera”>3</cost>
@@ -88,6 +92,7 @@ Configurations must be monotonic meaning costs grow (or remain equal) with great
 ## Not-Monotonic since more specific DAL configurations have costs less than the more general
 <cost component=“DeliveryDroneSystem.Impl:::camera” dal="5">5</cost>
 <cost component=“DeliveryDroneSystem.Impl:::camera” defense="antiJamming" dal="5">4</cost>
+
 ```
 
 <!--- Pre-Cost Tree (Non-linear enhancement)
