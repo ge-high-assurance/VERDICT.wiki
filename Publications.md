@@ -18,7 +18,7 @@
 
 10. Meng, Baoluo, Saswata Paul, Abha Moitra, Kit Siu, and Michael Durling. "Automating the Assembly of Security Assurance Case Fragments." In International Conference on Computer Safety, Reliability, and Security, pp. 101-114. Springer, Cham, 2021.
 
-11. Jeniffer Barzeele et al. "Experience in Designing for Cyber Resiliency in Embedded DoD Systems", 31st Annual INCOSE International Symposium, 2021. 
+11. Barzeele, Jennifer, Kit Siu, Mike Robinson, Liana Suantak, John Merems, Michael Durling, Abha Moitra, Baoluo Meng, Patrice Williams, and Daniel Prince. "Experience in designing for cyber resiliency in embedded DOD systems." In INCOSE International Symposium, vol. 31, no. 1, pp. 80-94. 2021. 
 
 12. D. Larraz, M. Laurent, and C. Tinelli, "Merit and Blame Assignment with Kind 2," 26th International Conference on Formal Methods for Industrial Critical Systems (FMICS'21).
 
