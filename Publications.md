@@ -1,4 +1,4 @@
-1. K. Siu et al., "Architectural and Behavioral Analysis for Cyber Security," 2019 IEEE/AIAA 38th Digital Avionics Systems Conference (DASC), 2019, pp. 1-10, doi: 10.1109/DASC43569.2019.9081652.
+1. Siu, Kit, Abha Moitra, Meng Li, Michael Durling, Heber Herencia-Zapana, John Interrante, Baoluo Meng et al. "Architectural and behavioral analysis for cyber security." In 2019 IEEE/AIAA 38th Digital Avionics Systems Conference (DASC), pp. 1-10. IEEE, 2019.
 
 2. K. Siu, H. Herencia-Zapana, D. Prince and A. Moitra, "A Model-Based Framework for Analyzing the Security of System Architectures," 2020 Annual Reliability and Maintainability Symposium (RAMS), 2020, pp. 1-6, doi: 10.1109/RAMS48030.2020.9153607.
 
