@@ -6,7 +6,7 @@
 
 4. Moitra, A., Prince, D., Siu, K., Durling, M. et al., “Threat Identification and Defense Control Selection for Embedded Systems,” SAE Int. J. Transp. Cyber. & Privacy 3(2):2020, doi:10.4271/11-03-02-0005.
 
-5. B. Meng et al., "Towards Developing Formalized Assurance Cases," 2020 AIAA/IEEE 39th Digital Avionics Systems Conference (DASC), 2020, pp. 1-9, doi: 10.1109/DASC50938.2020.9256740.
+5. Meng, Baoluo, Abha Moitra, Andrew W. Crapo, Saswata Paul, Kit Siu, Michael Durling, Daniel Prince, and Heber Herencia-Zapana. "Towards developing formalized assurance cases." In 2020 AIAA/IEEE 39th Digital Avionics Systems Conference (DASC), pp. 1-9. IEEE, 2020.
 
 6. Moosa Yahyazadeh, Proyash Podder, Endadul Hoque, and Omar Chowdhury. 2019. Expat: Expectation-based Policy Analysis and Enforcement for Appified Smart-Home Platforms. In Proceedings of the 24th ACM Symposium on Access Control Models and Technologies (SACMAT '19). Association for Computing Machinery, New York, NY, USA, 61–72. DOI:https://doi.org/10.1145/3322431.3325107
 
