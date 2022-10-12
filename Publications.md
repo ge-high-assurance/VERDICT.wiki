@@ -16,10 +16,10 @@
 
 9. Meng, B., Smith, W., and Durling, M., “Security Threat Modeling and Automated Analysis for System Design,” SAE Int. J. Transp. Cyber. & Privacy 4(1):2021, doi:10.4271/11-04-01-0001.
 
-10. B. Meng et al., "Automating the Assembly of Security Assurance Case Fragments", 40th International Conference on Computer Safety, Reliability and Security, 2021.
+10. Meng, Baoluo, Saswata Paul, Abha Moitra, Kit Siu, and Michael Durling. "Automating the Assembly of Security Assurance Case Fragments." In International Conference on Computer Safety, Reliability, and Security, pp. 101-114. Springer, Cham, 2021.
 
 11. Jeniffer Barzeele et al. "Experience in Designing for Cyber Resiliency in Embedded DoD Systems", 31st Annual INCOSE International Symposium, 2021. 
 
 12. D. Larraz, M. Laurent, and C. Tinelli, "Merit and Blame Assignment with Kind 2," 26th International Conference on Formal Methods for Industrial Critical Systems (FMICS'21).
 
-13. Meng, Baoluo et al. "Synthesis of Optimal Defenses for System Architecture Design Model in MaxSMT." In NASA Formal Methods Symposium. Springer, Cham, 2022.
+13. Meng, Baoluo, Arjun Viswanathan, William Smith, Abha Moitra, Kit Siu, and Michael Durling. "Synthesis of Optimal Defenses for System Architecture Design Model in MaxSMT." In NASA Formal Methods Symposium, pp. 752-770. Springer, Cham, 2022..
