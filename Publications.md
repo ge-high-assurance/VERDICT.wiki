@@ -20,6 +20,8 @@
 
 11. Barzeele, Jennifer, Kit Siu, Mike Robinson, Liana Suantak, John Merems, Michael Durling, Abha Moitra, Baoluo Meng, Patrice Williams, and Daniel Prince. "Experience in designing for cyber resiliency in embedded DOD systems." In INCOSE International Symposium, vol. 31, no. 1, pp. 80-94. 2021. 
 
-12. D. Larraz, M. Laurent, and C. Tinelli, "Merit and Blame Assignment with Kind 2," 26th International Conference on Formal Methods for Industrial Critical Systems (FMICS'21).
+12. D. Larraz, M. Laurent, and C. Tinelli. "Merit and Blame Assignment with Kind 2". In 26th International Conference on Formal Methods for Industrial Critical Systems (FMICS'21).
 
-13. Meng, Baoluo, Arjun Viswanathan, William Smith, Abha Moitra, Kit Siu, and Michael Durling. "Synthesis of Optimal Defenses for System Architecture Design Model in MaxSMT." In NASA Formal Methods Symposium, pp. 752-770. Springer, Cham, 2022..
+13. Meng, Baoluo, Arjun Viswanathan, William Smith, Abha Moitra, Kit Siu, and Michael Durling. "Synthesis of Optimal Defenses for System Architecture Design Model in MaxSMT." In NASA Formal Methods Symposium, pp. 752-770. Springer, Cham, 2022.
+
+14. D. Larraz, and C. Tinelli. "Finding Locally Smallest Cut Sets using Max-SMT". Ada Lett. 42, 2 (December 2022), 32–39. https://doi.org/10.1145/3591335.3591337
