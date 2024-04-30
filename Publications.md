@@ -25,3 +25,5 @@
 13. Meng, Baoluo, Arjun Viswanathan, William Smith, Abha Moitra, Kit Siu, and Michael Durling. "Synthesis of Optimal Defenses for System Architecture Design Model in MaxSMT." In NASA Formal Methods Symposium, pp. 752-770. Springer, Cham, 2022.
 
 14. D. Larraz, and C. Tinelli. "Finding Locally Smallest Cut Sets using Max-SMT". Ada Lett. 42, 2 (December 2022), 32–39. https://doi.org/10.1145/3591335.3591337
+
+15. Meng, Baoluo, Arjun Viswanathan, Saswata Paul, William Smith, Abha Moitra, Kit Siu, and Michael Durling. "Attack–defense tree-based analysis and optimal defense synthesis for system design." Innovations in Systems and Software Engineering (2024): 1-17.
